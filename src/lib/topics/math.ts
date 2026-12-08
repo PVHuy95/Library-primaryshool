@@ -1165,11 +1165,19 @@ export const MATH_TOPICS: readonly Topic[] = [
     make: makeMulDiv,
   }),
   generatorTopic({
+    id: 'tim-so',
+    subject: 'toan',
+    name: 'Tìm số thích hợp',
+    instruction: 'Tìm số thích hợp thay cho dấu ?.',
+    grades: [1, 2],
+    make: makeFindX,
+  }),
+  generatorTopic({
     id: 'tim-x',
     subject: 'toan',
-    name: 'Tìm thành phần chưa biết',
-    instruction: 'Tìm số thích hợp thay cho dấu ? (lớp 1, 2) hoặc tìm x (lớp 3, 4, 5).',
-    grades: [1, 2, 3, 4, 5],
+    name: 'Tìm x',
+    instruction: 'Tìm x, biết:',
+    grades: [3, 4, 5],
     make: makeFindX,
   }),
   generatorTopic({
