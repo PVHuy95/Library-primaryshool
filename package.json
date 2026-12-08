@@ -1,0 +1,25 @@
+{
+  "name": "thu-vien-de-tieu-hoc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Thư viện đề ôn tập cho học sinh tiểu học lớp 1–5 (Toán, Tiếng Việt, Tiếng Anh)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "check:generators": "tsx scripts/check-generators.ts"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
