@@ -10,8 +10,7 @@ export default function HomePage() {
       <section className="hero">
         <h1>Ôn tập vui mỗi ngày 🎒</h1>
         <p>
-          Chọn lớp để luyện tập theo chuyên đề hoặc tạo <strong>đề kiểm tra Giữa kì &amp; Cuối kì (Học kì I, II)</strong>{' '}
-          thang điểm 10 chuẩn chương trình tiểu học. In ra giấy A4 kèm đáp án ở trang riêng.
+          Chọn lớp để luyện tập theo chuyên đề hoặc tạo đề kiểm tra Giữa kì &amp; Cuối kì (Học kì I, II){' '}
         </p>
       </section>
 
