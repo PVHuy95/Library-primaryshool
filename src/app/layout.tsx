@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { DevToolsGuard } from '@/components/DevToolsGuard';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -13,6 +14,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="vi">
       <body>
+        <DevToolsGuard />
         <header className="site-header no-print">
           <Link href="/" className="logo">
             <span aria-hidden>📚</span> Thư viện đề Tiểu học
