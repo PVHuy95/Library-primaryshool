@@ -75,7 +75,7 @@ export default async function GradePage({ params }: GradePageProps) {
                   <span className="topic-name">{topic.name}</span>
                   <span className="topic-instruction">{topic.instruction}</span>
                   <span className={`badge ${topic.usesApi ? 'badge-api' : 'badge-local'}`}>
-                    {topic.usesApi ? '🌐 Lấy từ API' : '⚡ Tự sinh đề'}
+                    {topic.usesApi ? '🌟 Thử thách mở rộng' : '✏️ Luyện tập cơ bản'}
                   </span>
                 </Link>
               ))}
