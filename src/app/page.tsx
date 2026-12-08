@@ -10,8 +10,8 @@ export default function HomePage() {
       <section className="hero">
         <h1>Ôn tập vui mỗi ngày 🎒</h1>
         <p>
-          Chọn lớp, chọn môn và dạng bài – hệ thống tự tạo phiếu ôn tập mới mỗi lần bấm. In ra giấy để các
-          con tự làm, đáp án in riêng ở trang cuối cho phụ huynh.
+          Chọn lớp để luyện tập theo chuyên đề hoặc tạo <strong>đề kiểm tra Giữa kì &amp; Cuối kì (Học kì I, II)</strong>{' '}
+          thang điểm 10 chuẩn chương trình tiểu học. In ra giấy A4 kèm đáp án ở trang riêng.
         </p>
       </section>
 
@@ -24,7 +24,7 @@ export default function HomePage() {
                 {GRADE_MASCOTS[index]}
               </span>
               <span className="grade-title">Lớp {grade}</span>
-              <span className="grade-meta">{topicCount} dạng bài</span>
+              <span className="grade-meta">{topicCount} chuyên đề · 4 kì kiểm tra</span>
             </Link>
           );
         })}

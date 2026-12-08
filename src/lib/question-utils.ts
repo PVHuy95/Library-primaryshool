@@ -1,5 +1,5 @@
 import type { Rng } from './random';
-import type { Grade, Question, Topic, SubjectId } from './types';
+import type { Grade, Level, Question, Topic, SubjectId } from './types';
 
 /** Chỗ trống để học sinh điền trên giấy. */
 export const BLANK = '…………';
@@ -31,10 +31,15 @@ export function choiceQuestion(
 /**
  * Gọi `factory` nhiều lần để lấy đủ `count` câu hỏi không trùng nhau (theo nội dung và đáp án).
  * Trả về ít hơn `count` nếu kho dữ liệu không đủ.
+ *
+ * @param seen Tập khóa đã dùng (truyền vào để chống trùng giữa nhiều lần gọi).
  */
-export function uniqueQuestions(count: number, factory: () => Question): Question[] {
-  const seen = new Set<string>();
-  const questions: Question[] = [];
+export function uniqueQuestions<T extends Question>(
+  count: number,
+  factory: () => T,
+  seen: Set<string> = new Set<string>(),
+): T[] {
+  const questions: T[] = [];
   const maxAttempts = count * 40;
 
   for (let attempt = 0; attempt < maxAttempts && questions.length < count; attempt++) {
@@ -54,17 +59,21 @@ interface GeneratorTopicConfig {
   instruction: string;
   grades: readonly Grade[];
   source?: string;
-  make(grade: Grade, rng: Rng): Question;
+  make(level: Level, rng: Rng): Question;
 }
 
-/** Tạo chủ đề dựa trên hàm sinh câu hỏi chạy hoàn toàn offline. */
+/**
+ * Tạo chủ đề dựa trên hàm sinh câu hỏi chạy hoàn toàn offline.
+ * Phiếu ôn tập theo chủ đề trộn kiến thức cả hai học kì của lớp.
+ */
 export function generatorTopic(config: GeneratorTopicConfig): Topic {
   const { make, source = GENERATOR_SOURCE, ...meta } = config;
   return {
     ...meta,
     usesApi: false,
     async generate({ grade, count, rng }) {
-      return { questions: uniqueQuestions(count, () => make(grade, rng)), source };
+      const questions = uniqueQuestions(count, () => make({ grade, semester: rng.bool() ? 1 : 2 }, rng));
+      return { questions, source };
     },
   };
 }

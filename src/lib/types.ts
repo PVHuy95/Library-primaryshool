@@ -5,6 +5,14 @@ export type Grade = (typeof GRADES)[number];
 
 export type SubjectId = 'toan' | 'tieng-viet' | 'tieng-anh';
 
+export type Semester = 1 | 2;
+
+/** Cấp độ học tập: lớp và học kì đang học. */
+export interface Level {
+  grade: Grade;
+  semester: Semester;
+}
+
 /** Một câu hỏi trong phiếu ôn tập. */
 export interface Question {
   /** Nội dung câu hỏi (chỗ trống được thể hiện bằng dấu chấm). */
@@ -45,6 +53,58 @@ export interface Subject {
   name: string;
   icon: string;
   description: string;
+}
+
+// ---------------------------------------------------------------------------
+// Đề kiểm tra định kì
+// ---------------------------------------------------------------------------
+
+export type ExamPeriodId = 'giua-ki-1' | 'cuoi-ki-1' | 'giua-ki-2' | 'cuoi-ki-2';
+
+export interface ExamPeriod {
+  id: ExamPeriodId;
+  name: string;
+  englishName: string;
+  semester: Semester;
+  isFinal: boolean;
+}
+
+export type ExamLanguage = 'vi' | 'en';
+
+export interface ExamQuestion extends Question {
+  points: number;
+  /** Số dòng kẻ chấm để học sinh viết bài làm (bài giải, đoạn văn...). */
+  writingLines?: number;
+}
+
+export interface ReadingText {
+  title: string;
+  text: string;
+}
+
+export interface ExamSection {
+  /** Tiêu đề phần lớn, ví dụ "PHẦN I. TRẮC NGHIỆM (4 điểm)". */
+  heading?: string;
+  /** Yêu cầu của nhóm câu hỏi. */
+  title: string;
+  passage?: ReadingText;
+  /**
+   * numbered: mỗi câu hỏi là một "Câu n";
+   * lettered: cả nhóm là một "Câu n", các ý đánh a), b), c)...
+   */
+  style: 'numbered' | 'lettered';
+  questions: ExamQuestion[];
+}
+
+export interface Exam {
+  grade: Grade;
+  language: ExamLanguage;
+  subjectName: string;
+  periodName: string;
+  durationMinutes: number;
+  seed: number;
+  sections: ExamSection[];
+  note?: string;
 }
 
 /** Phiếu ôn tập hoàn chỉnh, sẵn sàng hiển thị và in. */

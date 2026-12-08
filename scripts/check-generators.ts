@@ -3,10 +3,11 @@
  * Chạy: npm run check:generators          (tất cả chủ đề)
  *       npm run check:generators -- --api (chỉ các chủ đề dùng API, cần mạng)
  */
-import { TOPICS } from '../src/lib/catalog';
+import { SUBJECTS, TOPICS } from '../src/lib/catalog';
 import { vocabularyUpTo } from '../src/lib/data/english';
+import { EXAM_PERIODS, buildExam, totalExamPoints } from '../src/lib/exams';
 import { createRng } from '../src/lib/random';
-import type { Question, SubjectId } from '../src/lib/types';
+import { GRADES, type Question, type SubjectId } from '../src/lib/types';
 
 const SEEDS_PER_CASE = 40;
 const COUNT = 30;
@@ -53,9 +54,69 @@ function validate(question: Question, subject: SubjectId): string | null {
   return null;
 }
 
+function validateAllExams(): number {
+  let errors = 0;
+  let checked = 0;
+  for (const grade of GRADES) {
+    for (const period of EXAM_PERIODS) {
+      for (const subject of SUBJECTS) {
+        let sampleCount = 0;
+        for (let seed = 1; seed <= 30; seed++) {
+          checked++;
+          try {
+            const exam = buildExam(subject, grade, period, seed);
+            const points = totalExamPoints(exam);
+            if (points !== 10) {
+              errors++;
+              console.error(`  ✗ Đề ${subject.id} lớp ${grade} ${period.id} seed ${seed}: tổng điểm = ${points} (khác 10)`);
+            }
+            const prompts = new Set<string>();
+            for (const section of exam.sections) {
+              const sectionMeta = [
+                section.heading ?? '',
+                section.title,
+                section.passage?.title ?? '',
+                section.passage?.text ?? '',
+              ].join(' ');
+              if (subject.id === 'tieng-anh' && VIETNAMESE_CHARS.test(sectionMeta)) {
+                errors++;
+                console.error(`  ✗ Đề Tiếng Anh lẫn tiếng Việt (${period.id} lớp ${grade}): ${sectionMeta}`);
+              }
+              for (const q of section.questions) {
+                const problem = validate(q, subject.id);
+                if (problem) {
+                  errors++;
+                  console.error(`  ✗ Đề ${subject.id} lớp ${grade} ${period.id} seed ${seed}: ${problem}`);
+                }
+                if (prompts.has(q.prompt)) {
+                  errors++;
+                  console.error(`  ✗ Trùng câu hỏi trong đề ${subject.id} lớp ${grade} ${period.id} seed ${seed}: ${q.prompt}`);
+                }
+                prompts.add(q.prompt);
+              }
+            }
+            if (seed === 1) {
+              sampleCount = exam.sections.reduce((sum, s) => sum + s.questions.length, 0);
+            }
+          } catch (error) {
+            errors++;
+            console.error(`  ✗ Lỗi sinh đề ${subject.id} lớp ${grade} ${period.id} seed ${seed}: ${(error as Error).message}`);
+          }
+        }
+        console.log(`✓ exam/${period.id}/${subject.id} lớp ${grade}: 10/10 điểm · ${sampleCount} ý câu hỏi`);
+      }
+    }
+  }
+  console.log(`Đã kiểm tra ${checked} đề kiểm tra định kì (60 cấu trúc × 30 mã đề).`);
+  return errors;
+}
+
 async function main(): Promise<void> {
   let errors = validateEnglishData();
   const apiOnly = process.argv.includes('--api');
+  if (!apiOnly) {
+    errors += validateAllExams();
+  }
   for (const topic of TOPICS.filter((item) => !apiOnly || item.usesApi)) {
     if (topic.subject === 'tieng-anh' && VIETNAMESE_CHARS.test(topic.instruction)) {
       errors++;

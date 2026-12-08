@@ -12,7 +12,7 @@ import {
 } from '../data/vietnamese';
 import { BLANK, BUILT_IN_SOURCE, choiceQuestion, generatorTopic } from '../question-utils';
 import type { Rng } from '../random';
-import type { Grade, Question, Topic } from '../types';
+import type { Level, Question, Topic } from '../types';
 
 const BRACKET_PATTERN = /\[(.+?)\]/;
 
@@ -32,27 +32,27 @@ function joinOptions(letters: readonly string[]): string {
   return `${quoted.slice(0, -1).join(', ')} hay ${quoted[quoted.length - 1]}`;
 }
 
-function makeSpelling(grade: Grade, rng: Rng): Question {
+function makeSpelling({ grade }: Level, rng: Rng): Question {
   const group = rng.pick(SPELLING_GROUPS.filter((item) => item.grades.includes(grade)));
   const { hidden, blanked, full } = parseBracket(rng.pick(group.words));
   return { prompt: `Điền ${joinOptions(group.letters)}: ${blanked}`, answer: `${hidden} (${full})` };
 }
 
-function makeAntonym(_grade: Grade, rng: Rng): Question {
+function makeAntonym(_level: Level, rng: Rng): Question {
   const pair = rng.pick(ANTONYM_PAIRS);
   const [word, antonym] = rng.bool() ? pair : [pair[1], pair[0]];
   const distractors = ANTONYM_PAIRS.filter((item) => item !== pair).flat();
   return choiceQuestion(rng, `Từ trái nghĩa với "${word}" là:`, antonym, distractors);
 }
 
-function makeSynonym(_grade: Grade, rng: Rng): Question {
+function makeSynonym(_level: Level, rng: Rng): Question {
   const group = rng.pick(SYNONYM_GROUPS);
   const [word, synonym] = rng.sample(group, 2);
   const distractors = SYNONYM_GROUPS.filter((item) => item !== group).flat();
   return choiceQuestion(rng, `Từ đồng nghĩa với "${word}" là:`, synonym, distractors);
 }
 
-function makeSentenceOrder(_grade: Grade, rng: Rng): Question {
+function makeSentenceOrder(_level: Level, rng: Rng): Question {
   const sentence = rng.pick(SENTENCES);
   const chunks = sentence.split('/').map((chunk) => chunk.trim());
   let shuffled = rng.shuffle(chunks);
@@ -62,7 +62,7 @@ function makeSentenceOrder(_grade: Grade, rng: Rng): Question {
   return { prompt: `${shuffled.join(' / ')}`, answer: `${chunks.join(' ')}.` };
 }
 
-function makeProverb(_grade: Grade, rng: Rng): Question {
+function makeProverb(_level: Level, rng: Rng): Question {
   const { hidden, blanked } = parseBracket(rng.pick(PROVERBS));
   return { prompt: blanked, answer: hidden };
 }
@@ -73,13 +73,25 @@ const WORD_CLASS_LABELS: Record<WordClass, { basic: string; advanced: string }> 
   adjective: { basic: 'từ chỉ đặc điểm', advanced: 'tính từ' },
 };
 
-function makeWordClass(grade: Grade, rng: Rng): Question {
+function makeWordClass({ grade }: Level, rng: Rng): Question {
   const classes = Object.keys(WORD_CLASSES) as WordClass[];
   const target = rng.pick(classes);
   const label = grade <= 3 ? WORD_CLASS_LABELS[target].basic : WORD_CLASS_LABELS[target].advanced;
   const distractors = classes.filter((item) => item !== target).flatMap((item) => WORD_CLASSES[item]);
   return choiceQuestion(rng, `Từ nào dưới đây là ${label}?`, rng.pick(WORD_CLASSES[target]), distractors);
 }
+
+/** Các kĩ năng Tiếng Việt, dùng để ghép đề kiểm tra định kì. */
+export const VIETNAMESE_SKILLS = {
+  spelling: makeSpelling,
+  sentenceOrder: makeSentenceOrder,
+  antonym: makeAntonym,
+  synonym: makeSynonym,
+  wordClass: makeWordClass,
+  proverb: makeProverb,
+} as const satisfies Record<string, (level: Level, rng: Rng) => Question>;
+
+export type VietnameseSkill = keyof typeof VIETNAMESE_SKILLS;
 
 export const VIETNAMESE_TOPICS: readonly Topic[] = [
   generatorTopic({

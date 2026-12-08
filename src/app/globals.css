@@ -390,6 +390,211 @@ a {
   margin-bottom: 4px;
 }
 
+/* ---------- Periodic Exam UI & Paper ---------- */
+.exam-panel {
+  background: linear-gradient(135deg, #fff4e3 0%, #ffe8d6 100%);
+  border: 2px solid #f5cfa8;
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  margin-bottom: 32px;
+  box-shadow: var(--shadow);
+}
+
+.exam-panel-header h2 {
+  margin: 0 0 4px;
+  font-size: 1.3rem;
+}
+
+.exam-panel-header p {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.semester-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.semester-card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 16px;
+  border: 2px solid var(--border);
+}
+
+.semester-title {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  color: var(--primary-dark);
+  border-bottom: 2px dashed var(--border);
+  padding-bottom: 6px;
+}
+
+.period-row + .period-row {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.period-name {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.period-subjects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exam-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fff8ec;
+  border: 1.5px solid var(--border);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.exam-link:hover {
+  background: #ffe0c2;
+  border-color: var(--primary);
+}
+
+.exam-switcher {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+
+.switcher-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.switcher-label {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--muted);
+  min-width: 88px;
+}
+
+.pill {
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: #fff8ec;
+  border: 1.5px solid var(--border);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.pill:hover {
+  background: #ffe8d1;
+}
+
+.pill-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.pill-active:hover {
+  background: var(--primary-dark);
+}
+
+.score-box {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  border: 1.5px solid #222;
+  margin: 14px 0 20px;
+  min-height: 76px;
+  font-size: 1rem;
+}
+
+.score-cell {
+  border-right: 1.5px solid #222;
+  padding: 6px 10px;
+  text-align: center;
+}
+
+.comment-cell {
+  padding: 6px 12px;
+}
+
+.exam-section {
+  margin-bottom: 18px;
+}
+
+.exam-part-heading {
+  font-size: 1.15rem;
+  margin: 18px 0 8px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #bbb;
+  padding-bottom: 3px;
+}
+
+.reading-box {
+  border: 1.5px solid #555;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin: 8px 0 14px;
+  background: #fcfcfc;
+}
+
+.reading-title {
+  margin: 0 0 6px;
+  text-align: center;
+  font-size: 1.12rem;
+}
+
+.reading-text {
+  margin: 0;
+  text-indent: 1.5em;
+  text-align: justify;
+}
+
+.lettered-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 10px 24px;
+  list-style: none;
+  padding: 4px 0 0;
+  margin: 0;
+}
+
+.writing-lines {
+  margin-top: 8px;
+}
+
+.writing-line {
+  height: 26px;
+  border-bottom: 1px dotted #555;
+}
+
+.exam-answer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.exam-answer-item {
+  break-inside: avoid;
+}
+
 @media (max-width: 640px) {
   .paper {
     padding: 24px 18px;

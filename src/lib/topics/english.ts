@@ -18,7 +18,7 @@ import {
 import { fetchJson, HttpError, isRecord } from '../http';
 import { BLANK, BUILT_IN_SOURCE, choiceQuestion, generatorTopic, uniqueQuestions } from '../question-utils';
 import type { Rng } from '../random';
-import type { Grade, Question, Topic } from '../types';
+import type { Grade, Level, Question, Topic } from '../types';
 
 const ONE_WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 const SINGLE_WORD = /^[A-Za-z]+$/;
@@ -56,70 +56,115 @@ function pickWordForGrade(words: readonly VocabularyWord[], grade: Grade, rng: R
 }
 
 // ---------------------------------------------------------------------------
-// Chủ đề tự sinh (100% nội dung tiếng Anh)
+// Bộ tạo câu hỏi (dùng chung cho phiếu ôn tập và đề kiểm tra) — 100% tiếng Anh
 // ---------------------------------------------------------------------------
 
 /** Hoàn thành câu tiếng Anh có ngữ cảnh, ưu tiên phương án nhiễu cùng nhóm từ. */
-function makeSentenceVocabulary(words: readonly VocabularyWord[], grade: Grade, rng: Rng): Question {
-  const word = pickWordForGrade(words, grade, rng);
+export function sentenceQuestion(word: VocabularyWord, pool: readonly VocabularyWord[], rng: Rng): Question {
   const prompt = word.sentence.replace(BRACKET_PATTERN, BLANK);
-  const sameCategory = words.filter((item) => item.category === word.category && item.en !== word.en);
-  const distractors = sameCategory.length >= 3 ? sameCategory.map((w) => w.en) : words.map((w) => w.en);
+  const sameCategory = pool.filter((item) => item.category === word.category && item.en !== word.en);
+  const distractors = sameCategory.length >= 3 ? sameCategory.map((w) => w.en) : pool.map((w) => w.en);
   return choiceQuestion(rng, `Complete the sentence: ${prompt}`, word.en, distractors);
 }
 
-/** Chọn 1 từ khác nhóm (Odd one out) trong 4 từ tiếng Anh. */
-function makeOddOneOut(words: readonly VocabularyWord[], rng: Rng): Question {
+/**
+ * Chọn 1 từ khác nhóm (Odd one out) trong 4 từ tiếng Anh.
+ *
+ * @param pool Kho từ để chọn.
+ * @param preferred Các nhóm từ ưu tiên làm nhóm chính (ví dụ: chủ đề của học kì).
+ */
+export function oddOneOutQuestion(
+  pool: readonly VocabularyWord[],
+  rng: Rng,
+  preferred?: ReadonlySet<WordCategory>,
+): Question {
   const byCategory = new Map<WordCategory, VocabularyWord[]>();
-  for (const word of words) {
+  for (const word of pool) {
     const group = byCategory.get(word.category) ?? [];
     group.push(word);
     byCategory.set(word.category, group);
   }
 
-  const mainCategories = [...byCategory.entries()]
-    .filter(([, list]) => list.length >= 3)
-    .map(([category]) => category);
-  const mainCategory = rng.pick(mainCategories);
+  const eligible = [...byCategory.entries()].filter(([, list]) => list.length >= 3).map(([category]) => category);
+  const preferredEligible = preferred ? eligible.filter((category) => preferred.has(category)) : [];
+  const mainCategory = rng.pick(preferredEligible.length > 0 ? preferredEligible : eligible);
   const sameGroup = rng.sample(byCategory.get(mainCategory) ?? [], 3).map((w) => w.en);
 
-  const oddCandidates = words.filter(
+  const oddCandidates = pool.filter(
     (w) =>
       w.category !== mainCategory &&
       !categoriesOverlap(mainCategory, w.category) &&
       // "orange" vừa là quả vừa là màu sắc nên không ghép với nhóm màu.
       !(mainCategory === 'color' && w.en === 'orange'),
   );
-  const oddWord = rng.pick(oddCandidates);
-
-  return choiceQuestion(rng, 'Choose the odd one out:', oddWord.en, sameGroup);
+  return choiceQuestion(rng, 'Choose the odd one out:', rng.pick(oddCandidates).en, sameGroup);
 }
 
-function makeVocabulary(grade: Grade, rng: Rng): Question {
-  const words = vocabularyUpTo(grade);
-  return rng.bool(0.7) ? makeSentenceVocabulary(words, grade, rng) : makeOddOneOut(words, rng);
-}
-
-function spellableWords(grade: Grade, maxLength: number): VocabularyWord[] {
-  return vocabularyUpTo(grade).filter((w) => SINGLE_WORD.test(w.en) && w.en.length >= 3 && w.en.length <= maxLength);
-}
-
-function makeMissingLetters(grade: Grade, rng: Rng): Question {
-  const word = pickWordForGrade(spellableWords(grade, grade <= 2 ? 7 : 9), grade, rng);
+/** Điền chữ cái còn thiếu, kèm gợi ý tiếng Anh. */
+export function missingLettersQuestion(word: VocabularyWord, grade: Grade, rng: Rng): Question {
   const hiddenCount = grade <= 2 || word.en.length <= 4 ? 1 : 2;
   const hidden = new Set(rng.sample([...word.en].map((_, index) => index), hiddenCount));
   const display = [...word.en].map((letter, index) => (hidden.has(index) ? '_' : letter)).join(' ');
   return { prompt: `${display}   (Hint: ${word.clue})`, answer: word.en };
 }
 
-function makeScrambledWord(grade: Grade, rng: Rng): Question {
-  const word = pickWordForGrade(spellableWords(grade, 10), grade, rng);
+/** Sắp xếp chữ cái thành từ, kèm gợi ý tiếng Anh. */
+export function scrambleQuestion(word: VocabularyWord, rng: Rng): Question {
   const letters = [...word.en.toLowerCase()];
   let shuffled = rng.shuffle(letters);
   for (let attempt = 0; attempt < 5 && shuffled.join('') === letters.join(''); attempt++) {
     shuffled = rng.shuffle(letters);
   }
   return { prompt: `${shuffled.join(' / ')}   (Hint: ${word.clue})`, answer: word.en };
+}
+
+/** Đọc gợi ý (định nghĩa ngắn) và chọn từ đúng. */
+export function clueQuestion(word: VocabularyWord, pool: readonly VocabularyWord[], rng: Rng): Question {
+  return choiceQuestion(rng, `"${capitalizeSentence(word.clue)}"`, word.en, pool.map((w) => w.en));
+}
+
+/** Các từ luôn viết hoa dù đứng đầu câu hay không. */
+const PROPER_WORDS = /^(I|Mom|Dad|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)$/;
+
+/** Sắp xếp các từ thành câu hoàn chỉnh (dùng câu ngữ cảnh của từ vựng). */
+export function reorderSentenceQuestion(word: VocabularyWord, rng: Rng): Question {
+  const sentence = word.sentence.replace(BRACKET_PATTERN, '$1');
+  const tokens = sentence.replace(/[.!?]$/, '').split(' ');
+  const display = tokens.map((token, index) => {
+    const isProper = PROPER_WORDS.test(token.replace(/[^A-Za-z]/g, ''));
+    return index === 0 && !isProper ? `${token[0].toLowerCase()}${token.slice(1)}` : token;
+  });
+  let shuffled = rng.shuffle(display);
+  for (let attempt = 0; attempt < 5 && shuffled.join(' ') === display.join(' '); attempt++) {
+    shuffled = rng.shuffle(display);
+  }
+  return { prompt: shuffled.join(' / '), answer: sentence };
+}
+
+/** Từ chỉ gồm chữ cái, độ dài vừa phải để làm bài điền/sắp xếp chữ. */
+export function spellableWords(words: readonly VocabularyWord[], maxLength: number): VocabularyWord[] {
+  return words.filter((w) => SINGLE_WORD.test(w.en) && w.en.length >= 3 && w.en.length <= maxLength);
+}
+
+// ---------------------------------------------------------------------------
+// Chủ đề tự sinh cho phiếu ôn tập
+// ---------------------------------------------------------------------------
+
+function makeVocabulary({ grade }: Level, rng: Rng): Question {
+  const words = vocabularyUpTo(grade);
+  return rng.bool(0.7)
+    ? sentenceQuestion(pickWordForGrade(words, grade, rng), words, rng)
+    : oddOneOutQuestion(words, rng);
+}
+
+function makeMissingLetters({ grade }: Level, rng: Rng): Question {
+  const words = spellableWords(vocabularyUpTo(grade), grade <= 2 ? 7 : 9);
+  return missingLettersQuestion(pickWordForGrade(words, grade, rng), grade, rng);
+}
+
+function makeScrambledWord({ grade }: Level, rng: Rng): Question {
+  const words = spellableWords(vocabularyUpTo(grade), 10);
+  return scrambleQuestion(pickWordForGrade(words, grade, rng), rng);
 }
 
 // ---------------------------------------------------------------------------
@@ -133,15 +178,14 @@ const NON_DEFINABLE_CATEGORIES: ReadonlySet<WordCategory> = new Set([
 ]);
 
 /** Từ cụ thể, dễ định nghĩa (bỏ màu sắc, số đếm và thứ trong tuần). */
-function isDefinableWord(word: VocabularyWord): boolean {
+export function isDefinableWord(word: VocabularyWord): boolean {
   return /^[a-z]+$/.test(word.en) && !NON_DEFINABLE_CATEGORIES.has(word.category);
 }
 
 /** Câu hỏi định nghĩa dự phòng 100% tiếng Anh khi không kết nối được Free Dictionary API. */
 function makeFallbackDefinition(grade: Grade, rng: Rng): Question {
   const pool = vocabularyUpTo(grade).filter(isDefinableWord);
-  const word = pickWordForGrade(pool, grade, rng);
-  return choiceQuestion(rng, `"${capitalizeSentence(word.clue)}"`, word.en, pool.map((w) => w.en));
+  return clueQuestion(pickWordForGrade(pool, grade, rng), pool, rng);
 }
 
 /** Lấy tất cả định nghĩa trong phản hồi của Free Dictionary API. */
