@@ -27,8 +27,16 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </header>
         <main className="container">{children}</main>
         <footer className="site-footer no-print">
-          Đề được sinh tự động và lấy từ các API miễn phí (Free Dictionary API, Datamuse, Open Trivia DB).
-          Phụ huynh, thầy cô nên xem lại đề trước khi giao cho học sinh.
+          <div className="footer-inner">
+            <p className="footer-note">
+              Đề ôn tập được sinh tự động và kết hợp các nguồn từ điển, đố vui miễn phí. Phụ huynh, thầy cô nên
+              xem lại trước khi in cho học sinh.
+            </p>
+            <p className="footer-copy">
+              © {new Date().getFullYear()} <strong>Thư viện đề Tiểu học</strong> · Phát triển bởi{' '}
+              <span className="footer-author">PVHuy</span>
+            </p>
+          </div>
         </footer>
       </body>
     </html>
