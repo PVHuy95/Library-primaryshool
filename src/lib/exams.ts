@@ -14,9 +14,9 @@ import {
   type EnglishChoiceItem,
 } from './data/english-exam';
 import {
-  READING_PASSAGES,
   WRITING_PROMPTS,
   WRITING_RUBRICS,
+  pickReadingPassage,
   type ReadingChoice,
 } from './data/vietnamese-exam';
 import { formatNumber as fmt } from './format';
@@ -465,12 +465,13 @@ const ESSAY_LINES_BY_GRADE: Record<Grade, number> = { 1: 4, 2: 5, 3: 7, 4: 10, 5
 function buildVietnameseExam(grade: Grade, period: ExamPeriod, seed: number): Exam {
   const rng = createRng(seed);
   const level: Level = { grade, semester: period.semester };
-  const passages = READING_PASSAGES.filter((p) => p.grade === grade && p.semester === period.semester);
-  const passage = rng.pick(passages);
+  const passage = pickReadingPassage(grade, period, rng);
+  const sampledChoices = rng.sample(passage.questions, Math.min(4, passage.questions.length));
+  const openQuestion = rng.pick(passage.openQuestions);
 
   const readingQuestions: ExamQuestion[] = [
-    ...passage.questions.map((item) => tupleToChoice(rng, item, 0.5)),
-    withPoints({ prompt: passage.openQuestion[0], answer: passage.openQuestion[1] }, 1, 2),
+    ...sampledChoices.map((item) => tupleToChoice(rng, item, 0.5)),
+    withPoints({ prompt: openQuestion[0], answer: openQuestion[1] }, 1, 2),
   ];
 
   const seen = new Set<string>();
@@ -505,7 +506,7 @@ function buildVietnameseExam(grade: Grade, period: ExamPeriod, seed: number): Ex
     {
       heading: 'PHẦN I. ĐỌC HIỂU VÀ KIẾN THỨC TIẾNG VIỆT (6,0 điểm)',
       title: '1. Đọc thầm bài văn sau và trả lời các câu hỏi (3,0 điểm):',
-      passage: { title: passage.title, text: passage.text },
+      passage: { title: passage.title, text: passage.text, source: passage.source },
       style: 'numbered',
       questions: readingQuestions,
     },

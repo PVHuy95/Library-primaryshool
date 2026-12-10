@@ -590,6 +590,14 @@ a {
   text-align: justify;
 }
 
+.reading-source {
+  margin: 6px 0 0;
+  text-align: right;
+  font-style: italic;
+  font-size: 0.95rem;
+  color: #444;
+}
+
 .lettered-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));

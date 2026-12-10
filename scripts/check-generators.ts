@@ -5,9 +5,10 @@
  */
 import { SUBJECTS, TOPICS } from '../src/lib/catalog';
 import { vocabularyUpTo } from '../src/lib/data/english';
+import { READING_PASSAGES } from '../src/lib/data/vietnamese-exam';
 import { EXAM_PERIODS, buildExam, totalExamPoints } from '../src/lib/exams';
 import { createRng } from '../src/lib/random';
-import { GRADES, type Question, type SubjectId } from '../src/lib/types';
+import { GRADES, type Question, type Semester, type SubjectId } from '../src/lib/types';
 
 const SEEDS_PER_CASE = 40;
 const COUNT = 30;
@@ -111,8 +112,55 @@ function validateAllExams(): number {
   return errors;
 }
 
+function validateVietnamesePassages(): number {
+  let errors = 0;
+  const titles = new Set<string>();
+  for (const passage of READING_PASSAGES) {
+    if (titles.has(passage.title)) {
+      errors++;
+      console.error(`  ✗ Trùng tiêu đề bài đọc: ${passage.title}`);
+    }
+    titles.add(passage.title);
+    if (!passage.text.trim() || !passage.source.trim()) {
+      errors++;
+      console.error(`  ✗ Bài đọc thiếu nội dung hoặc nguồn: ${passage.title}`);
+    }
+    if (passage.questions.length < 4) {
+      errors++;
+      console.error(`  ✗ Bài đọc "${passage.title}" có ít hơn 4 câu trắc nghiệm`);
+    }
+    for (const tuple of passage.questions) {
+      if (tuple.length !== 5 || tuple.some((item) => !item.trim())) {
+        errors++;
+        console.error(`  ✗ Câu hỏi trắc nghiệm lỗi ở bài "${passage.title}": ${tuple.join(' | ')}`);
+      }
+      const options = tuple.slice(1);
+      if (new Set(options).size !== options.length) {
+        errors++;
+        console.error(`  ✗ Phương án trùng nhau ở bài "${passage.title}": ${tuple.join(' | ')}`);
+      }
+    }
+    if (passage.openQuestions.length < 1 || passage.openQuestions.some(([q, a]) => !q.trim() || !a.trim())) {
+      errors++;
+      console.error(`  ✗ Câu hỏi tự luận lỗi ở bài "${passage.title}"`);
+    }
+  }
+  const semesters: readonly Semester[] = [1, 2];
+  for (const grade of GRADES) {
+    for (const semester of semesters) {
+      const list = READING_PASSAGES.filter((p) => p.grade === grade && p.semester === semester);
+      if (list.length < 4) {
+        errors++;
+        console.error(`  ✗ Lớp ${grade} HK${semester} có quá ít bài đọc (${list.length})`);
+      }
+    }
+  }
+  console.log(`Đã kiểm tra ${READING_PASSAGES.length} bài đọc Tiếng Việt (bộ Kết nối tri thức & kho dân gian).`);
+  return errors;
+}
+
 async function main(): Promise<void> {
-  let errors = validateEnglishData();
+  let errors = validateEnglishData() + validateVietnamesePassages();
   const apiOnly = process.argv.includes('--api');
   if (!apiOnly) {
     errors += validateAllExams();

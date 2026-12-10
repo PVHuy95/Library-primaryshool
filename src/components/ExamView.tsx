@@ -146,6 +146,7 @@ export function ExamView({ exam, basePath }: ExamViewProps) {
                     <div className="reading-box">
                       <h3 className="reading-title">{section.passage.title}</h3>
                       <p className="reading-text">{section.passage.text}</p>
+                      {section.passage.source && <p className="reading-source">({section.passage.source})</p>}
                     </div>
                   )}
                   <div className="exam-question-list">

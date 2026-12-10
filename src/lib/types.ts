@@ -80,6 +80,8 @@ export interface ExamQuestion extends Question {
 export interface ReadingText {
   title: string;
   text: string;
+  /** Nguồn trích dẫn in nghiêng góc phải dưới bài đọc, ví dụ "Truyện cổ tích Việt Nam". */
+  source?: string;
 }
 
 export interface ExamSection {
