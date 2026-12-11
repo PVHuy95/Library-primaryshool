@@ -11,6 +11,7 @@ import { capitalize, readDecimal, readVietnameseNumber, toRoman } from '../numbe
 import { BLANK, generatorTopic } from '../question-utils';
 import type { Rng } from '../random';
 import type { Level, Question, Topic } from '../types';
+import { makeGeometry } from './math-geometry';
 
 const MINUS = '–';
 const DAYS = ['Chủ nhật', 'thứ Hai', 'thứ Ba', 'thứ Tư', 'thứ Năm', 'thứ Sáu', 'thứ Bảy'];
@@ -801,129 +802,7 @@ function makeUnitConversion(level: Level, rng: Rng): Question {
   }
 }
 
-// ---------------------------------------------------------------------------
-// Hình học
-// ---------------------------------------------------------------------------
-
-interface ShapeTemplate {
-  minLevel: number;
-  make(rng: Rng, unit: string): Question;
-}
-
-const SHAPES: readonly ShapeTemplate[] = [
-  {
-    minLevel: 31,
-    make: (rng, u) => {
-      const [a, b, c] = [rng.int(3, 20), rng.int(3, 20), rng.int(3, 20)];
-      return {
-        prompt: `Tính chu vi hình tam giác có độ dài các cạnh là ${a} ${u}, ${b} ${u} và ${c} ${u}.`,
-        answer: `${a + b + c} ${u}`,
-      };
-    },
-  },
-  {
-    minLevel: 31,
-    make: (rng, u) => {
-      const a = rng.int(5, 30);
-      const b = rng.int(2, a - 1);
-      return {
-        prompt: `Tính chu vi hình chữ nhật có chiều dài ${a} ${u}, chiều rộng ${b} ${u}.`,
-        answer: `${(a + b) * 2} ${u}`,
-      };
-    },
-  },
-  {
-    minLevel: 31,
-    make: (rng, u) => {
-      const a = rng.int(2, 30);
-      return { prompt: `Tính chu vi hình vuông có cạnh ${a} ${u}.`, answer: `${a * 4} ${u}` };
-    },
-  },
-  {
-    minLevel: 32,
-    make: (rng, u) => {
-      const a = rng.int(5, 30);
-      const b = rng.int(2, a - 1);
-      return {
-        prompt: `Tính diện tích hình chữ nhật có chiều dài ${a} ${u}, chiều rộng ${b} ${u}.`,
-        answer: `${a * b} ${u}²`,
-      };
-    },
-  },
-  {
-    minLevel: 32,
-    make: (rng, u) => {
-      const a = rng.int(2, 30);
-      return { prompt: `Tính diện tích hình vuông có cạnh ${a} ${u}.`, answer: `${a * a} ${u}²` };
-    },
-  },
-  {
-    minLevel: 51,
-    make: (rng, u) => {
-      const [base, height] = [rng.int(2, 15) * 2, rng.int(2, 20)];
-      return {
-        prompt: `Tính diện tích hình tam giác có độ dài đáy ${base} ${u}, chiều cao ${height} ${u}.`,
-        answer: `${(base * height) / 2} ${u}²`,
-      };
-    },
-  },
-  {
-    minLevel: 51,
-    make: (rng, u) => {
-      const [a, b, h] = [rng.int(10, 30), rng.int(2, 9), rng.int(1, 10) * 2];
-      return {
-        prompt: `Tính diện tích hình thang có độ dài hai đáy là ${a} ${u} và ${b} ${u}, chiều cao ${h} ${u}.`,
-        answer: `${((a + b) * h) / 2} ${u}²`,
-      };
-    },
-  },
-  {
-    minLevel: 51,
-    make: (rng, u) => {
-      const r = rng.int(1, 20);
-      // Dùng số nguyên (phần trăm) để tính với π = 3,14.
-      return rng.bool()
-        ? { prompt: `Tính chu vi hình tròn có bán kính ${r} ${u}.`, answer: `${fmt((r * 628) / 100, 2)} ${u}` }
-        : { prompt: `Tính diện tích hình tròn có bán kính ${r} ${u}.`, answer: `${fmt((r * r * 314) / 100, 2)} ${u}²` };
-    },
-  },
-  {
-    minLevel: 52,
-    make: (rng, u) => {
-      const [a, b, c] = [rng.int(5, 20), rng.int(2, 10), rng.int(2, 10)];
-      return rng.bool()
-        ? {
-            prompt: `Tính thể tích hình hộp chữ nhật có chiều dài ${a} ${u}, chiều rộng ${b} ${u}, chiều cao ${c} ${u}.`,
-            answer: `${a * b * c} ${u}³`,
-          }
-        : {
-            prompt: `Tính diện tích xung quanh của hình hộp chữ nhật có chiều dài ${a} ${u}, chiều rộng ${b} ${u}, chiều cao ${c} ${u}.`,
-            answer: `${(a + b) * 2 * c} ${u}²`,
-          };
-    },
-  },
-  {
-    minLevel: 52,
-    make: (rng, u) => {
-      const a = rng.int(2, 12);
-      return rng.bool()
-        ? { prompt: `Tính thể tích hình lập phương có cạnh ${a} ${u}.`, answer: `${a * a * a} ${u}³` }
-        : { prompt: `Tính diện tích toàn phần của hình lập phương có cạnh ${a} ${u}.`, answer: `${a * a * 6} ${u}²` };
-    },
-  },
-];
-
-/** Hình học xuất hiện sớm nhất ở lớp 3 học kì 1 (chu vi). */
-const FIRST_GEOMETRY_LEVEL = 31;
-
-function makeGeometry(level: Level, rng: Rng): Question {
-  const key = Math.max(levelKey(level), FIRST_GEOMETRY_LEVEL);
-  // Ưu tiên kiến thức mới của học kì đang học (60%), còn lại ôn kiến thức cũ.
-  const current = SHAPES.filter((shape) => shape.minLevel === key);
-  const all = SHAPES.filter((shape) => shape.minLevel <= key);
-  const pool = current.length > 0 && rng.bool(0.6) ? current : all;
-  return rng.pick(pool).make(rng, rng.pick(['cm', 'dm', 'm']));
-}
+// Hình học trực quan kèm hình vẽ SVG được tách riêng trong `./math-geometry`.
 
 // ---------------------------------------------------------------------------
 // Đọc, viết, cấu tạo số
@@ -1213,10 +1092,18 @@ export const MATH_TOPICS: readonly Topic[] = [
     make: makeUnitConversion,
   }),
   generatorTopic({
+    id: 'hinh-hoc-truc-quan',
+    subject: 'toan',
+    name: 'Điểm, đoạn thẳng và đếm hình',
+    instruction: 'Quan sát hình vẽ và trả lời câu hỏi.',
+    grades: [1, 2],
+    make: makeGeometry,
+  }),
+  generatorTopic({
     id: 'hinh-hoc',
     subject: 'toan',
-    name: 'Chu vi, diện tích, thể tích',
-    instruction: 'Giải các bài toán hình học sau.',
+    name: 'Hình học (Góc, chu vi, diện tích, thể tích)',
+    instruction: 'Quan sát hình vẽ và giải các bài toán hình học sau.',
     grades: [3, 4, 5],
     make: makeGeometry,
   }),

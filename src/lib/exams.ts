@@ -84,7 +84,7 @@ interface MathExamBlueprint {
 const MATH_BLUEPRINTS: Record<Grade, Record<ExamPeriodId, MathExamBlueprint>> = {
   1: {
     'giua-ki-1': {
-      mcqSkills: ['readNumber', 'addSub', 'sequence', 'addSub'],
+      mcqSkills: ['readNumber', 'addSub', 'sequence', 'geometry'],
       calcSkills: ['addSub', 'addSub', 'addSub', 'addSub'],
       pairSkills: ['compare', 'compare'],
       pairTitle: 'Điền dấu >, <, = thích hợp vào chỗ chấm:',
@@ -93,7 +93,7 @@ const MATH_BLUEPRINTS: Record<Grade, Record<ExamPeriodId, MathExamBlueprint>> = 
       practiceTitle: 'Viết số thích hợp vào chỗ chấm:',
     },
     'cuoi-ki-1': {
-      mcqSkills: ['readNumber', 'addSub', 'time', 'sequence'],
+      mcqSkills: ['readNumber', 'addSub', 'time', 'geometry'],
       calcSkills: ['addSub', 'addSub', 'addSub', 'addSub'],
       pairSkills: ['compare', 'findX'],
       pairTitle: 'Điền dấu >, <, = hoặc tìm số thích hợp thay cho dấu ?:',
@@ -102,60 +102,60 @@ const MATH_BLUEPRINTS: Record<Grade, Record<ExamPeriodId, MathExamBlueprint>> = 
       practiceTitle: 'Viết số thích hợp vào dãy số:',
     },
     'giua-ki-2': {
-      mcqSkills: ['readNumber', 'readNumber', 'addSub', 'time'],
+      mcqSkills: ['readNumber', 'addSub', 'time', 'geometry'],
       calcSkills: ['addSub', 'addSub', 'addSub', 'addSub'],
       pairSkills: ['compare', 'compare'],
       pairTitle: 'Điền dấu >, <, = thích hợp vào chỗ chấm:',
-      practiceSkill: 'sequence',
-      practiceCount: 2,
-      practiceTitle: 'Viết số thích hợp vào dãy số:',
+      practiceSkill: 'geometry',
+      practiceCount: 1,
+      practiceTitle: 'Quan sát hình vẽ và viết câu trả lời:',
     },
     'cuoi-ki-2': {
-      mcqSkills: ['readNumber', 'addSub', 'time', 'findX'],
+      mcqSkills: ['readNumber', 'addSub', 'time', 'geometry'],
       calcSkills: ['addSub', 'addSub', 'addSub', 'addSub'],
       pairSkills: ['compare', 'findX'],
       pairTitle: 'Điền dấu >, <, = hoặc tìm số thích hợp thay cho dấu ?:',
-      practiceSkill: 'time',
-      practiceCount: 2,
-      practiceTitle: 'Xem đồng hồ, xem lịch rồi viết vào chỗ chấm:',
+      practiceSkill: 'geometry',
+      practiceCount: 1,
+      practiceTitle: 'Quan sát hình vẽ và thực hiện yêu cầu:',
     },
   },
   2: {
     'giua-ki-1': {
-      mcqSkills: ['readNumber', 'addSub', 'time', 'sequence'],
+      mcqSkills: ['readNumber', 'addSub', 'time', 'geometry'],
       calcSkills: ['addSub', 'addSub', 'addSub', 'addSub'],
-      pairSkills: ['findX', 'findX'],
-      pairTitle: 'Tìm số thích hợp thay cho dấu ?:',
-      practiceSkill: 'compare',
-      practiceCount: 2,
-      practiceTitle: 'Điền dấu >, <, = thích hợp vào chỗ chấm:',
+      pairSkills: ['findX', 'compare'],
+      pairTitle: 'Tìm số thích hợp hoặc điền dấu >, <, =:',
+      practiceSkill: 'geometry',
+      practiceCount: 1,
+      practiceTitle: 'Quan sát hình vẽ và thực hiện yêu cầu:',
     },
     'cuoi-ki-1': {
-      mcqSkills: ['readNumber', 'addSub', 'time', 'findX'],
+      mcqSkills: ['readNumber', 'addSub', 'time', 'geometry'],
       calcSkills: ['addSub', 'addSub', 'addSub', 'addSub'],
       pairSkills: ['findX', 'compare'],
       pairTitle: 'Tìm số thích hợp hoặc điền dấu >, <, =:',
-      practiceSkill: 'time',
-      practiceCount: 2,
-      practiceTitle: 'Viết câu trả lời thích hợp vào chỗ chấm:',
+      practiceSkill: 'geometry',
+      practiceCount: 1,
+      practiceTitle: 'Quan sát hình vẽ và thực hiện yêu cầu:',
     },
     'giua-ki-2': {
-      mcqSkills: ['readNumber', 'mulDiv', 'time', 'sequence'],
+      mcqSkills: ['readNumber', 'mulDiv', 'time', 'geometry'],
       calcSkills: ['addSub', 'addSub', 'mulDiv', 'mulDiv'],
-      pairSkills: ['findX', 'findX'],
-      pairTitle: 'Tìm số thích hợp thay cho dấu ?:',
-      practiceSkill: 'units',
-      practiceCount: 2,
-      practiceTitle: 'Viết số thích hợp vào chỗ chấm:',
+      pairSkills: ['findX', 'units'],
+      pairTitle: 'Tìm số thích hợp và đổi đơn vị đo:',
+      practiceSkill: 'geometry',
+      practiceCount: 1,
+      practiceTitle: 'Quan sát hình vẽ và thực hiện yêu cầu:',
     },
     'cuoi-ki-2': {
-      mcqSkills: ['readNumber', 'mulDiv', 'units', 'time'],
+      mcqSkills: ['readNumber', 'mulDiv', 'units', 'geometry'],
       calcSkills: ['addSub', 'addSub', 'mulDiv', 'mulDiv'],
-      pairSkills: ['findX', 'compare'],
-      pairTitle: 'Tìm số thích hợp hoặc điền dấu >, <, =:',
-      practiceSkill: 'units',
-      practiceCount: 2,
-      practiceTitle: 'Đổi các đơn vị đo sau:',
+      pairSkills: ['findX', 'units'],
+      pairTitle: 'Tìm số thích hợp và đổi đơn vị đo:',
+      practiceSkill: 'geometry',
+      practiceCount: 1,
+      practiceTitle: 'Quan sát hình vẽ và thực hiện yêu cầu:',
     },
   },
   3: {
@@ -178,7 +178,7 @@ const MATH_BLUEPRINTS: Record<Grade, Record<ExamPeriodId, MathExamBlueprint>> = 
       practiceTitle: 'Giải bài toán hình học sau:',
     },
     'giua-ki-2': {
-      mcqSkills: ['readNumber', 'mulDiv', 'time', 'units'],
+      mcqSkills: ['readNumber', 'mulDiv', 'time', 'geometry'],
       calcSkills: ['addSub', 'addSub', 'mulDiv', 'mulDiv'],
       pairSkills: ['findX', 'expression'],
       pairTitle: 'Tìm x và tính giá trị của biểu thức:',
@@ -198,7 +198,7 @@ const MATH_BLUEPRINTS: Record<Grade, Record<ExamPeriodId, MathExamBlueprint>> = 
   },
   4: {
     'giua-ki-1': {
-      mcqSkills: ['readNumber', 'addSub', 'units', 'time'],
+      mcqSkills: ['readNumber', 'addSub', 'time', 'geometry'],
       calcSkills: ['addSub', 'addSub', 'mulDiv', 'mulDiv'],
       pairSkills: ['findX', 'expression'],
       pairTitle: 'Tìm x và tính giá trị của biểu thức:',
@@ -216,13 +216,13 @@ const MATH_BLUEPRINTS: Record<Grade, Record<ExamPeriodId, MathExamBlueprint>> = 
       practiceTitle: 'Giải bài toán hình học sau:',
     },
     'giua-ki-2': {
-      mcqSkills: ['readNumber', 'mulDiv', 'fraction', 'units'],
+      mcqSkills: ['readNumber', 'fraction', 'units', 'geometry'],
       calcSkills: ['mulDiv', 'mulDiv', 'fraction', 'fraction'],
       pairSkills: ['findX', 'expression'],
       pairTitle: 'Tìm x và tính giá trị của biểu thức:',
-      practiceSkill: 'units',
-      practiceCount: 2,
-      practiceTitle: 'Viết số thích hợp vào chỗ chấm:',
+      practiceSkill: 'geometry',
+      practiceCount: 1,
+      practiceTitle: 'Giải bài toán hình học sau:',
     },
     'cuoi-ki-2': {
       mcqSkills: ['fraction', 'mulDiv', 'units', 'geometry'],
@@ -311,19 +311,23 @@ function numericDistractors(answer: string): string[] {
   }
 
   const value = Number(normalized);
-  const candidates = [
-    value + 1,
-    value - 1,
-    value + 10,
-    value - 10,
-    value + 2,
-    value + 5,
-    value * 10,
-    Math.floor(value / 10),
-    value + 100,
-  ];
+  const candidates =
+    value >= 1 && value <= 15
+      ? [value + 1, value - 1, value + 2, value - 2, value + 3, value + 4]
+      : [
+          value + 1,
+          value - 1,
+          value + 10,
+          value - 10,
+          value + 2,
+          value + 5,
+          value * 10,
+          Math.floor(value / 10),
+          value + 100,
+        ];
+  const minAllowed = value >= 1 && value <= 15 ? 1 : 0;
   return candidates
-    .filter((candidate) => candidate >= 0 && candidate !== value)
+    .filter((candidate) => candidate >= minAllowed && candidate !== value)
     .map((candidate) => `${prefix}${fmt(candidate)}${suffix}`);
 }
 
@@ -335,7 +339,11 @@ function makeMathMcq(skill: MathSkill, level: Level, rng: Rng, seen: Set<string>
   for (let attempt = 0; attempt < 10 && ['>', '<', '='].includes(base.answer); attempt++) {
     base = generator(level, rng);
   }
-  seen.add(`${base.prompt}|${base.answer}`);
+  seen.add(`${base.prompt}|${base.figure?.alt ?? ''}|${base.answer}`);
+
+  if (base.options) {
+    return withPoints(base, 1);
+  }
 
   const family = answerFamily(base.answer);
   const pool: string[] = family === 'numeric' || family === 'fraction' ? numericDistractors(base.answer) : [];
@@ -347,10 +355,13 @@ function makeMathMcq(skill: MathSkill, level: Level, rng: Rng, seen: Set<string>
     }
   }
   if (new Set(pool).size < 3) {
-    pool.push(...numericDistractors(base.answer), '0', '1', '10', '100');
+    pool.push(...numericDistractors(base.answer), '1', '2', '10', '100');
   }
 
-  return withPoints(choiceQuestion(rng, base.prompt, base.answer, pool), 1);
+  return withPoints(
+    { ...choiceQuestion(rng, base.prompt, base.answer, pool), ...(base.figure ? { figure: base.figure } : {}) },
+    1,
+  );
 }
 
 function buildMathExam(grade: Grade, period: ExamPeriod, seed: number): Exam {
@@ -359,8 +370,16 @@ function buildMathExam(grade: Grade, period: ExamPeriod, seed: number): Exam {
   const blueprint = MATH_BLUEPRINTS[grade][period.id];
   const seen = new Set<string>();
 
+  const pickOpenQuestion = (skill: MathSkill): Question => {
+    for (let attempt = 0; attempt < 20; attempt++) {
+      const candidate = MATH_SKILLS[skill](level, rng);
+      if (!candidate.options) return candidate;
+    }
+    return MATH_SKILLS[skill](level, rng);
+  };
+
   const pickSkill = (skill: MathSkill, points: number, writingLines?: number): ExamQuestion => {
-    const q = uniqueQuestions(1, () => MATH_SKILLS[skill](level, rng), seen)[0] ?? MATH_SKILLS[skill](level, rng);
+    const q = uniqueQuestions(1, () => pickOpenQuestion(skill), seen)[0] ?? pickOpenQuestion(skill);
     return withPoints(q, points, writingLines);
   };
 
@@ -368,7 +387,7 @@ function buildMathExam(grade: Grade, period: ExamPeriod, seed: number): Exam {
   const calcQuestions = blueprint.calcSkills.map((skill) => pickSkill(skill, 0.5));
   const pairQuestions = blueprint.pairSkills.map((skill) => pickSkill(skill, 0.5));
   const practicePoints = blueprint.practiceCount === 1 ? 1 : 0.5;
-  const practiceLines = blueprint.practiceCount === 1 ? 4 : undefined;
+  const practiceLines = blueprint.practiceCount === 1 ? (grade <= 2 ? 2 : 4) : undefined;
   const practiceQuestions = Array.from({ length: blueprint.practiceCount }, () =>
     pickSkill(blueprint.practiceSkill, practicePoints, practiceLines),
   );

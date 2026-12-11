@@ -2,6 +2,7 @@
 
 import { useRouter } from 'next/navigation';
 import { useState, useTransition } from 'react';
+import { GeometryDiagram } from '@/components/GeometryDiagram';
 import { formatNumber } from '@/lib/format';
 import type { Exam, ExamLanguage, ExamQuestion, ExamSection } from '@/lib/types';
 
@@ -134,6 +135,7 @@ export function ExamView({ exam, basePath }: ExamViewProps) {
                     {section.questions.map((question, qIndex) => (
                       <li key={qIndex}>
                         <strong>{SUB_LABELS[qIndex]})</strong> {question.prompt}
+                        {question.figure && <GeometryDiagram figure={question.figure} />}
                         <WritingLines count={question.writingLines} />
                       </li>
                     ))}
@@ -158,6 +160,7 @@ export function ExamView({ exam, basePath }: ExamViewProps) {
                           </strong>{' '}
                           {question.prompt}
                         </p>
+                        {question.figure && <GeometryDiagram figure={question.figure} />}
                         {question.options && (
                           <ul className="option-list">
                             {question.options.map((option, optIndex) => (

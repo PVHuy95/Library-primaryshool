@@ -13,10 +13,89 @@ export interface Level {
   semester: Semester;
 }
 
+/** Đường thẳng hoặc đoạn thẳng trên hình vẽ minh họa. */
+export interface DiagramLine {
+  x1: number;
+  y1: number;
+  x2: number;
+  y2: number;
+  dashed?: boolean;
+}
+
+/** Đa giác (tam giác, tứ giác, mặt khối hộp...) trên hình vẽ minh họa. */
+export interface DiagramPolygon {
+  points: ReadonlyArray<readonly [number, number]>;
+  fill?: string;
+  dashed?: boolean;
+}
+
+/** Hình tròn trên hình vẽ minh họa. */
+export interface DiagramCircle {
+  cx: number;
+  cy: number;
+  r: number;
+  fill?: string;
+}
+
+/** Điểm có chấm tròn và nhãn chữ cái (A, B, C, O, M...). */
+export interface DiagramPoint {
+  x: number;
+  y: number;
+  label?: string;
+  dx?: number;
+  dy?: number;
+}
+
+/** Nhãn chữ hoặc số đo cạnh (ví dụ "6 cm", "h = 4 dm"). */
+export interface DiagramText {
+  x: number;
+  y: number;
+  text: string;
+  anchor?: 'start' | 'middle' | 'end';
+}
+
+/** Kí hiệu góc vuông tại đỉnh (vx, vy) hướng về hai điểm (p1x, p1y) và (p2x, p2y). */
+export interface DiagramRightAngle {
+  vx: number;
+  vy: number;
+  p1x: number;
+  p1y: number;
+  p2x: number;
+  p2y: number;
+  size?: number;
+}
+
+/** Cung nhỏ đánh dấu góc tại đỉnh (vx, vy) từ tia p1 đến tia p2. */
+export interface DiagramArc {
+  vx: number;
+  vy: number;
+  p1x: number;
+  p1y: number;
+  p2x: number;
+  p2y: number;
+  radius?: number;
+}
+
+/** Dữ liệu hình vẽ SVG thuần JSON để hiển thị trên màn hình và in giấy A4. */
+export interface GeometryFigure {
+  width: number;
+  height: number;
+  alt: string;
+  polygons?: readonly DiagramPolygon[];
+  circles?: readonly DiagramCircle[];
+  lines?: readonly DiagramLine[];
+  rightAngles?: readonly DiagramRightAngle[];
+  arcs?: readonly DiagramArc[];
+  points?: readonly DiagramPoint[];
+  texts?: readonly DiagramText[];
+}
+
 /** Một câu hỏi trong phiếu ôn tập. */
 export interface Question {
   /** Nội dung câu hỏi (chỗ trống được thể hiện bằng dấu chấm). */
   prompt: string;
+  /** Hình vẽ hình học minh họa (nếu có). */
+  figure?: GeometryFigure;
   /** Các phương án trắc nghiệm (nếu có). */
   options?: string[];
   /** Đáp án đúng (với câu trắc nghiệm, là một phần tử trong `options`). */

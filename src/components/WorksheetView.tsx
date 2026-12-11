@@ -2,6 +2,7 @@
 
 import { useRouter } from 'next/navigation';
 import { useState, useTransition } from 'react';
+import { GeometryDiagram } from '@/components/GeometryDiagram';
 import { COUNT_OPTIONS } from '@/lib/constants';
 import type { Question, Worksheet } from '@/lib/types';
 
@@ -90,6 +91,7 @@ export function WorksheetView({ worksheet, basePath }: WorksheetViewProps) {
           {questions.map((question, index) => (
             <li key={index} className="question">
               <p className="question-prompt">{question.prompt}</p>
+              {question.figure && <GeometryDiagram figure={question.figure} />}
               {question.options && (
                 <ul className="option-list">
                   {question.options.map((option, optionIndex) => (

@@ -8,7 +8,7 @@ import { vocabularyUpTo } from '../src/lib/data/english';
 import { READING_PASSAGES } from '../src/lib/data/vietnamese-exam';
 import { EXAM_PERIODS, buildExam, totalExamPoints } from '../src/lib/exams';
 import { createRng } from '../src/lib/random';
-import { GRADES, type Question, type Semester, type SubjectId } from '../src/lib/types';
+import { GRADES, type GeometryFigure, type Question, type Semester, type SubjectId } from '../src/lib/types';
 
 const SEEDS_PER_CASE = 40;
 const COUNT = 30;
@@ -40,12 +40,49 @@ function validateEnglishData(): number {
   return errors;
 }
 
+function validateFigure(figure: GeometryFigure): string | null {
+  if (!Number.isFinite(figure.width) || !Number.isFinite(figure.height) || figure.width <= 0 || figure.height <= 0) {
+    return `Kích thước hình vẽ không hợp lệ: ${figure.width}x${figure.height}`;
+  }
+  if (!figure.alt.trim()) return 'Hình vẽ thiếu mô tả alt';
+
+  const elementCount =
+    (figure.polygons?.length ?? 0) +
+    (figure.circles?.length ?? 0) +
+    (figure.lines?.length ?? 0) +
+    (figure.points?.length ?? 0);
+  if (elementCount === 0) return 'Hình vẽ rỗng';
+
+  const inBounds = (x: number, y: number): boolean =>
+    Number.isFinite(x) && Number.isFinite(y) && x >= -10 && x <= figure.width + 10 && y >= -10 && y <= figure.height + 10;
+
+  for (const poly of figure.polygons ?? []) {
+    if (poly.points.some(([x, y]) => !inBounds(x, y))) return `Đa giác tràn khung: ${figure.alt}`;
+  }
+  for (const circle of figure.circles ?? []) {
+    if (!inBounds(circle.cx - circle.r, circle.cy - circle.r) || !inBounds(circle.cx + circle.r, circle.cy + circle.r)) {
+      return `Hình tròn tràn khung: ${figure.alt}`;
+    }
+  }
+  for (const line of figure.lines ?? []) {
+    if (!inBounds(line.x1, line.y1) || !inBounds(line.x2, line.y2)) return `Đoạn thẳng tràn khung: ${figure.alt}`;
+  }
+  for (const point of figure.points ?? []) {
+    if (!inBounds(point.x, point.y)) return `Điểm tràn khung: ${figure.alt}`;
+  }
+  return null;
+}
+
 function validate(question: Question, subject: SubjectId): string | null {
   const text = [question.prompt, question.answer, ...(question.options ?? [])].join(' | ');
   if (/NaN|undefined|Infinity|null/.test(text)) return `Giá trị lỗi: ${text}`;
   if (!question.prompt.trim() || !question.answer.trim()) return `Thiếu nội dung: ${text}`;
   if (subject === 'tieng-anh' && VIETNAMESE_CHARS.test(text)) {
     return `Câu hỏi Tiếng Anh có chứa tiếng Việt: ${text}`;
+  }
+  if (question.figure) {
+    const figureProblem = validateFigure(question.figure);
+    if (figureProblem) return figureProblem;
   }
   if (question.options) {
     if (!question.options.includes(question.answer)) return `Đáp án không nằm trong phương án: ${text}`;
@@ -89,11 +126,19 @@ function validateAllExams(): number {
                   errors++;
                   console.error(`  ✗ Đề ${subject.id} lớp ${grade} ${period.id} seed ${seed}: ${problem}`);
                 }
-                if (prompts.has(q.prompt)) {
+                const promptKey = `${q.prompt}|${q.figure?.alt ?? ''}`;
+                if (prompts.has(promptKey)) {
                   errors++;
                   console.error(`  ✗ Trùng câu hỏi trong đề ${subject.id} lớp ${grade} ${period.id} seed ${seed}: ${q.prompt}`);
                 }
-                prompts.add(q.prompt);
+                prompts.add(promptKey);
+              }
+            }
+            if (subject.id === 'toan') {
+              const hasFigure = exam.sections.some((s) => s.questions.some((q) => Boolean(q.figure)));
+              if (!hasFigure) {
+                errors++;
+                console.error(`  ✗ Đề Toán lớp ${grade} ${period.id} seed ${seed} thiếu câu hỏi Hình học có hình vẽ`);
               }
             }
             if (seed === 1) {
@@ -185,6 +230,10 @@ async function main(): Promise<void> {
             if (problem) {
               errors++;
               console.error(`  ✗ ${topic.id} lớp ${grade} seed ${seed}: ${problem}`);
+            }
+            if ((topic.id === 'hinh-hoc-truc-quan' || topic.id === 'hinh-hoc') && !question.figure) {
+              errors++;
+              console.error(`  ✗ ${topic.id} lớp ${grade} seed ${seed}: thiếu hình vẽ minh họa`);
             }
           }
         } catch (error) {

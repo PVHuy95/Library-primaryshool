@@ -44,7 +44,7 @@ export function uniqueQuestions<T extends Question>(
 
   for (let attempt = 0; attempt < maxAttempts && questions.length < count; attempt++) {
     const question = factory();
-    const key = `${question.prompt}|${question.answer}`;
+    const key = `${question.prompt}|${question.figure?.alt ?? ''}|${question.answer}`;
     if (seen.has(key)) continue;
     seen.add(key);
     questions.push(question);
