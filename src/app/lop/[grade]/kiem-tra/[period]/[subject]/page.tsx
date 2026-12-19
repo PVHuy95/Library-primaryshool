@@ -35,7 +35,18 @@ export default async function ExamPage({ params, searchParams }: ExamPageProps) 
     redirect(`${basePath}?seed=${randomSeed()}`);
   }
 
-  const exam = buildExam(subject, grade, period, seed);
+  const rawSkip = typeof query.skip === 'string' ? query.skip : '';
+  const excludedPassages = rawSkip
+    ? new Set(
+        rawSkip
+          .split('|')
+          .map((item) => item.trim())
+          .filter(Boolean)
+          .slice(0, 8),
+      )
+    : undefined;
+
+  const exam = buildExam(subject, grade, period, seed, excludedPassages);
 
   return (
     <>

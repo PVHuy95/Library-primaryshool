@@ -391,7 +391,11 @@ function buildMathExam(grade: Grade, period: ExamPeriod, seed: number): Exam {
   const practiceQuestions = Array.from({ length: blueprint.practiceCount }, () =>
     pickSkill(blueprint.practiceSkill, practicePoints, practiceLines),
   );
-  const wordProblem = pickSkill('wordProblem', 2, 5);
+  const wordProblem = pickSkill('wordProblem', 1.5, 5);
+  // Lớp 2 luôn đưa dạng "Chọn 3 số trong 5 số có tổng bằng X" vào câu nâng cao;
+  // các khối khác dùng bộ Toán nâng cao theo đúng lớp & học kì.
+  const bonusSkill: MathSkill = grade === 2 ? 'pick3Of5Sum' : 'advanced';
+  const bonusQuestion = pickSkill(bonusSkill, 0.5, 2);
 
   const sections: ExamSection[] = [
     {
@@ -421,6 +425,11 @@ function buildMathExam(grade: Grade, period: ExamPeriod, seed: number): Exam {
       style: 'numbered',
       questions: [wordProblem],
     },
+    {
+      title: 'Bài toán nâng cao – Tư duy:',
+      style: 'numbered',
+      questions: [bonusQuestion],
+    },
   ];
 
   return {
@@ -447,44 +456,50 @@ interface VietnameseSkillSlot {
 const VIETNAMESE_LANGUAGE_SLOTS: Record<Grade, readonly VietnameseSkillSlot[]> = {
   1: [
     { skill: 'spelling', points: 0.75 },
-    { skill: 'spelling', points: 0.75 },
+    { skill: 'advanced', points: 0.75 },
     { skill: 'sentenceOrder', points: 1.5, writingLines: 2 },
   ],
   2: [
-    { skill: 'spelling', points: 0.75 },
-    { skill: 'wordClass', points: 0.75 },
+    { skill: 'spelling', points: 0.5 },
+    { skill: 'wordClass', points: 0.5 },
     { skill: 'antonym', points: 0.5 },
+    { skill: 'advanced', points: 0.5 },
     { skill: 'sentenceOrder', points: 1, writingLines: 2 },
   ],
   3: [
     { skill: 'spelling', points: 0.5 },
     { skill: 'wordClass', points: 0.5 },
     { skill: 'synonym', points: 0.5 },
-    { skill: 'antonym', points: 0.5 },
-    { skill: 'proverb', points: 1 },
+    { skill: 'proverb', points: 0.75 },
+    { skill: 'advanced', points: 0.75 },
   ],
   4: [
     { skill: 'spelling', points: 0.5 },
     { skill: 'wordClass', points: 0.5 },
     { skill: 'synonym', points: 0.5 },
-    { skill: 'antonym', points: 0.5 },
-    { skill: 'proverb', points: 1 },
+    { skill: 'proverb', points: 0.75 },
+    { skill: 'advanced', points: 0.75 },
   ],
   5: [
     { skill: 'spelling', points: 0.5 },
     { skill: 'wordClass', points: 0.5 },
     { skill: 'synonym', points: 0.5 },
-    { skill: 'antonym', points: 0.5 },
-    { skill: 'proverb', points: 1 },
+    { skill: 'proverb', points: 0.75 },
+    { skill: 'advanced', points: 0.75 },
   ],
 };
 
-const ESSAY_LINES_BY_GRADE: Record<Grade, number> = { 1: 4, 2: 5, 3: 7, 4: 10, 5: 10 };
+const ESSAY_LINES_BY_GRADE: Record<Grade, number> = { 1: 4, 2: 6, 3: 7, 4: 10, 5: 10 };
 
-function buildVietnameseExam(grade: Grade, period: ExamPeriod, seed: number): Exam {
+function buildVietnameseExam(
+  grade: Grade,
+  period: ExamPeriod,
+  seed: number,
+  excludedPassages?: ReadonlySet<string>,
+): Exam {
   const rng = createRng(seed);
   const level: Level = { grade, semester: period.semester };
-  const passage = pickReadingPassage(grade, period, rng);
+  const passage = pickReadingPassage(grade, period, rng, excludedPassages);
   const sampledChoices = rng.sample(passage.questions, Math.min(4, passage.questions.length));
   const openQuestion = rng.pick(passage.openQuestions);
 
@@ -571,7 +586,12 @@ function englishSemesterPool(grade: Grade, period: ExamPeriod): {
   return { focused: focused.length >= 8 ? focused : full, full };
 }
 
-function buildEnglishExam(grade: Grade, period: ExamPeriod, seed: number): Exam {
+function buildEnglishExam(
+  grade: Grade,
+  period: ExamPeriod,
+  seed: number,
+  excludedPassages?: ReadonlySet<string>,
+): Exam {
   const rng = createRng(seed);
   const { focused, full } = englishSemesterPool(grade, period);
   const preferredCategories = new Set(ENGLISH_SEMESTER_CATEGORIES[grade][period.semester]);
@@ -596,7 +616,11 @@ function buildEnglishExam(grade: Grade, period: ExamPeriod, seed: number): Exam 
 
   // PART II: Reading (3.0 points = 3 questions × 1.0 point)
   const passages = ENGLISH_PASSAGES.filter((p) => p.grade === grade && p.semester === period.semester);
-  const passage = rng.pick(passages);
+  const freshPassages =
+    excludedPassages && excludedPassages.size > 0
+      ? passages.filter((p) => !excludedPassages.has(p.title))
+      : passages;
+  const passage = rng.pick(freshPassages.length > 0 ? freshPassages : passages);
   const readingQuestions = passage.questions.map((item) => tupleToChoice(rng, item, 1));
 
   // PART III: Writing (3.0 points)
@@ -681,11 +705,17 @@ function buildEnglishExam(grade: Grade, period: ExamPeriod, seed: number): Exam 
 // Hàm tạo đề kiểm tra chung
 // ---------------------------------------------------------------------------
 
-export function buildExam(subject: Subject, grade: Grade, period: ExamPeriod, seed: number): Exam {
+export function buildExam(
+  subject: Subject,
+  grade: Grade,
+  period: ExamPeriod,
+  seed: number,
+  excludedPassages?: ReadonlySet<string>,
+): Exam {
   const builders: Record<SubjectId, () => Exam> = {
     toan: () => buildMathExam(grade, period, seed),
-    'tieng-viet': () => buildVietnameseExam(grade, period, seed),
-    'tieng-anh': () => buildEnglishExam(grade, period, seed),
+    'tieng-viet': () => buildVietnameseExam(grade, period, seed, excludedPassages),
+    'tieng-anh': () => buildEnglishExam(grade, period, seed, excludedPassages),
   };
   return builders[subject.id]();
 }

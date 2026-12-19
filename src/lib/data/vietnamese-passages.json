@@ -1074,5 +1074,1003 @@
       ["Theo em, vì sao hình ảnh cây tre dù mộc mạc, bình dị nhưng lại trở thành biểu tượng thiêng liêng của làng quê và tâm hồn Việt Nam?", "Vì tre gắn bó máu thịt với đời sống lao động, chiến đấu của dân tộc suốt ngàn năm và mang dáng vẻ ngay thẳng, kiên cường giống phẩm chất người Việt."],
       ["Viết một câu văn có sử dụng biện pháp nhân hóa để nói về lũy tre làng.", "Ví dụ: Lũy tre xanh đầu làng dang rộng vòng tay rì rào đón con cháu đi xa trở về."]
     ]
+  },
+  {
+    "grade": 1,
+    "semester": 1,
+    "period": "midterm",
+    "theme": "Học vần – Gia đình thương yêu",
+    "title": "Bữa cơm nhà bé",
+    "source": "Theo chủ điểm SGK Kết nối tri thức Lớp 1",
+    "text": "Chiều về, mẹ nấu cơm trong bếp. Bé giúp mẹ xếp bát và đũa lên bàn. Bố đi làm về khen bé khéo tay. Cả nhà cùng ăn cơm thật vui vẻ.",
+    "questions": [
+      ["Mẹ đang làm gì trong bếp?", "Nấu cơm", "Giặt áo", "Quét sân", "Tưới cây"],
+      ["Bé đã làm gì giúp mẹ?", "Xếp bát và đũa lên bàn", "Đi chợ mua rau", "Rửa xe đạp", "Hái hoa ngoài vườn"],
+      ["Ai khen bé khéo tay?", "Bố", "Cô giáo", "Anh trai", "Bác hàng xóm"],
+      ["Không khí bữa cơm nhà bé như thế nào?", "Thật vui vẻ", "Rất buồn tẻ", "Ồn ào cãi cọ", "Vắng vẻ"],
+      ["Bữa cơm diễn ra vào buổi nào?", "Buổi chiều", "Sáng sớm", "Giữa trưa", "Đêm khuya"]
+    ],
+    "openQuestions": [
+      ["Trước bữa cơm, em thường giúp bố mẹ việc gì?", "Ví dụ: Em lau bàn và lấy bát đũa giúp mẹ."],
+      ["Viết 1 câu nói về gia đình của em.", "Ví dụ: Gia đình em có bốn người và rất yêu thương nhau."]
+    ]
+  },
+  {
+    "grade": 1,
+    "semester": 1,
+    "period": "midterm",
+    "theme": "Học vần – Thế giới loài vật",
+    "title": "Chú mèo mướp",
+    "source": "Theo chủ điểm SGK Kết nối tri thức Lớp 1",
+    "text": "Nhà Lan có một chú mèo mướp. Mèo có đôi mắt tròn xoe và bộ ria dài. Ban ngày mèo thích nằm sưởi nắng ngoài hiên. Đêm đến, mèo đi rình bắt chuột rất giỏi.",
+    "questions": [
+      ["Nhà bạn nào có chú mèo mướp?", "Nhà Lan", "Nhà Nam", "Nhà Bình", "Nhà Hà"],
+      ["Đôi mắt của chú mèo như thế nào?", "Tròn xoe", "Híp lại", "Vuông vức", "Màu đỏ"],
+      ["Ban ngày mèo thích làm gì?", "Nằm sưởi nắng ngoài hiên", "Bơi dưới ao", "Trèo lên mái trường", "Chạy ra chợ"],
+      ["Đêm đến mèo làm việc gì rất giỏi?", "Rình bắt chuột", "Gáy báo sáng", "Kéo xe gỗ", "Đẻ trứng"],
+      ["Ngoài đôi mắt tròn xoe, mèo còn có gì?", "Bộ ria dài", "Đôi cánh to", "Cặp sừng cong", "Chiếc vòi dài"]
+    ],
+    "openQuestions": [
+      ["Kể tên một con vật có ích trong gia đình mà em biết.", "Ví dụ: Con mèo bắt chuột, con chó giữ nhà."],
+      ["Viết 1 câu tả chú mèo hoặc chú chó nhà em.", "Ví dụ: Chú chó nhà em có bộ lông vàng rất mượt."]
+    ]
+  },
+  {
+    "grade": 1,
+    "semester": 1,
+    "period": "final",
+    "theme": "Học vần – Trường lớp mến yêu",
+    "title": "Giờ học vẽ",
+    "source": "Theo chủ điểm SGK Kết nối tri thức Lớp 1",
+    "text": "Hôm nay lớp Một A có giờ học vẽ. Minh vẽ ông mặt trời đỏ rực và đám mây trắng. Chi vẽ ngôi nhà có mái ngói đỏ và hàng cây xanh. Cô giáo khen bức tranh của hai bạn rất tươi đẹp.",
+    "questions": [
+      ["Lớp Một A hôm nay học môn gì?", "Học vẽ", "Học hát", "Học bơi", "Thể dục"],
+      ["Minh đã vẽ những gì trong tranh?", "Ông mặt trời đỏ rực và đám mây trắng", "Con tàu trên biển", "Đàn cá đang bơi", "Chiếc xe đạp mới"],
+      ["Ngôi nhà bạn Chi vẽ có mái ngói màu gì?", "Màu đỏ", "Màu xanh", "Màu vàng", "Màu đen"],
+      ["Bên cạnh ngôi nhà, Chi còn vẽ thêm gì?", "Hàng cây xanh", "Dãy núi cao", "Cây cầu sắt", "Đàn gà con"],
+      ["Cô giáo khen tranh của hai bạn thế nào?", "Rất tươi đẹp", "Hơi nhỏ", "Còn thiếu màu", "Chưa xong"]
+    ],
+    "openQuestions": [
+      ["Nếu học vẽ, em thích vẽ bức tranh về cảnh gì?", "Ví dụ: Em thích vẽ vườn hoa nhiều màu sắc."],
+      ["Kể tên hai đồ dùng em cần khi học vẽ.", "Ví dụ: Bút chì màu và giấy vẽ."]
+    ]
+  },
+  {
+    "grade": 1,
+    "semester": 1,
+    "period": "final",
+    "theme": "Học vần – Truyện ngụ ngôn",
+    "title": "Cáo và Quạ",
+    "source": "Truyện ngụ ngôn (Chương trình Tiếng Việt Lớp 1)",
+    "text": "Quạ ngậm một miếng phô mai đậu trên cành cây cao. Cáo đi qua nhìn thấy liền nghĩ cách lừa Quạ. Cáo ngọt ngào khen Quạ có bộ lông đen mượt và giọng hát hay nhất khu rừng. Quạ thích chí mở miệng cất tiếng hát. Miếng phô mai rơi ngay xuống đất, Cáo vội ngoạm lấy rồi chạy biến vào rừng.",
+    "questions": [
+      ["Quạ đang ngậm thứ gì khi đậu trên cành cây?", "Một miếng phô mai", "Một quả táo đỏ", "Một hạt thóc vàng", "Một chiếc lá xanh"],
+      ["Cáo đã làm gì để lừa Quạ?", "Ngọt ngào khen Quạ đẹp và hát hay", "Leo lên cây giật lấy phô mai", "Rung thật mạnh gốc cây", "Đổi quả chuối lấy phô mai"],
+      ["Vì sao miếng phô mai bị rơi xuống đất?", "Vì Quạ thích chí mở miệng cất tiếng hát", "Vì cành cây bị gió thổi gãy", "Vì Quạ muốn chia cho Cáo", "Vì Quạ ngủ quên trên cành"],
+      ["Khi phô mai rơi xuống, Cáo đã làm gì?", "Vội ngoạm lấy rồi chạy biến vào rừng", "Trả lại ngay cho Quạ", "Gọi các bạn tới ăn cùng", "Bỏ đi không thèm lấy"],
+      ["Câu chuyện khuyên chúng ta điều gì?", "Không nên tin vào những lời khen nịnh nọt giả dối", "Không nên đậu trên cành cây cao", "Phải tập hát thật to mỗi ngày", "Không nên ăn phô mai"]
+    ],
+    "openQuestions": [
+      ["Em thấy con Cáo trong truyện là con vật như thế nào?", "Con Cáo rất gian xảo, hay nói lời nịnh nọt để lừa người khác."],
+      ["Nếu là bạn Quạ, em sẽ làm gì khi nghe Cáo khen?", "Em sẽ giữ chặt miếng phô mai và không mắc lừa lời nịnh nọt của Cáo."]
+    ]
+  },
+  {
+    "grade": 1,
+    "semester": 1,
+    "period": "both",
+    "theme": "Học vần – Thiên nhiên quanh em",
+    "title": "Vườn rau của bà",
+    "source": "Theo chủ điểm SGK Kết nối tri thức Lớp 1",
+    "text": "Sau nhà bà có một mảnh vườn nhỏ. Bà trồng rau cải xanh, cà chua đỏ và mấy luống hành thơm. Sáng chủ nhật, bé theo bà ra vườn tưới nước cho rau. Luống rau nào cũng xanh mướt nhờ bàn tay chăm sóc của hai bà cháu.",
+    "questions": [
+      ["Mảnh vườn của bà nằm ở đâu?", "Sau nhà bà", "Trước cổng trường", "Ngoài bờ biển", "Trên sân thượng"],
+      ["Bà trồng những loại cây nào trong vườn?", "Rau cải, cà chua và hành", "Hoa đào, hoa mai", "Cây bàng, cây phượng", "Cây thông, cây tùng"],
+      ["Bé ra vườn giúp bà vào lúc nào?", "Sáng chủ nhật", "Tối thứ Hai", "Trưa thứ Sáu", "Đêm khuya"],
+      ["Bé làm việc gì phụ giúp bà?", "Tưới nước cho rau", "Gặt lúa ngoài đồng", "Chặt cành cây to", "Sửa hàng rào gỗ"],
+      ["Nhờ được chăm sóc, các luống rau trông như thế nào?", "Xanh mướt", "Vàng úa", "Khô héo", "Rụng hết lá"]
+    ],
+    "openQuestions": [
+      ["Kể tên hai loại rau hoặc quả mà em thích ăn.", "Ví dụ: Rau muống và quả cà chua."],
+      ["Viết 1 câu kể về việc em giúp ông bà.", "Ví dụ: Em giúp bà tưới rau và nhặt lá rụng ngoài sân."]
+    ]
+  },
+  {
+    "grade": 1,
+    "semester": 2,
+    "period": "midterm",
+    "theme": "Tôi và các bạn",
+    "title": "Cùng nhau quét sân",
+    "source": "Theo chủ điểm Tôi và các bạn – Kết nối tri thức Lớp 1",
+    "text": "Sáng thứ Hai, lá bàng rụng nhiều trên sân trường. Cả tổ Một cùng nhau cầm chổi quét sân. Bạn Dũng quét lá thành từng đống nhỏ. Bạn Ngọc và bạn Tú hốt lá bỏ gọn vào thùng rác. Chỉ một lát sau, sân trường đã sạch bong.",
+    "questions": [
+      ["Lá cây gì rụng nhiều trên sân trường sáng thứ Hai?", "Lá bàng", "Lá thông", "Lá dừa", "Lá sen"],
+      ["Tổ nào cùng nhau quét sân trường?", "Tổ Một", "Tổ Hai", "Tổ Ba", "Tổ Bốn"],
+      ["Bạn Dũng làm việc gì?", "Quét lá thành từng đống nhỏ", "Tưới nước cho hoa", "Lau bảng trong lớp", "Kê lại bàn ghế"],
+      ["Bạn Ngọc và bạn Tú làm việc gì?", "Hốt lá bỏ gọn vào thùng rác", "Chơi nhảy dây", "Đọc truyện dưới gốc cây", "Đánh trống vào lớp"],
+      ["Nhờ các bạn cùng làm, sân trường trở nên thế nào?", "Sạch bong", "Nhiều lá hơn", "Ướt sũng nước", "Bụi bặm hơn"]
+    ],
+    "openQuestions": [
+      ["Ở lớp, em đã cùng các bạn làm việc trực nhật nào?", "Ví dụ: Em lau bảng và quét lớp cùng các bạn trong tổ."],
+      ["Vì sao chúng ta nên bỏ rác đúng nơi quy định?", "Để giữ cho trường lớp luôn sạch đẹp và bảo vệ môi trường."]
+    ]
+  },
+  {
+    "grade": 1,
+    "semester": 2,
+    "period": "midterm",
+    "theme": "Điều em cần biết",
+    "title": "Qua đường an toàn",
+    "source": "Theo chủ điểm Điều em cần biết – Kết nối tri thức Lớp 1",
+    "text": "Trên đường đi học về, bố dắt tay bé đi bộ trên vỉa hè. Khi tới ngã tư, đèn tín hiệu giao thông đang bật màu đỏ. Hai bố con dừng lại chờ bên lề đường. Khi đèn chuyển sang màu xanh, bố nắm tay bé bước qua đường đúng vạch kẻ trắng.",
+    "questions": [
+      ["Hai bố con đi bộ ở đâu trên đường về nhà?", "Trên vỉa hè", "Giữa lòng đường", "Trên đường ray tàu", "Trong công viên"],
+      ["Khi tới ngã tư, đèn giao thông đang bật màu gì?", "Màu đỏ", "Màu xanh", "Màu tím", "Màu trắng"],
+      ["Thấy đèn đỏ, hai bố con đã làm gì?", "Dừng lại chờ bên lề đường", "Chạy thật nhanh qua đường", "Vẫy xe dừng lại", "Quay ngược về trường"],
+      ["Khi nào hai bố con mới bước qua đường?", "Khi đèn chuyển sang màu xanh", "Khi đèn bật màu đỏ", "Khi đường có nhiều ô tô chạy nhanh", "Khi trời tối hẳn"],
+      ["Hai bố con sang đường ở vị trí nào?", "Đúng vạch kẻ trắng dành cho người đi bộ", "Bất cứ chỗ nào tiện", "Trèo qua dải phân cách", "Đi phía sau xe tải"]
+    ],
+    "openQuestions": [
+      ["Đèn giao thông có mấy màu? Đó là những màu nào?", "Đèn giao thông có 3 màu: đỏ, vàng và xanh."],
+      ["Khi ngồi sau xe máy của bố mẹ, em cần làm gì để an toàn?", "Em phải đội mũ bảo hiểm cài quai đúng cách và ôm chặt bố mẹ."]
+    ]
+  },
+  {
+    "grade": 1,
+    "semester": 2,
+    "period": "final",
+    "theme": "Bài học từ cuộc sống",
+    "title": "Bó đũa",
+    "source": "Truyện ngụ ngôn Việt Nam (Chương trình Tiếng Việt Tiểu học)",
+    "text": "Ngày xưa có một người cha thấy các con hay cãi nhau liền gọi cả nhà lại, đưa ra một bó đũa và bảo ai bẻ gãy được sẽ có thưởng. Các con lần lượt cố sức bẻ nhưng chẳng ai bẻ nổi. Người cha liền cởi dây buộc, rút từng chiếc đũa ra bẻ gãy rất dễ dàng. Ông ôn tồn khuyên các con: chia lẻ ra thì yếu, hợp lại thành một bó thì mạnh, anh em phải biết đoàn kết yêu thương nhau.",
+    "questions": [
+      ["Vì sao người cha gọi các con lại và đưa ra một bó đũa?", "Vì thấy các con hay cãi nhau, muốn dạy bài học về sự đoàn kết", "Vì nhà hết củi nhóm bếp", "Vì muốn thử xem ai khỏe nhất làng", "Vì bó đũa đã bị hỏng"],
+      ["Khi bẻ cả bó đũa buộc chặt, kết quả thế nào?", "Chẳng ai bẻ gãy nổi", "Người anh cả bẻ gãy ngay", "Bó đũa tự gãy làm đôi", "Người em út bẻ gãy dễ dàng"],
+      ["Người cha đã làm cách nào để bẻ gãy được đũa?", "Cởi dây buộc rồi rút từng chiếc ra bẻ", "Dùng búa đập mạnh", "Nhờ hàng xóm bẻ hộ", "Ngâm bó đũa vào nước"],
+      ["Người cha muốn khuyên các con điều gì?", "Anh em phải đoàn kết, yêu thương nhau mới có sức mạnh", "Mỗi người nên giữ riêng đồ của mình", "Không nên dùng đũa tre", "Cần tập thể dục để bẻ đũa"],
+      ["Câu tục ngữ nào gần nghĩa với bài học trong truyện?", "Đoàn kết là sức mạnh", "Ăn quả nhớ kẻ trồng cây", "Uống nước nhớ nguồn", "Gần mực thì đen"]
+    ],
+    "openQuestions": [
+      ["Ở lớp học, em làm gì để thể hiện tinh thần đoàn kết với bạn bè?", "Ví dụ: Em hòa thuận, giúp đỡ bạn và cùng nhau hoàn thành việc chung của lớp."],
+      ["Viết 1 câu nói về tình cảm giữa anh, chị, em trong gia đình.", "Ví dụ: Anh em trong nhà phải luôn yêu thương và nhường nhịn nhau."]
+    ]
+  },
+  {
+    "grade": 1,
+    "semester": 2,
+    "period": "final",
+    "theme": "Thế giới trong mắt em",
+    "title": "Chú ong chăm chỉ",
+    "source": "Theo chủ điểm Thế giới trong mắt em – Kết nối tri thức Lớp 1",
+    "text": "Sáng sớm, khi sương còn đọng trên cánh hoa, chú ong vàng đã vỗ cánh bay đi tìm mật. Ong ghé thăm hoa hồng, hoa cúc rồi bay sang vườn nhãn thơm lừng. Chú hút từng giọt mật ngọt mang về tổ xây nên những tầng mật vàng óng. Ai cũng yêu quý chú ong nhỏ siêng năng, cần cù.",
+    "questions": [
+      ["Chú ong vàng bắt đầu đi tìm mật vào lúc nào?", "Sáng sớm, khi sương còn đọng trên cánh hoa", "Buổi tối khi trời tối mịt", "Giữa trưa nắng gắt", "Chỉ đi vào ngày mưa bão"],
+      ["Ong đã ghé thăm những loài hoa nào?", "Hoa hồng, hoa cúc và hoa nhãn", "Hoa sen và hoa súng", "Hoa phượng và hoa gạo", "Hoa đào và hoa mai"],
+      ["Ong mang mật ngọt về tổ để làm gì?", "Xây nên những tầng mật vàng óng", "Đổi lấy hạt thóc", "Tưới cho lá cây", "Cất dưới lòng đất"],
+      ["Vì sao mọi người đều yêu quý chú ong?", "Vì ong siêng năng, cần cù làm ra mật ngọt", "Vì ong có tiếng hót rất hay", "Vì ong rất to lớn", "Vì ong biết bắt chuột"],
+      ["Từ nào cùng nghĩa với từ “siêng năng” trong bài?", "Cần cù", "Lười biếng", "Vội vàng", "Nhút nhát"]
+    ],
+    "openQuestions": [
+      ["Em học được đức tính tốt nào từ chú ong vàng?", "Em học tính chăm chỉ, siêng năng, dậy sớm làm việc tốt."],
+      ["Đặt một câu có từ “chăm chỉ”.", "Ví dụ: Bé Na rất chăm chỉ tập đọc mỗi tối."]
+    ]
+  },
+  {
+    "grade": 1,
+    "semester": 2,
+    "period": "both",
+    "theme": "Đất nước và con người",
+    "title": "Ruộng bậc thang quê em",
+    "source": "Theo chủ điểm Đất nước và con người – Kết nối tri thức Lớp 1",
+    "text": "Quê của Páo ở vùng núi cao phía Bắc. Quanh bản có những thửa ruộng bậc thang xếp tầng tầng lớp lớp trên sườn đồi. Mùa lúa non, ruộng xanh mướt một màu. Đến mùa lúa chín, cả sườn núi rực lên màu vàng óng tuyệt đẹp. Páo rất yêu cảnh đẹp quê hương mình.",
+    "questions": [
+      ["Quê của bạn Páo ở vùng nào?", "Vùng núi cao phía Bắc", "Vùng ven biển miền Trung", "Giữa thành phố lớn", "Trên một hòn đảo nhỏ"],
+      ["Ruộng bậc thang được xếp như thế nào trên sườn đồi?", "Tầng tầng lớp lớp", "Bằng phẳng như mặt sân", "Nằm sâu dưới đáy hồ", "Đặt trong nhà kính"],
+      ["Vào mùa lúa non, ruộng bậc thang có màu gì?", "Xanh mướt", "Vàng óng", "Đỏ rực", "Trắng xóa"],
+      ["Khi lúa chín, cả sườn núi chuyển sang màu gì?", "Màu vàng óng", "Màu tím biếc", "Màu nâu đất", "Màu đen sẫm"],
+      ["Tình cảm của Páo đối với quê hương như thế nào?", "Rất yêu cảnh đẹp quê hương mình", "Chưa từng ra thăm ruộng", "Không thích vùng núi", "Chỉ thích đi chơi xa"]
+    ],
+    "openQuestions": [
+      ["Quê em hoặc nơi em đang sống có cảnh đẹp gì? Viết 1 câu kể lại.", "Ví dụ: Quê em có bờ biển cát trắng và hàng dừa xanh mát."],
+      ["Từ nào trong bài chỉ màu sắc của lúa chín?", "Vàng óng."]
+    ]
+  },
+  {
+    "grade": 2,
+    "semester": 1,
+    "period": "midterm",
+    "theme": "Em lớn lên từng ngày",
+    "title": "Chiếc đồng hồ báo thức",
+    "source": "Theo chủ điểm Em lớn lên từng ngày – Kết nối tri thức Lớp 2",
+    "text": "Lên lớp Hai, bố tặng Hùng một chiếc đồng hồ báo thức hình chú gà trống màu vàng rất ngộ nghĩnh. Hằng tối, Hùng tự vặn kim hẹn giờ lúc sáu giờ sáng. Đúng giờ, tiếng chuông “reng reng” vang lên giòn giã gọi Hùng thức dậy. Hùng bật dậy ngay, tự gấp chăn màn gọn gàng rồi đánh răng, ăn sáng. Nhờ có người bạn nhỏ ấy, Hùng không bao giờ đi học muộn nữa.",
+    "questions": [
+      ["Nhân dịp nào bố tặng Hùng chiếc đồng hồ báo thức?", "Khi Hùng lên lớp Hai", "Khi Hùng đỗ giải Nhất vẽ tranh", "Vào ngày Tết Trung thu", "Khi Hùng đi nghỉ mát về"],
+      ["Chiếc đồng hồ báo thức có hình dáng như thế nào?", "Hình chú gà trống màu vàng ngộ nghĩnh", "Hình con mèo trắng có nơ đỏ", "Hình ngôi nhà mái xanh", "Hình chiếc ô tô màu đỏ"],
+      ["Hùng hẹn giờ báo thức vào lúc mấy giờ sáng?", "Sáu giờ sáng", "Năm giờ sáng", "Bảy giờ sáng", "Tám giờ sáng"],
+      ["Khi chuông đồng hồ reo, Hùng đã làm gì đầu tiên?", "Bật dậy ngay và tự gấp chăn màn gọn gàng", "Tắt chuông rồi ngủ tiếp", "Gọi mẹ vào gấp chăn hộ", "Ngồi xem phim hoạt hình"],
+      ["Nhờ chiếc đồng hồ báo thức, Hùng rèn được thói quen tốt nào?", "Tự giác dậy sớm và không bao giờ đi học muộn", "Hát hay hơn các bạn", "Chạy nhanh hơn trong giờ thể dục", "Nấu cơm ngon hơn"],
+      ["Cụm từ “người bạn nhỏ ấy” trong câu cuối chỉ đồ vật nào?", "Chiếc đồng hồ báo thức", "Chú gà trống ngoài vườn", "Người em trai của Hùng", "Chiếc cặp sách mới"]
+    ],
+    "openQuestions": [
+      ["Em đã tự làm được những việc gì mỗi sáng để bố mẹ đỡ vất vả?", "Ví dụ: Em tự gấp chăn màn, tự vệ sinh cá nhân và tự chuẩn bị cặp sách."],
+      ["Đặt một câu kể về một đồ dùng gắn bó với em hằng ngày.", "Ví dụ: Chiếc cặp sách màu xanh luôn theo em đến trường mỗi ngày."]
+    ]
+  },
+  {
+    "grade": 2,
+    "semester": 1,
+    "period": "midterm",
+    "theme": "Đi học vui sao",
+    "title": "Cô giáo lớp Hai của em",
+    "source": "Theo chủ điểm Đi học vui sao – Kết nối tri thức Lớp 2",
+    "text": "Cô giáo chủ nhiệm lớp Hai của em tên là cô Thảo. Cô có nụ cười thật hiền và ánh mắt luôn ánh lên vẻ dịu dàng. Mỗi khi có bạn viết nét chữ chưa tròn hay làm nhầm phép tính, cô đều nhẹ nhàng đến tận bàn cầm tay chỉ bảo cặn kẽ. Giờ kể chuyện, giọng cô truyền cảm đưa cả lớp như bước vào khu rừng cổ tích kì diệu. Chúng em ai cũng kính yêu cô như người mẹ thứ hai ở trường.",
+    "questions": [
+      ["Cô giáo chủ nhiệm lớp Hai của bạn nhỏ tên là gì?", "Cô Thảo", "Cô Hương", "Cô Lan", "Cô Mai"],
+      ["Khi có bạn làm nhầm bài hoặc viết chữ chưa đẹp, cô Thảo làm gì?", "Nhẹ nhàng đến tận bàn cầm tay chỉ bảo cặn kẽ", "Mắng bạn trước cả lớp", "Cho bạn ra đứng ngoài cửa", "Bỏ qua không hướng dẫn"],
+      ["Giọng cô giáo trong giờ kể chuyện được miêu tả như thế nào?", "Truyền cảm, đưa cả lớp như bước vào khu rừng cổ tích", "Nhanh và khó nghe", "Nhỏ nhẹ như tiếng thì thầm", "Đều đều làm các bạn buồn ngủ"],
+      ["Các bạn học sinh kính yêu cô giáo như ai?", "Như người mẹ thứ hai ở trường", "Như một người bạn cùng tuổi", "Như cô bán hàng gần nhà", "Như nhân vật trên ti vi"],
+      ["Trong câu “Cô có nụ cười thật hiền.”, từ nào là từ chỉ đặc điểm?", "Hiền", "Cô", "Nụ cười", "Có"],
+      ["Câu “Chúng em ai cũng kính yêu cô.” thuộc kiểu câu nào?", "Ai thế nào? / Ai làm gì? (bày tỏ tình cảm)", "Câu hỏi", "Câu cảm có dấu chấm than", "Câu khiến"]
+    ],
+    "openQuestions": [
+      ["Viết 1–2 câu kể về kỉ niệm đẹp giữa em với thầy giáo hoặc cô giáo của em.", "Ví dụ: Em nhớ mãi lần cô giáo tận tình chỉ cho em cách viết chữ hoa thật đẹp."],
+      ["Em sẽ làm gì để tỏ lòng biết ơn thầy cô giáo?", "Ví dụ: Em sẽ chăm ngoan, lễ phép và cố gắng học tập thật tốt."]
+    ]
+  },
+  {
+    "grade": 2,
+    "semester": 1,
+    "period": "final",
+    "theme": "Niềm vui tuổi thơ",
+    "title": "Chú gấu bông bị rách tay",
+    "source": "Theo chủ điểm Niềm vui tuổi thơ – Kết nối tri thức Lớp 2",
+    "text": "Tối hôm qua, khi chơi kéo co trong phòng, chiếc tay áo của chú gấu bông nâu mà Bông yêu quý bỗng bị sứt chỉ. Bông buồn thiu, ôm chú gấu mang ra nhờ mẹ giúp. Mẹ cười âu yếm lấy hộp kim chỉ khâu lại đường chỉ thật khéo léo rồi cài thêm một chiếc nơ đỏ nhỏ xinh lên cổ gấu. Mẹ bảo: “Đồ chơi cũng giống như người bạn nhỏ, con biết giữ gìn và sửa chữa khi hỏng thì bạn sẽ ở bên con thật lâu”. Bông ôm chặt gấu bông vào lòng, vui mừng cảm ơn mẹ.",
+    "questions": [
+      ["Chuyện gì xảy ra với chú gấu bông của bạn Bông?", "Chiếc tay áo của chú gấu bị sứt chỉ", "Chú gấu bị rơi xuống sông", "Chú gấu bị mất một bên tai", "Chú gấu bị dính đầy mực xanh"],
+      ["Mẹ đã giúp Bông sửa chú gấu bông như thế nào?", "Khâu lại đường chỉ thật khéo và cài thêm chiếc nơ đỏ nhỏ xinh", "Vứt chú gấu cũ đi mua con mới ngay", "Dán băng dính đen lên tay gấu", "Cất chú gấu vào trong tủ kho"],
+      ["Mẹ đã dạy Bông bài học gì về đồ chơi?", "Biết giữ gìn và sửa chữa khi hỏng thì đồ chơi sẽ bền lâu", "Hỏng một chút là nên mua ngay đồ mới", "Không bao giờ được chơi cùng gấu bông", "Chỉ nên để đồ chơi trong hộp kính"],
+      ["Tâm trạng của Bông thay đổi thế nào từ đầu đến cuối truyện?", "Từ buồn thiu chuyển sang vui mừng", "Từ vui vẻ chuyển sang giận dỗi", "Luôn sợ hãi từ đầu đến cuối", "Thờ ơ không quan tâm"],
+      ["Từ “âu yếm” thể hiện tình cảm gì của mẹ dành cho Bông?", "Tình thương dịu dàng, trìu mến", "Sự nghiêm khắc, giận dữ", "Sự lo lắng, hoảng hốt", "Sự vội vã, bận rộn"],
+      ["Từ nào trái nghĩa với từ “vui mừng”?", "Buồn bã", "Phấn khởi", "Hớn hở", "Tươi cười"]
+    ],
+    "openQuestions": [
+      ["Em thường giữ gìn đồ chơi và đồ dùng học tập của mình bằng cách nào?", "Ví dụ: Chơi xong em xếp gọn vào hộp, không vứt bừa bãi và lau sạch khi bị bẩn."],
+      ["Viết 1 câu tả món đồ chơi em thích nhất.", "Ví dụ: Chú rô-bốt màu xanh của em có thể bước đi và phát sáng rất đẹp."]
+    ]
+  },
+  {
+    "grade": 2,
+    "semester": 1,
+    "period": "final",
+    "theme": "Mái ấm gia đình",
+    "title": "Hũ bạc của người cha",
+    "source": "Truyện cổ tích dân tộc Chăm (Chương trình Tiếng Việt Tiểu học)",
+    "text": "Xưa có một ông lão người Chăm rất chăm chỉ làm ăn nên để dành được một hũ bạc. Nhưng con trai ông lại lười biếng, chỉ quen tiêu xài. Trước khi mất, ông bảo con hãy tự đi làm kiếm tiền mang về. Hai lần đầu, anh con trai lười không chịu làm, xin tiền mẹ mang đưa cha, ông lão liền ném thẳng vào lửa mà anh ta chẳng hề xót xa. Lần thứ ba, mẹ không cho nữa, anh buộc phải đi làm thuê vất vả suốt ba tháng mới kiếm được mấy đồng bạc lẻ. Khi ông lão định ném vào lửa, anh vội thọc tay vào bếp lửa gắp ra, nước mắt rưng rưng kể nỗi nhọc nhằn. Ông lão mỉm cười mãn nguyện: nay con đã biết quý trọng đồng tiền do chính sức lao động làm ra.",
+    "questions": [
+      ["Tính nết ban đầu của người con trai trong truyện như thế nào?", "Lười biếng, chỉ quen tiêu xài tiền của cha mẹ", "Chăm chỉ cày ruộng từ sáng đến tối", "Rất tiết kiệm và biết giúp đỡ người nghèo", "Giỏi buôn bán khắp các vùng"],
+      ["Hai lần đầu, người con trai lấy tiền ở đâu để đưa cho cha?", "Xin tiền của mẹ mang đưa cho cha", "Tự đi gặt lúa thuê kiếm được", "Bán củi trong rừng lấy tiền", "Nhặt được ngoài đường cái"],
+      ["Vì sao lần thứ ba người con vội thọc tay vào bếp lửa cứu mấy đồng bạc?", "Vì đó là những đồng tiền anh phải lao động vất vả suốt ba tháng mới kiếm được", "Vì đó là những đồng tiền vàng rất lớn", "Vì anh sợ mẹ mắng nếu bị mất tiền", "Vì bếp lửa khi đó đã tắt nguội"],
+      ["Người cha cảm thấy thế nào sau hành động lần thứ ba của con trai?", "Mỉm cười mãn nguyện vì con đã hiểu giá trị của sức lao động", "Tức giận đuổi con ra khỏi nhà", "Buồn rầu vì con kiếm được ít tiền quá", "Ngạc nhiên không hiểu chuyện gì xảy ra"],
+      ["Câu chuyện muốn khuyên chúng ta điều gì?", "Phải chăm chỉ lao động và biết quý trọng những gì làm ra bằng mồ hôi công sức", "Chỉ cần xin tiền cha mẹ là đủ sống", "Không nên đi làm thuê xa nhà", "Nên cất tiền bạc trong hũ đất"],
+      ["Từ “nhọc nhằn” đồng nghĩa với từ nào dưới đây?", "Vất vả", "Nhàn hạ", "Vui tươi", "Dễ dàng"]
+    ],
+    "openQuestions": [
+      ["Theo em, vì sao có tự mình làm việc vất vả thì người con mới biết quý trọng đồng tiền?", "Vì khi tự bỏ công sức và mồ hôi ra làm, anh mới hiểu kiếm được tiền khó khăn như thế nào nên không còn tiêu xài phung phí."],
+      ["Viết 1 câu nêu việc em làm để thể hiện sự tiết kiệm trong sinh hoạt hằng ngày.", "Ví dụ: Em luôn tắt điện, khóa vòi nước sau khi dùng xong và giữ gìn sách vở sạch đẹp."]
+    ]
+  },
+  {
+    "grade": 2,
+    "semester": 1,
+    "period": "both",
+    "theme": "Đi học vui sao",
+    "title": "Thư viện xanh trường em",
+    "source": "Theo chủ điểm Đi học vui sao – Kết nối tri thức Lớp 2",
+    "text": "Dưới tán cây xanh mát ở góc sân trường em có một “Thư viện xanh” thật đặc biệt. Những giá sách gỗ nhỏ sơn màu vàng tươi treo gọn gàng quanh gốc cây, xếp đầy truyện cổ tích, truyện tranh khoa học và báo Nhi Đồng. Giờ ra chơi, chúng em trải thảm cỏ ngồi đọc sách cùng nhau, thỉnh thoảng lại ríu rít chia sẻ những câu chuyện thú vị. Đọc xong, bạn nào cũng nhớ xếp sách ngay ngắn lại đúng ngăn cũ để các bạn lớp khác cùng đọc.",
+    "questions": [
+      ["“Thư viện xanh” ở trường bạn nhỏ được đặt ở đâu?", "Dưới tán cây xanh mát ở góc sân trường", "Trên tầng cao nhất của tòa nhà", "Trong nhà ăn của trường", "Ở bãi gửi xe phía ngoài cổng"],
+      ["Các giá sách gỗ của Thư viện xanh có những loại sách báo nào?", "Truyện cổ tích, truyện tranh khoa học và báo Nhi Đồng", "Chỉ có sách giáo khoa Toán", "Chỉ có từ điển dày cộp", "Chỉ có sách nấu ăn của người lớn"],
+      ["Các bạn học sinh đọc sách ở Thư viện xanh vào lúc nào?", "Giờ ra chơi", "Trong lúc cô giáo đang giảng bài", "Khi trời đang mưa to gió lớn", "Buổi tối sau khi tan học"],
+      ["Sau khi đọc xong, các bạn nhỏ có thói quen tốt nào?", "Xếp sách ngay ngắn lại đúng ngăn cũ", "Mang luôn sách về nhà không báo cô", "Để sách rải rác trên thảm cỏ", "Gấp quăn các trang sách"],
+      ["Trong câu “Chúng em trải thảm cỏ ngồi đọc sách.”, các từ chỉ hoạt động là:", "trải, ngồi, đọc", "thảm cỏ, sách", "chúng em, thảm cỏ", "xanh mát, ngay ngắn"],
+      ["Bộ phận “Dưới tán cây xanh mát” trả lời cho câu hỏi nào?", "Ở đâu?", "Khi nào?", "Vì sao?", "Như thế nào?"]
+    ],
+    "openQuestions": [
+      ["Nếu trường em có một Thư viện xanh, em thích đọc loại sách nào nhất?", "Ví dụ: Em thích đọc truyện cổ tích Việt Nam và sách khám phá thế giới động vật."],
+      ["Nêu 2 nội quy cần nhớ khi đọc sách ở thư viện.", "Giữ trật tự không nói to; giữ gìn sách sạch sẽ và trả sách đúng chỗ sau khi đọc."]
+    ]
+  },
+  {
+    "grade": 2,
+    "semester": 2,
+    "period": "midterm",
+    "theme": "Vẻ đẹp quanh em",
+    "title": "Hạt mưa xuân",
+    "source": "Theo chủ điểm Vẻ đẹp quanh em – Kết nối tri thức Lớp 2",
+    "text": "Đầu tháng Hai, những hạt mưa xuân li ti bay lất phất trong không trung như làn bụi mỏng. Mưa xuân không rơi ào ạt như mưa rào mùa hạ mà nhẹ nhàng đậu lên chồi non, đánh thức mầm cây sau giấc ngủ đông dài. Nhờ có mưa xuân tưới tắm, nụ đào hé nở hồng phớt, luống rau xanh thêm mơn mởn. Cả đất trời như bừng tỉnh, tràn đầy sức sống mới.",
+    "questions": [
+      ["Hạt mưa xuân được so sánh với hình ảnh nào trong bài?", "Như làn bụi mỏng", "Như những viên bi thủy tinh", "Như thác nước đổ từ trên cao", "Như những bông tuyết dày"],
+      ["Mưa xuân khác mưa rào mùa hạ ở điểm nào?", "Mưa xuân bay lất phất nhẹ nhàng chứ không rơi ào ạt", "Mưa xuân rơi to và kèm sấm sét dữ dội", "Mưa xuân chỉ rơi vào ban đêm", "Mưa xuân làm gãy cành cây"],
+      ["Mưa xuân đem lại lợi ích gì cho cây cối?", "Đánh thức mầm cây, giúp nụ đào hé nở và rau thêm xanh mơn mởn", "Làm lá cây rụng hết xuống đất", "Làm quả chín bị thối hỏng", "Làm đất nứt nẻ khô cằn"],
+      ["Mưa xuân thường xuất hiện vào khoảng thời gian nào được nhắc trong bài?", "Đầu tháng Hai", "Cuối tháng Bảy", "Giữa tháng Mười Một", "Tháng Chín mùa thu"],
+      ["Từ “lất phất” dùng để miêu tả điều gì?", "Dáng bay nhẹ, nhỏ và thưa của những hạt mưa xuân", "Tiếng sấm vang rền trên trời", "Ánh nắng chói chang giữa trưa", "Tốc độ chạy nhanh của gió bão"],
+      ["Câu “Mưa xuân đánh thức mầm cây sau giấc ngủ đông dài.” sử dụng cách diễn đạt nào?", "Nói về mưa xuân và mầm cây như con người (nhân hóa)", "Liệt kê các loài hoa", "Đặt câu hỏi tìm hiểu", "Nêu lời khuyên"]
+    ],
+    "openQuestions": [
+      ["Quan sát thiên nhiên quanh em, em thấy cây cối thay đổi thế nào khi mùa xuân tới?", "Cây cối đâm chồi nảy lộc, lá non xanh tươi và nhiều loài hoa đua nhau nở."],
+      ["Đặt một câu có từ “mơn mởn” hoặc “ấm áp”.", "Ví dụ: Nắng xuân ấm áp chiếu xuống khu vườn đầy hoa."]
+    ]
+  },
+  {
+    "grade": 2,
+    "semester": 2,
+    "period": "midterm",
+    "theme": "Hành tinh xanh của em",
+    "title": "Ngày Chủ nhật xanh",
+    "source": "Theo chủ điểm Hành tinh xanh của em – Kết nối tri thức Lớp 2",
+    "text": "Sáng Chủ nhật đầu tháng, các bác trong khu phố cùng các bạn nhỏ tổ chức “Ngày Chủ nhật xanh”. Các cô chú phát quang bụi rậm và khơi thông rãnh nước. Lũ trẻ chúng em đeo găng tay nhặt vỏ chai nhựa, giấy vụn quanh công viên rồi phân loại bỏ vào thùng rác tái chế. Cuối buổi, mọi người cùng trồng thêm mười cây hoa giấy dọc lối đi. Nhìn con đường sạch đẹp rợp bóng xanh, ai cũng mỉm cười quên hết mệt nhọc.",
+    "questions": [
+      ["Hoạt động “Ngày Chủ nhật xanh” diễn ra vào thời gian nào?", "Sáng Chủ nhật đầu tháng", "Tối thứ Bảy hằng tuần", "Chiều thứ Hai đầu tuần", "Sáng mồng Một Tết"],
+      ["Các bạn nhỏ đã tham gia làm những việc gì?", "Đeo găng tay nhặt vỏ chai nhựa, giấy vụn và phân loại rác tái chế", "Cưa những thân cây gỗ lớn", "Sơn lại hàng rào nhà văn hóa", "Đi phát tờ rơi quảng cáo"],
+      ["Cuối buổi, mọi người cùng nhau trồng thêm loài cây gì dọc lối đi?", "Mười cây hoa giấy", "Năm cây phượng vĩ", "Hai mươi cây dừa", "Một vườn rau cải"],
+      ["Vì sao mọi người đều mỉm cười quên hết mệt nhọc?", "Vì thấy con đường trở nên sạch đẹp, xanh mát do chính tay mình góp sức", "Vì được phát nhiều bánh kẹo", "Vì buổi lao động kết thúc sau năm phút", "Vì trời đổ mưa lớn"],
+      ["Hành động phân loại vỏ chai nhựa và giấy vụn giúp ích gì?", "Giúp tái chế rác thải, giảm ô nhiễm môi trường", "Làm thùng rác đầy nhanh hơn", "Giúp đốt rác dễ hơn", "Không có tác dụng gì"],
+      ["Từ nào dưới đây là từ chỉ sự vật trong bài?", "Thùng rác", "Phân loại", "Sạch đẹp", "Mỉm cười"]
+    ],
+    "openQuestions": [
+      ["Ở nhà hoặc ở trường, em đã làm việc gì góp phần bảo vệ môi trường xanh?", "Ví dụ: Em không xả rác bừa bãi, hạn chế dùng túi ni-lông và chăm sóc cây xanh."],
+      ["Viết một câu cổ vũ mọi người cùng giữ gìn vệ sinh môi trường.", "Ví dụ: Chúng ta hãy cùng chung tay trồng cây và bỏ rác đúng nơi quy định nhé!"]
+    ]
+  },
+  {
+    "grade": 2,
+    "semester": 2,
+    "period": "final",
+    "theme": "Giao tiếp và kết nối",
+    "title": "Bức thư gửi bạn phương xa",
+    "source": "Theo chủ điểm Giao tiếp và kết nối – Kết nối tri thức Lớp 2",
+    "text": "Bạn Vy chuyển nhà vào tận thành phố Đà Nẵng sinh sống nên lớp Hai B ai cũng nhớ bạn. Cuối tuần qua, cả lớp cùng nhau viết một bức thư thật dài gửi tặng Vy. Trong thư, các bạn kể chuyện cây phượng ngoài sân trường đã trổ nụ, kể về buổi thi kéo co vui nhộn và gửi kèm một tấm ảnh chụp chung của cả lớp. Một tuần sau, nhận được thư hồi âm cùng những vỏ ốc biển xinh xắn Vy gửi ra, cả lớp reo lên vui sướng.",
+    "questions": [
+      ["Vì sao lớp Hai B nhớ bạn Vy?", "Vì Vy chuyển nhà vào thành phố Đà Nẵng sinh sống", "Vì Vy nghỉ học đi du lịch hai ngày", "Vì Vy chuyển sang lớp bên cạnh", "Vì Vy bị ốm ở nhà"],
+      ["Cả lớp Hai B đã làm gì để giữ liên lạc với bạn Vy?", "Cùng nhau viết một bức thư thật dài kèm ảnh chụp chung gửi tặng Vy", "Gửi tặng Vy một chiếc xe đạp mới", "Tự đi máy bay vào thăm Vy", "Gửi sách giáo khoa cũ cho Vy"],
+      ["Trong thư, các bạn đã kể cho Vy nghe những chuyện gì?", "Chuyện cây phượng trổ nụ và buổi thi kéo co vui nhộn", "Chuyện trời có tuyết rơi dày", "Chuyện trường chuyển sang địa điểm mới", "Chuyện cả lớp đi tắm biển"],
+      ["Vy đã gửi lại cho các bạn lớp cũ món quà gì cùng thư hồi âm?", "Những vỏ ốc biển xinh xắn", "Những cành hoa đào ngày Tết", "Một giỏ cam tươi", "Những chiếc diều giấy"],
+      ["Tình cảm giữa Vy và các bạn lớp Hai B được thể hiện như thế nào?", "Gắn bó, thân thiết và luôn nhớ về nhau dù ở xa", "Dần quên nhau sau khi chuyển trường", "Thường xuyên giận dỗi nhau", "Chỉ quen biết sơ qua"],
+      ["Bộ phận “Một tuần sau” trong câu cuối trả lời cho câu hỏi nào?", "Khi nào?", "Ở đâu?", "Vì sao?", "Ai?"]
+    ],
+    "openQuestions": [
+      ["Ngày nay ngoài gửi thư giấy qua bưu điện, mọi người còn giữ liên lạc với người thân ở xa bằng những cách nào?", "Gọi điện thoại, gọi video, nhắn tin hoặc gửi thư điện tử (email)."],
+      ["Viết 1–2 câu hỏi thăm một người bạn cũ hoặc người thân ở xa.", "Ví dụ: Dạo này cậu học tập ở trường mới có vui không? Cả lớp mình nhớ cậu lắm!"]
+    ]
+  },
+  {
+    "grade": 2,
+    "semester": 2,
+    "period": "final",
+    "theme": "Con người Việt Nam",
+    "title": "Sự tích Con Rồng cháu Tiên",
+    "source": "Truyền thuyết Việt Nam (Chương trình Tiếng Việt Tiểu học)",
+    "text": "Thuở xa xưa ở miền đất Lạc Việt có vị thần tên là Lạc Long Quân thuộc nòi Rồng, sức khỏe vô địch, thường giúp dân diệt trừ yêu quái và dạy dân trồng trọt. Thần kết duyên cùng nàng Âu Cơ xinh đẹp thuộc dòng Tiên ở vùng núi cao. Ít lâu sau, nàng Âu Cơ sinh ra một bọc trăm trứng, nở ra một trăm người con hồng hào, khỏe mạnh. Vì một người quen sống miền nước, một người quen sống miền núi, hai người bàn nhau chia năm mươi con theo cha xuống biển, năm mươi con theo mẹ lên núi, hẹn nhau khi có việc cần thì giúp đỡ lẫn nhau. Người con trưởng ở lại đất Phong Châu lập nên nước Văn Lang, xưng là Hùng Vương. Từ đó, người Việt Nam luôn tự hào cùng chung cội nguồn Con Rồng cháu Tiên.",
+    "questions": [
+      ["Lạc Long Quân và Âu Cơ thuộc dòng dõi nào?", "Lạc Long Quân thuộc nòi Rồng, Âu Cơ thuộc dòng Tiên", "Cả hai đều là nông dân vùng đồng bằng", "Cả hai đều là thương nhân phương xa", "Lạc Long Quân là thợ rèn, Âu Cơ là thợ dệt"],
+      ["Điều kì lạ gì xảy ra khi nàng Âu Cơ sinh con?", "Sinh ra một bọc trăm trứng, nở thành một trăm người con khỏe mạnh", "Sinh ra một bông hoa sen phát sáng", "Sinh ra một cậu bé biết nói ngay lúc mới chào đời", "Sinh ra mười hai nàng tiên nhỏ"],
+      ["Lạc Long Quân và Âu Cơ đã chia các con đi mở mang bờ cõi như thế nào?", "Năm mươi con theo cha xuống biển, năm mươi con theo mẹ lên núi", "Tất cả một trăm người con cùng ra đảo xa", "Chín mươi con ở lại kinh thành, mười con lên rừng", "Mỗi người con đi tới một đất nước khác nhau"],
+      ["Người con trưởng ở lại đất Phong Châu đã lập nên nước gì và xưng hiệu là gì?", "Lập nên nước Văn Lang, xưng là Hùng Vương", "Lập nên nước Đại Việt, xưng là Lý Thái Tổ", "Xây thành Cổ Loa, xưng là An Dương Vương", "Dựng kinh đô Huế, xưng là Quang Trung"],
+      ["Chi tiết “cùng sinh ra từ một bọc trăm trứng” có ý nghĩa thiêng liêng gì?", "Khẳng định mọi người dân Việt Nam đều là anh em một nhà, cùng chung cội nguồn nên phải đoàn kết yêu thương nhau", "Giải thích nguồn gốc của các loài chim biển", "Kể về nghề nuôi gia cầm thời cổ đại", "Nhắc tới số lượng các dòng sông trên đất nước"],
+      ["Từ “đồng bào” của người Việt Nam bắt nguồn từ hình ảnh nào trong truyền thuyết này?", "Cùng sinh ra từ một bọc trăm trứng", "Cùng mặc một kiểu áo dài", "Cùng sống trong một ngôi làng nhỏ", "Cùng đi chung một chiếc thuyền"]
+    ],
+    "openQuestions": [
+      ["Theo truyền thuyết, hai chữ “đồng bào” nhắc nhở người Việt Nam điều gì?", "Nhắc nhở mọi người dân Việt Nam dù ở miền núi hay miền biển đều là anh em ruột thịt, cần yêu thương, đùm bọc lẫn nhau."],
+      ["Ngày Giỗ Tổ Hùng Vương hằng năm diễn ra vào ngày tháng nào (âm lịch)?", "Ngày mồng 10 tháng 3 âm lịch hằng năm."]
+    ]
+  },
+  {
+    "grade": 2,
+    "semester": 2,
+    "period": "both",
+    "theme": "Con người Việt Nam",
+    "title": "Sơn Tinh, Thủy Tinh",
+    "source": "Truyền thuyết Việt Nam (Chương trình Tiếng Việt Tiểu học)",
+    "text": "Vua Hùng thứ mười tám có người con gái xinh đẹp tên là Mị Nương. Khi nhà vua kén rể, có hai chàng trai tài giỏi cùng đến cầu hôn là Sơn Tinh – chúa vùng non cao, và Thủy Tinh – chúa vùng nước thẳm. Vua Hùng hẹn sáng hôm sau ai mang lễ vật gồm voi chín ngà, gà chín cựa, ngựa chín hồng mao đến trước thì được cưới Mị Nương. Sáng sớm hôm sau, Sơn Tinh mang đủ lễ vật đến trước và rước Mị Nương về núi Tản Viên. Thủy Tinh đến sau, nổi giận hô mưa gọi gió, dâng nước lũ đánh Sơn Tinh. Sơn Tinh bình tĩnh hóa phép bốc từng quả đồi, dời từng dãy núi ngăn dòng nước lũ. Nước dâng cao bao nhiêu, đồi núi lại cao lên bấy nhiêu. Cuối cùng Thủy Tinh đuối sức đành rút quân, nhưng năm nào cũng dâng nước đánh Sơn Tinh gây ra bão lụt.",
+    "questions": [
+      ["Hai chàng trai tài giỏi cùng đến cầu hôn công chúa Mị Nương là ai?", "Sơn Tinh và Thủy Tinh", "Thạch Sanh và Lý Thông", "Lang Liêu và Mai An Tiêm", "Chử Đồng Tử và Thánh Gióng"],
+      ["Vua Hùng yêu cầu sính lễ gồm những vật quý nào?", "Voi chín ngà, gà chín cựa, ngựa chín hồng mao", "Một trăm thoi vàng và lụa đào", "Ngọc trai, san hô và cá quý", "Bánh chưng hình vuông và bánh giầy hình tròn"],
+      ["Ai là người mang đủ lễ vật đến trước và rước Mị Nương về núi Tản Viên?", "Sơn Tinh", "Thủy Tinh", "Một vị tướng ngoài biên ải", "Cả hai cùng đến một lúc"],
+      ["Sơn Tinh đã chống trả dòng nước lũ của Thủy Tinh bằng cách nào?", "Bốc từng quả đồi, dời từng dãy núi chặn dòng nước lũ, nước dâng đến đâu núi cao đến đó", "Chèo thuyền lớn đi trốn ra biển", "Mở cống cho nước tràn vào đồng ruộng", "Nhờ thần Lửa đốt cạn biển Đông"],
+      ["Truyền thuyết Sơn Tinh, Thủy Tinh giải thích hiện tượng thiên nhiên nào ở nước ta?", "Hiện tượng mưa bão, lũ lụt hằng năm và tinh thần kiên cường đắp đê chống lũ của nhân dân ta", "Hiện tượng nhật thực và nguyệt thực", "Sự hình thành các hang động đá vôi", "Hiện tượng tuyết rơi vào mùa đông"],
+      ["Từ “bình tĩnh” trái nghĩa với từ nào dưới đây?", "Hoảng hốt (hoặc nóng nảy)", "Điềm đạm", "Vững vàng", "Kiên trì"]
+    ],
+    "openQuestions": [
+      ["Hình ảnh Sơn Tinh dời núi ngăn lũ thể hiện ước mơ và sức mạnh gì của người Việt cổ?", "Thể hiện sức mạnh đoàn kết và ý chí chinh phục thiên nhiên, đắp đê chống lũ lụt của nhân dân ta."],
+      ["Mùa mưa bão đến, gia đình và địa phương cần làm gì để phòng tránh lũ lụt an toàn?", "Chằng chống nhà cửa, khơi thông cống rãnh, bảo vệ đê điều và theo dõi bản tin dự báo thời tiết."]
+    ]
+  },
+  {
+    "grade": 3,
+    "semester": 1,
+    "period": "midterm",
+    "theme": "Những trải nghiệm thú vị",
+    "title": "Chuyến đi câu cá cùng ông",
+    "source": "Theo chủ điểm Những trải nghiệm thú vị – Kết nối tri thức Lớp 3",
+    "text": "Chủ nhật trời thu mát dịu, ông nội dẫn Tùng ra bờ sông quê tập câu cá. Lần đầu cầm chiếc cần tre gọn nhẹ, Tùng háo hức thả phao xuống mặt nước lăn tăn gợn sóng. Mười phút trôi qua mà phao vẫn đứng im, Tùng định sốt ruột nhấc cần lên thì ông khẽ đặt tay lên vai cháu cười bảo: “Câu cá không chỉ để bắt cá đâu cháu ạ, mà còn để rèn tính kiên nhẫn và lắng nghe tiếng gió, tiếng chim bên sông”. Nghe lời ông, Tùng bình tĩnh chờ đợi. Chẳng bao lâu sau, chiếc phao bỗng nhấp nháy rồi chìm hẳn, Tùng giật nhẹ cần kéo lên một chú cá rô đồng béo tròn trong niềm vui vỡ òa.",
+    "questions": [
+      ["Ông nội dẫn Tùng đi câu cá vào thời gian nào?", "Một ngày Chủ nhật trời thu mát dịu", "Buổi trưa mùa hè nắng gắt", "Chiều thứ Hai sau giờ học", "Đêm rằm tháng Tám"],
+      ["Khi thấy phao đứng im suốt mười phút, Tùng định làm gì?", "Sốt ruột định nhấc cần câu lên", "Ngủ thiếp đi trên bãi cỏ", "Chạy đi rủ các bạn ra tắm sông", "Ném sỏi xuống mặt nước"],
+      ["Ông nội đã dạy Tùng bài học ý nghĩa gì qua việc câu cá?", "Rèn tính kiên nhẫn và biết lắng nghe thiên nhiên quanh mình", "Phải dùng cần câu thật đắt tiền mới có cá", "Chỉ nên đi câu khi trời đang mưa bão", "Không nên đi câu cùng bạn bè"],
+      ["Kết quả sau khi Tùng bình tĩnh kiên nhẫn chờ đợi là gì?", "Kéo lên được một chú cá rô đồng béo tròn", "Cần câu bị gãy làm đôi", "Không bắt được con cá nào nên bỏ về", "Câu được một chiếc giày cũ"],
+      ["Trong câu “Mặt nước lăn tăn gợn sóng.”, từ “lăn tăn” dùng để tả điều gì?", "Những gợn sóng nhỏ nhẹ nối tiếp nhau trên mặt nước", "Cơn sóng thần cao lớn ngoài biển khơi", "Màu sắc đỏ rực của hoàng hôn", "Tiếng cá nhảy ầm ầm dưới sông"],
+      ["Từ nào trái nghĩa với từ “kiên nhẫn” trong bài?", "Nóng vội (hoặc sốt ruột)", "Bình tĩnh", "Điềm đạm", "Chăm chỉ"]
+    ],
+    "openQuestions": [
+      ["Trong cuộc sống hằng ngày, việc rèn luyện tính kiên nhẫn giúp ích gì cho việc học của em?", "Giúp em không nản lòng khi gặp bài toán khó hoặc khi rèn chữ viết, cố gắng tìm cách giải quyết đến cùng."],
+      ["Viết 1–2 câu kể về một trải nghiệm mới mẻ mà em từng thử cùng gia đình.", "Ví dụ: Cuối tuần trước em lần đầu tập đạp xe hai bánh ngoài công viên cùng bố và đã tự đi được một đoạn dài."]
+    ]
+  },
+  {
+    "grade": 3,
+    "semester": 1,
+    "period": "midterm",
+    "theme": "Cổng trường rộng mở",
+    "title": "Góc học tập của em",
+    "source": "Theo chủ điểm Cổng trường rộng mở – Kết nối tri thức Lớp 3",
+    "text": "Góc học tập của em được kê ngay cạnh khung cửa sổ hướng ra vườn cây xanh mát. Trên chiếc bàn gỗ màu vàng nhạt, em đặt chiếc đèn học cổ ngỗng bên trái, hộp bút gỗ xinh xắn bên phải và tấm thời khóa biểu tự tay trang trí dán ngay ngắn trước mặt. Ngăn kệ phía trên xếp ngay hàng thẳng lối sách giáo khoa, vở ghi và mấy cuốn truyện lịch sử. Mỗi khi ngồi vào bàn học, làn gió thoang thoảng mùi hoa bưởi từ ngoài cửa sổ ùa vào làm em thấy đầu óc thật tỉnh táo và hứng thú làm bài.",
+    "questions": [
+      ["Góc học tập của bạn nhỏ được đặt ở vị trí nào trong phòng?", "Ngay cạnh khung cửa sổ hướng ra vườn cây xanh mát", "Ở góc tối không có ánh sáng", "Ngay sát màn hình ti vi lớn", "Ngoài hành lang gần cầu thang"],
+      ["Trên mặt bàn học có những đồ vật nào được sắp xếp gọn gàng?", "Đèn học cổ ngỗng, hộp bút gỗ và tấm thời khóa biểu tự trang trí", "Đồ chơi xếp hình và bóng đá", "Bát đũa và bình nước nóng", "Quần áo và giày dép đi học"],
+      ["Vì sao việc kê bàn học cạnh cửa sổ lại rất có lợi cho học sinh?", "Đón được ánh sáng tự nhiên và gió mát giúp mắt khỏe, đầu óc tỉnh táo", "Để dễ nhìn ra ngoài nói chuyện với hàng xóm", "Để gió thổi bay hết giấy kiểm tra", "Để không bao giờ cần dùng đèn học buổi tối"],
+      ["Trên ngăn kệ phía trên, bạn nhỏ xếp những loại sách gì?", "Sách giáo khoa, vở ghi và mấy cuốn truyện lịch sử", "Chỉ toàn truyện tranh nước ngoài", "Các đĩa phim hoạt hình", "Báo cũ không còn dùng nữa"],
+      ["Mùi hương nào từ ngoài vườn ùa vào khiến bạn nhỏ thêm hứng thú học bài?", "Mùi hoa bưởi thoang thoảng", "Mùi khói bếp cay nồng", "Mùi sơn tường mới", "Mùi bánh nướng ngoài phố"],
+      ["Thành ngữ “ngay hàng thẳng lối” miêu tả cách sắp xếp sách vở như thế nào?", "Gọn gàng, thẳng hàng, rất ngăn nắp", "Xếp chồng chất lộn xộn lên nhau", "Để rải rác khắp mặt bàn", "Cất kín trong thùng giấy"]
+    ],
+    "openQuestions": [
+      ["Vì sao giữ góc học tập ngăn nắp lại giúp em học bài nhanh và hiệu quả hơn?", "Vì dễ tìm thấy ngay sách vở, đồ dùng cần thiết và tạo cảm giác thoải mái, tập trung khi học."],
+      ["Viết 2 câu giới thiệu một đồ vật trên bàn học mà em yêu quý nhất.", "Ví dụ: Trên bàn học, em thích nhất chiếc đèn học màu xanh dương. Đèn tỏa ánh sáng dịu mắt giúp em đọc sách mỗi tối."]
+    ]
+  },
+  {
+    "grade": 3,
+    "semester": 1,
+    "period": "final",
+    "theme": "Mái nhà yêu thương",
+    "title": "Cây khế",
+    "source": "Truyện cổ tích Việt Nam (Chương trình Tiếng Việt Tiểu học)",
+    "text": "Xưa có hai anh em nhà kia, cha mẹ mất sớm để lại một mảnh vườn và ngôi nhà nhỏ. Người anh tham lam chiếm hết ruộng đất, nhà cửa, chỉ chia cho người em một túp lều tranh và một cây khế ngọt. Người em hiền lành ngày ngày chăm bón cho cây khế sai trĩu quả. Một hôm, có con chim phượng hoàng lớn bay tới ăn khế chín và hứa “Ăn một quả, trả cục vàng, may túi ba gang, mang đi mà đựng”. Hôm sau, chim chở người em ra đảo xa lấy vừa đúng một túi ba gang vàng bạc, từ đó gia đình người em sống ấm no và thường xuyên giúp đỡ người nghèo. Người anh nghe tin liền đòi đổi gia tài lấy cây khế. Khi chim chở ra đảo, người anh may chiếc túi to gấp nhiều lần, nhét vàng đầy nặng trĩu nên trên đường bay về chim đuối sức, hất người anh tham lam rơi xuống biển.",
+    "questions": [
+      ["Khi chia gia tài, người anh tham lam chỉ chia cho người em thứ gì?", "Một túp lều tranh và một cây khế ngọt", "Toàn bộ ruộng đất màu mỡ của cha mẹ", "Một đàn trâu bò và ngôi nhà ngói", "Một hũ vàng chôn dưới gốc cây"],
+      ["Con chim phượng hoàng đã nói câu gì với người em khi ăn khế?", "Ăn một quả, trả cục vàng, may túi ba gang, mang đi mà đựng", "Cho ta ăn khế, ta sẽ gọi mưa xuống vườn", "Hãy chặt cây khế làm thuyền ra khơi", "Đem khế ra chợ bán sẽ đổi được ngọc quý"],
+      ["Khi sống ấm no nhờ vàng chim trả ơn, người em đã làm gì?", "Thường xuyên giúp đỡ những người nghèo khổ", "Đuổi người anh ra khỏi làng", "Cất giấu hết vàng không cho ai biết", "Ngừng làm việc và chỉ đi chơi suốt ngày"],
+      ["Vì sao người anh gặp kết cục bị rơi xuống biển?", "Vì lòng tham không đáy, may túi quá to nhét vàng quá nặng khiến chim đuối sức", "Vì người anh không biết bám vào lưng chim", "Vì giữa đường gặp bão tuyết lớn", "Vì chim phượng hoàng quên mất đường về"],
+      ["Câu chuyện “Cây khế” gửi gắm bài học đạo đức gì?", "Ở hiền gặp lành, sống thật thà nhân hậu sẽ hạnh phúc; kẻ tham lam ích kỉ sẽ chuốc lấy hậu quả", "Cây khế là loài cây quý nhất trong vườn", "Không nên chia gia tài cho anh em", "Ai may túi lớn hơn sẽ giàu hơn"],
+      ["Cặp từ nào mô tả đúng tính cách trái ngược của hai anh em trong truyện?", "Hiền lành – tham lam", "Nhanh nhẹn – chậm chạp", "Cao lớn – nhỏ bé", "Vui vẻ – buồn bã"]
+    ],
+    "openQuestions": [
+      ["Em thích chi tiết nào nhất trong truyện “Cây khế”? Vì sao?", "HS nêu chi tiết (như người em chỉ may đúng túi ba gang hoặc dùng vàng giúp người nghèo) và giải thích hợp lí."],
+      ["Nêu một câu tục ngữ Việt Nam có ý nghĩa tương đồng với bài học của truyện “Cây khế”.", "Ví dụ: “Ở hiền gặp lành.” hoặc “Tham thì thâm.”"]
+    ]
+  },
+  {
+    "grade": 3,
+    "semester": 1,
+    "period": "final",
+    "theme": "Bài học từ cuộc sống",
+    "title": "Thầy bói xem voi",
+    "source": "Truyện ngụ ngôn Việt Nam (Chương trình Tiếng Việt Tiểu học)",
+    "text": "Nhân buổi ế hàng, năm ông thầy bói mù rủ nhau góp tiền biếu người quản tượng để được sờ xem con voi hình thù thế nào. Mỗi thầy chỉ sờ được một bộ phận của voi rồi vội kết luận. Thầy sờ vòi bảo con voi sun sun như con đỉa. Thầy sờ ngà bảo nó chần chẫn như cái đòn càn. Thầy sờ tai bảo nó bè bè như cái quạt thóc. Thầy sờ chân bảo nó sừng sững như cái cột đình. Thầy sờ đuôi lại quả quyết nó tun tủn như cái chổi sể cùn. Năm thầy chẳng ai chịu ai, cãi nhau ầm ĩ rồi xô xát đến toác đầu chảy máu.",
+    "questions": [
+      ["Năm ông thầy bói mù góp tiền biếu người quản tượng để làm gì?", "Để được sờ xem hình thù con voi như thế nào", "Để mua con voi về làng kéo gỗ", "Để nhờ người quản tượng dẫn đi chợ", "Để nghe con voi kêu"],
+      ["Vì sao mỗi ông thầy bói lại tả hình dáng con voi hoàn toàn khác nhau?", "Vì mỗi ông chỉ sờ một bộ phận riêng lẻ của voi rồi vội vàng kết luận cho cả con voi", "Vì năm ông sờ vào năm con vật khác nhau", "Vì con voi chạy đi quá nhanh không ai kịp sờ", "Vì người quản tượng cố tình nói sai cho các thầy"],
+      ["Thầy sờ vào chân voi đã so sánh con voi với sự vật nào?", "Sừng sững như cái cột đình", "Bè bè như cái quạt thóc", "Sun sun như con đỉa", "Chần chẫn như cái đòn càn"],
+      ["Kết cục của cuộc tranh luận giữa năm ông thầy bói ra sao?", "Chẳng ai chịu nghe ai, cãi nhau ầm ĩ rồi xô xát", "Cả năm ông ghép ý kiến lại hiểu đúng hình dáng con voi", "Các ông vui vẻ mời nhau đi uống trà", "Người quản tượng tặng mỗi ông một món quà"],
+      ["Truyện ngụ ngôn “Thầy bói xem voi” khuyên chúng ta điều gì?", "Muốn hiểu đúng sự vật phải xem xét toàn diện, lắng nghe nhiều phía, không kết luận phiến diện", "Không nên đi xem voi ở hội làng", "Chỉ nên tin vào ý kiến của riêng mình", "Con voi có rất nhiều bộ phận khác nhau"],
+      ["Những từ “sun sun, chần chẫn, bè bè, sừng sững, tun tủn” thuộc loại từ nào?", "Từ láy gợi tả hình dáng", "Danh từ chỉ con vật", "Động từ chỉ hoạt động", "Quan hệ từ"]
+    ],
+    "openQuestions": [
+      ["Nếu năm ông thầy bói biết lắng nghe và tổng hợp ý kiến của nhau thì điều gì sẽ xảy ra?", "Các ông sẽ ghép được đủ các bộ phận (vòi, ngà, tai, chân, đuôi) và hình dung gần đúng hơn về con voi, không phải cãi cọ."],
+      ["Tìm hai hình ảnh so sánh nổi bật trong bài đọc trên.", "Ví dụ: “chân voi sừng sững như cái cột đình”, “tai voi bè bè như cái quạt thóc”."]
+    ]
+  },
+  {
+    "grade": 3,
+    "semester": 1,
+    "period": "both",
+    "theme": "Cộng đồng gắn bó",
+    "title": "Bác lao công lúc rạng sáng",
+    "source": "Theo chủ điểm Cộng đồng gắn bó – Kết nối tri thức Lớp 3",
+    "text": "Khi cả con phố còn chìm trong giấc ngủ êm đềm, dưới ánh đèn đường vàng dịu đã vang lên tiếng chổi tre “xoèn xoẹt, xoèn xoẹt” đều đặn. Đó là bác Lan – cô công nhân vệ sinh môi trường quen thuộc của phố em. Đôi tay bác thoăn thoắt gom từng chiếc lá khô, vỏ hộp, túi ni-lông vương vãi trên mặt đường hốt gọn lên chiếc xe đẩy. Dẫu mùa hè oi nồng hay đêm đông gió bấc rét buốt, bác vẫn miệt mài làm việc để sáng sớm mai khi học sinh cắp sách tới trường, con đường nào cũng phong quang, sạch sẽ.",
+    "questions": [
+      ["Âm thanh nào báo hiệu bác Lan đang làm việc lúc rạng sáng?", "Tiếng chổi tre “xoèn xoẹt” đều đặn", "Tiếng còi xe buýt chạy qua phố", "Tiếng rao bánh mì nóng giòn", "Tiếng loa phát thanh buổi chiều"],
+      ["Công việc hằng ngày của bác Lan là gì?", "Quét dọn rác, lá khô giữ vệ sinh sạch sẽ cho đường phố", "Sửa chữa hệ thống đèn đường cao áp", "Trồng lúa ngoài cánh đồng xa", "Bán hoa tươi trước cổng chợ"],
+      ["Bác Lan làm công việc này trong điều kiện thời tiết như thế nào?", "Dẫu mùa hè oi nồng hay đêm đông gió bấc rét buốt bác vẫn miệt mài", "Chỉ làm vào những buổi sáng mùa xuân nắng ấm", "Nghỉ hẳn mỗi khi trời chuyển lạnh", "Chỉ làm vào ngày lễ Tết"],
+      ["Nhờ công lao thầm lặng của các cô bác lao công, con phố buổi sáng trông như thế nào?", "Phong quang, sạch sẽ khi mọi người thức dậy và học sinh tới trường", "Vẫn còn nhiều lá rụng ngập vỉa hè", "Đóng cửa không cho xe qua lại", "Chỉ sạch vào ngày cuối tuần"],
+      ["Từ “miệt mài” nói lên thái độ làm việc thế nào của bác Lan?", "Chăm chỉ, bền bỉ, hết lòng với công việc", "Làm qua loa cho xong chuyện", "Vừa làm vừa nghỉ ngơi trò chuyện", "Chậm chạp, ngại khó"],
+      ["Trong câu “Dưới ánh đèn đường vàng dịu đã vang lên tiếng chổi tre.”, từ nào mô tả ánh sáng đèn đường?", "Vàng dịu", "Đều đặn", "Thoăn thoắt", "Phong quang"]
+    ],
+    "openQuestions": [
+      ["Học sinh và người dân cần làm gì để chia sẻ bớt vất vả cho các cô bác công nhân vệ sinh?", "Không vứt rác bừa bãi ra đường, bỏ rác đúng giờ và đúng nơi quy định, biết trân trọng công việc của các cô bác."],
+      ["Viết 1–2 câu bày tỏ lòng biết ơn đối với những người lao động thầm lặng quanh em.", "Ví dụ: Em rất biết ơn các cô bác lao công đã không quản nắng mưa giữ cho đường phố luôn sạch đẹp."]
+    ]
+  },
+  {
+    "grade": 3,
+    "semester": 2,
+    "period": "midterm",
+    "theme": "Bài học từ cuộc sống",
+    "title": "Đẽo cày giữa đường",
+    "source": "Truyện ngụ ngôn Việt Nam (Chương trình Tiếng Việt Lớp 3)",
+    "text": "Có một bác thợ mộc dốc hết vốn liếng mua gỗ mở cửa hàng đẽo cày ngay bên vệ đường lớn. Một người đi qua nhìn thấy bảo: “Phải đẽo cho thật cao, thật to mới dễ cày ruộng sâu!”. Bác nghe theo đẽo cày thật to. Ít hôm sau, người khác đi ngang lại chê: “Cày to thế này trâu nào kéo nổi, đẽo nhỏ thôi!”. Bác lại vội vàng đẽo nhỏ đi. Đến người thứ ba khuyên đẽo cày cao gấp đôi để cho voi kéo, bác cũng tin lời sửa lại hết cả đống gỗ. Kết quả gỗ hỏng hết, chẳng bán được chiếc cày nào, vốn liếng tan tành. Từ đó người đời dùng câu “đẽo cày giữa đường” để nhắc những ai thiếu chính kiến, ai nói gì cũng nghe theo.",
+    "questions": [
+      ["Bác thợ mộc mở cửa hàng đẽo cày ở đâu?", "Ngay bên vệ đường lớn có nhiều người qua lại", "Trong một khu rừng sâu vắng vẻ", "Trên đỉnh núi cao", "Ở giữa khu chợ nổi trên sông"],
+      ["Khi nghe từng người qua đường góp ý trái ngược nhau, bác thợ mộc đã làm gì?", "Ai nói gì bác cũng tin và vội vàng sửa đẽo lại toàn bộ số cày theo ý người đó", "Bác lắng nghe chọn lọc rồi giữ lại kích thước chuẩn", "Bác không nghe lời ai cả", "Bác ngừng nghề đẽo cày chuyển sang đóng thuyền"],
+      ["Hậu quả xảy ra với đống gỗ và vốn liếng của bác thợ mộc là gì?", "Gỗ hỏng hết, chẳng bán được chiếc cày nào, vốn liếng mất sạch", "Cửa hàng bán chạy gấp đôi trước kia", "Bác làm ra được loại cày tốt nhất vùng", "Người qua đường mua giúp hết số cày"],
+      ["Thành ngữ “đẽo cày giữa đường” dùng để phê phán điều gì?", "Làm việc thiếu chủ kiến, không có lập trường vững vàng, ai nói sao nghe vậy", "Làm nghề thợ mộc ở gần đường lớn", "Chăm chỉ hỏi han ý kiến của thầy cô", "Tiết kiệm gỗ khi đóng đồ dùng"],
+      ["Theo câu chuyện, khi tiếp nhận lời góp ý của người khác ta nên làm thế nào?", "Lắng nghe cầu thị nhưng cần suy nghĩ, chọn lọc kĩ xem có hợp lí không rồi mới làm theo", "Nhất quyết bỏ ngoài tai mọi lời khuyên", "Làm theo ngay lời của người nói sau cùng", "Bỏ dở công việc giữa chừng"],
+      ["Câu “Phải đẽo cho thật cao, thật to mới dễ cày ruộng sâu!” kết thúc bằng dấu câu nào?", "Dấu chấm than (!)", "Dấu chấm hỏi (?)", "Dấu hai chấm (:)", "Dấu chấm phẩy (;)"]
+    ],
+    "openQuestions": [
+      ["Bài học em rút ra từ truyện ngụ ngôn “Đẽo cày giữa đường” là gì?", "Khi làm việc phải có suy nghĩ độc lập, biết lắng nghe nhưng phải cân nhắc đúng sai chứ không nghe theo một cách mù quáng."],
+      ["Tìm trong bài đọc một câu có dấu hai chấm dùng để dẫn lời nói trực tiếp.", "Ví dụ: Một người đi qua nhìn thấy bảo: “Phải đẽo cho thật cao, thật to mới dễ cày ruộng sâu!”."]
+    ]
+  },
+  {
+    "grade": 3,
+    "semester": 2,
+    "period": "midterm",
+    "theme": "Những sắc màu thiên nhiên",
+    "title": "Hoa sen trong đầm",
+    "source": "Theo chủ điểm Những sắc màu thiên nhiên – Kết nối tri thức Lớp 3",
+    "text": "Đầu hạ, đầm sen đầu làng bước vào mùa nở rộ đẹp như một bức tranh thủy mặc. Trên mặt đầm xanh biếc, những chiếc lá sen tròn xoe như chiếc nón xanh hứng từng giọt sương mai long lanh như hạt ngọc. Giữa nền lá xanh thẫm, hàng trăm đóa sen hồng thắm, sen trắng tinh khôi vươn cao khỏi mặt nước, để lộ nhị vàng rực rỡ. Mỗi khi gió sớm lùa qua, hương sen thanh mát lan tỏa khắp xóm làng. Dù mọc lên từ lớp bùn sâu dưới đáy đầm, hoa sen vẫn giữ trọn vẻ thanh khiết và hương thơm dịu dàng nên được người Việt vô cùng trân quý.",
+    "questions": [
+      ["Đầm sen trong bài nở rộ vào thời điểm nào trong năm?", "Đầu mùa hạ", "Cuối mùa đông", "Đêm giao thừa mùa xuân", "Giữa mùa thu lá rụng"],
+      ["Chiếc lá sen tròn xoe được so sánh với hình ảnh nào?", "Chiếc nón xanh", "Tấm thảm vàng", "Ngọn đuốc đỏ", "Chiếc thuyền giấy"],
+      ["Những giọt sương mai đọng trên lá sen được ví với gì?", "Những hạt ngọc long lanh", "Những viên sỏi nhỏ", "Những hạt mưa đá", "Những mảnh thủy tinh"],
+      ["Hoa sen trong đầm có những màu sắc nào được miêu tả?", "Cánh hồng thắm hoặc trắng tinh khôi, nhị vàng rực rỡ", "Cánh tím sẫm và nhị xanh", "Toàn bộ hoa đều có màu đen nhánh", "Cánh màu cam đậm và nhị đỏ"],
+      ["Vì sao hoa sen được người Việt Nam vô cùng yêu quý và trân trọng?", "Vì dù mọc lên từ bùn lầy vẫn vươn lên giữ vẻ thanh khiết, ngát hương thơm", "Vì hoa sen nở quanh năm giữa mùa tuyết rơi", "Vì hoa sen chỉ mọc trên đỉnh núi đá cao", "Vì thân cây sen cao to như cây cổ thụ"],
+      ["Câu ca dao nổi tiếng nào của Việt Nam ca ngợi vẻ đẹp của hoa sen?", "Trong đầm gì đẹp bằng sen / Lá xanh bông trắng lại chen nhị vàng...", "Công cha như núi Thái Sơn...", "Bầu ơi thương lấy bí cùng...", "Anh em như thể tay chân..."]
+    ],
+    "openQuestions": [
+      ["Tìm hai hình ảnh so sánh đẹp có trong đoạn văn miêu tả đầm sen trên.", "Ví dụ: “lá sen tròn xoe như chiếc nón xanh”, “giọt sương mai long lanh như hạt ngọc”."],
+      ["Viết 1–2 câu miêu tả một loài hoa khác mà em yêu thích (có dùng hình ảnh so sánh).", "Ví dụ: Bông hoa hướng dương xòe cánh vàng rực rỡ như một ông mặt trời tí hon."]
+    ]
+  },
+  {
+    "grade": 3,
+    "semester": 2,
+    "period": "final",
+    "theme": "Đất nước ngàn năm",
+    "title": "Chùa Một Cột giữa lòng Hà Nội",
+    "source": "Theo chủ điểm Đất nước ngàn năm – Kết nối tri thức Lớp 3",
+    "text": "Giữa lòng Thủ đô Hà Nội ngàn năm văn hiến, Chùa Một Cột là một công trình kiến trúc cổ vô cùng độc đáo. Ngôi chùa được xây dựng từ thời vua Lý Thái Tông năm 1049, đặt trọn vẹn trên một trụ đá lớn dựng giữa hồ Linh Chiểu vuông vắn. Nhìn từ xa, mái chùa cong vút vươn lên giữa mặt hồ đầy sen nở trông tựa như một đóa hoa sen khổng lồ đang nở rộ trên mặt nước. Trải qua gần một nghìn năm lịch sử, Chùa Một Cột vẫn là biểu tượng văn hóa tự hào của người dân Hà Nội và cả nước.",
+    "questions": [
+      ["Chùa Một Cột tọa lạc ở đâu?", "Giữa lòng Thủ đô Hà Nội", "Tại cố đô Huế", "Ở thành phố Cần Thơ", "Trên đảo Cát Bà"],
+      ["Chùa Một Cột được xây dựng từ triều đại nào và năm nào?", "Thời vua Lý Thái Tông, năm 1049", "Thời vua Hùng Vương thứ nhất", "Thời nhà Nguyễn năm 1945", "Thời vua Quang Trung năm 1789"],
+      ["Nét kiến trúc độc đáo nhất của Chùa Một Cột là gì?", "Toàn bộ ngôi chùa đặt trên một trụ đá lớn dựng giữa mặt hồ nước", "Ngôi chùa có một trăm tầng cao chọc trời", "Ngôi chùa được xây hoàn toàn bằng kính màu", "Ngôi chùa nằm sâu bên trong hang đá vôi"],
+      ["Nhìn từ xa, dáng vẻ của Chùa Một Cột được so sánh với hình ảnh gì?", "Như một đóa hoa sen khổng lồ đang nở rộ trên mặt nước", "Như một con thuyền rồng lướt sóng", "Như một cây cầu vồng bảy sắc", "Như một ngọn núi tuyết trắng"],
+      ["Tên của hồ nước bao quanh Chùa Một Cột là gì?", "Hồ Linh Chiểu", "Hồ Ba Bể", "Hồ Xuân Hương", "Hồ Tây"],
+      ["Từ “ngàn năm văn hiến” ca ngợi điều gì ở Thủ đô Hà Nội?", "Truyền thống lịch sử, văn hóa lâu đời và tốt đẹp", "Số lượng tòa nhà hiện đại cao tầng", "Khí hậu nóng ấm quanh năm", "Diện tích rừng nguyên sinh rộng lớn"]
+    ],
+    "openQuestions": [
+      ["Ngoài Chùa Một Cột, em hãy kể tên 2 di tích lịch sử hoặc danh lam thắng cảnh nổi tiếng khác ở Việt Nam.", "Ví dụ: Văn Miếu – Quốc Tử Giám, Hồ Hoàn Kiếm, Lăng Bác, Cố đô Huế, Phố cổ Hội An..."],
+      ["Khi đến tham quan các di tích lịch sử – văn hóa, học sinh cần giữ thái độ và hành vi như thế nào?", "Ăn mặc lịch sự, đi nhẹ nói khẽ, không viết vẽ bậy lên tường đá và không xả rác bừa bãi."]
+    ]
+  },
+  {
+    "grade": 3,
+    "semester": 2,
+    "period": "final",
+    "theme": "Trái Đất của chúng mình",
+    "title": "Hành trình của một giọt nước",
+    "source": "Theo chủ điểm Trái Đất của chúng mình – Kết nối tri thức Lớp 3",
+    "text": "Giọt nước bé nhỏ vốn sống cùng muôn bạn bè giữa biển khơi bao la. Một ngày nắng rực rỡ, ánh nắng mặt trời ấm áp sưởi nóng mặt biển làm giọt nước biến thành làn hơi nhẹ bẫng bay vút lên trời cao. Trên bầu trời mát lạnh, hàng triệu giọt hơi nước tụ lại với nhau kết thành những đám mây trắng rồi mây xám nặng trĩu. Khi gặp luồng khí lạnh, đám mây hóa thành cơn mưa rào rơi xuống đồng ruộng, tưới mát cây xanh, chảy vào khe suối rồi hòa ra sông lớn. Sông lại đưa giọt nước xuôi dòng trở về với biển cả, tiếp tục vòng tuần hoàn kì diệu nuôi sống muôn loài trên Trái Đất.",
+    "questions": [
+      ["Nhờ đâu mà giọt nước từ mặt biển có thể bay hơi lên bầu trời cao?", "Nhờ ánh nắng mặt trời sưởi nóng mặt biển làm nước bốc hơi", "Nhờ đàn cá voi phun nước lên cao", "Nhờ những con tàu lớn chạy qua", "Nhờ gió đẩy nước từ lòng đất lên"],
+      ["Khi bay lên cao gặp không khí mát lạnh, hơi nước kết tụ thành gì?", "Những đám mây", "Những tinh thể muối biển", "Những viên sỏi nhỏ", "Lớp cát mịn trên bãi biển"],
+      ["Khi đám mây trở nên nặng trĩu và gặp khí lạnh, hiện tượng gì xảy ra?", "Tạo thành cơn mưa rơi xuống mặt đất", "Mặt biển cạn khô hoàn toàn", "Đám mây biến thành tia nắng vàng", "Nước đóng cứng thành đá mãi mãi"],
+      ["Nước mưa rơi xuống đất theo lộ trình nào để trở về biển cả?", "Tưới cây, chảy vào khe suối, đổ ra sông lớn rồi xuôi về biển", "Bay ngược thẳng lên Mặt Trăng", "Đứng yên mãi trên ngọn núi cao", "Biến mất hoàn toàn trong lòng đất"],
+      ["Vòng tuần hoàn của nước có vai trò gì đối với Trái Đất?", "Cung cấp nguồn nước ngọt, tưới mát cây cối và nuôi sống muôn loài", "Làm cho bầu trời lúc nào cũng tối sầm", "Chỉ dùng để tạo ra sóng biển lớn", "Làm giảm lượng mưa trên toàn cầu"],
+      ["Bài đọc trên thuộc loại văn bản nào?", "Văn bản thông tin (khoa học thường thức cho thiếu nhi)", "Truyện cổ tích thần kì", "Bức thư thăm hỏi", "Bài thơ năm chữ"]
+    ],
+    "openQuestions": [
+      ["Vì sao nguồn nước ngọt trên Trái Đất rất quý giá và chúng ta cần tiết kiệm nước sạch?", "Vì nước sạch duy trì sự sống của con người, cây cối, động vật và cần nhiều công sức xử lí mới có nước sạch sinh hoạt."],
+      ["Nêu 2 việc em có thể làm hằng ngày để tiết kiệm và bảo vệ nguồn nước.", "Khóa chặt vòi nước ngay sau khi rửa tay; không vứt rác xuống ao, hồ, sông, suối."]
+    ]
+  },
+  {
+    "grade": 3,
+    "semester": 2,
+    "period": "both",
+    "theme": "Những sắc màu thiên nhiên",
+    "title": "Đàn én báo xuân về",
+    "source": "Theo chủ điểm Những sắc màu thiên nhiên – Kết nối tri thức Lớp 3",
+    "text": "Mỗi khi gió lạnh mùa đông vừa dịu bớt, trên bầu trời cao trong xanh lại thấp thoáng những cánh én đen nhánh chao liệng. Chim én có thân hình thon gọn, đôi cánh dài nhọn như chiếc kéo nhỏ và chiếc đuôi chẻ đôi rất duyên dáng. Bay về từ phương Nam ấm áp, đàn én ríu rít lượn vòng trên những mái ngói cổ và cánh đồng mạ non để bắt côn trùng có hại cho mùa màng. Thấy chim én về làm tổ dưới hiên nhà, bà con nông dân ai cũng vui mừng vì biết mùa xuân ấm áp cùng vụ mùa tươi tốt đang tới gần.",
+    "questions": [
+      ["Đôi cánh dài nhọn của chim én được so sánh với hình ảnh nào?", "Chiếc kéo nhỏ", "Chiếc quạt giấy", "Chiếc lá bàng", "Cánh buồm trắng"],
+      ["Chiếc đuôi của chim én có đặc điểm gì dễ nhận biết?", "Đuôi chẻ đôi rất duyên dáng", "Đuôi tròn xoe nhiều màu sắc như chim công", "Đuôi dài chấm xuống mặt đất", "Không có lông đuôi"],
+      ["Chim én giúp ích gì cho bà con nông dân trên cánh đồng?", "Bắt côn trùng có hại bảo vệ mùa màng", "Cày xới đất trên thửa ruộng", "Gieo hạt lúa giống xuống đồng", "Gọi mưa bão kéo về"],
+      ["Sự xuất hiện của đàn chim én là tín hiệu báo trước mùa nào đang về?", "Mùa xuân ấm áp", "Mùa đông giá rét", "Giữa mùa hè nắng lửa", "Cuối mùa thu bão tố"],
+      ["Chim én thường thích làm tổ ở đâu?", "Dưới những mái hiên nhà", "Sâu dưới đáy dòng sông", "Giữa bãi cát nóng sa mạc", "Trong hang đất tối dưới lòng đất"],
+      ["Câu “Đàn én ríu rít lượn vòng trên những mái ngói cổ.” có từ nào chỉ âm thanh?", "Ríu rít", "Lượn vòng", "Mái ngói", "Đen nhánh"]
+    ],
+    "openQuestions": [
+      ["Vì sao mọi người cần bảo vệ các loài chim có ích như chim én, chim sâu?", "Vì chúng bắt sâu bọ có hại cho cây trồng, giữ cân bằng thiên nhiên và làm đẹp cho cuộc sống."],
+      ["Đặt một câu tả hoạt động của một loài chim mà em từng nhìn thấy.", "Ví dụ: Sáng nào chú chim chào mào cũng đậu trên cành khế hót vang lừng."]
+    ]
+  },
+  {
+    "grade": 4,
+    "semester": 1,
+    "period": "midterm",
+    "theme": "Mỗi người một vẻ",
+    "title": "Ba lưỡi rìu",
+    "source": "Truyện cổ tích Việt Nam (Chương trình Tiếng Việt Tiểu học)",
+    "text": "Ngày xưa có chàng tiều phu nghèo sống bằng nghề đốn củi, gia tài chỉ có duy nhất một chiếc rìu sắt cũ. Một hôm đang chặt củi bên bờ sông sâu, chẳng may lưỡi rìu văng ra rơi tũm xuống dòng nước chảy xiết. Chàng tiều phu buồn rầu ngồi khóc. Bỗng một ông cụ râu tóc bạc phơ hiện lên hỏi chuyện rồi lặn xuống sông vớt lên một lưỡi rìu bằng vàng sáng lóa. Chàng tiều phu lắc đầu ngay: “Không phải rìu của cháu ạ!”. Ông cụ lặn lần thứ hai đưa lên lưỡi rìu bằng bạc trắng tinh, chàng vẫn thành thật từ chối. Đến lần thứ ba ông cụ vớt lên đúng chiếc rìu sắt han gỉ, chàng vui sướng nhận ngay. Cảm phục tấm lòng thật thà không tham của rơi, ông cụ tiên đã thưởng cho chàng cả ba lưỡi rìu vàng, bạc và sắt.",
+    "questions": [
+      ["Chuyện không may nào xảy ra với chàng tiều phu bên bờ sông?", "Lưỡi rìu sắt duy nhất của chàng bị văng xuống dòng sông chảy xiết", "Gánh củi của chàng bị gió thổi bay", "Chàng bị lạc đường trong khu rừng tối", "Thuyền chở củi của chàng bị thủng đáy"],
+      ["Hai lần đầu, ông cụ tiên đã vớt lên những lưỡi rìu làm bằng chất liệu gì?", "Lần thứ nhất bằng vàng, lần thứ hai bằng bạc", "Lần thứ nhất bằng đồng, lần thứ hai bằng gỗ", "Cả hai lần đều bằng kim cương", "Lần thứ nhất bằng sắt, lần thứ hai bằng vàng"],
+      ["Thái độ của chàng tiều phu trước lưỡi rìu vàng và lưỡi rìu bạc như thế nào?", "Thành thật lắc đầu từ chối vì đó không phải rìu của mình", "Vội vàng cầm ngay lưỡi rìu vàng chạy về nhà", "Xin ông cụ cho mượn cả hai lưỡi rìu", "Nói dối rằng cả ba lưỡi rìu đều do mình đánh rơi"],
+      ["Vì sao ông cụ tiên quyết định thưởng cho chàng tiều phu cả ba lưỡi rìu?", "Vì cảm phục đức tính trung thực, thật thà, không tham lam của chàng", "Vì ông cụ không mang nổi ba lưỡi rìu", "Vì chàng hứa sẽ chia một nửa cho làng", "Vì chàng là người đốn củi nhanh nhất vùng"],
+      ["Chủ ngữ của câu “Chàng tiều phu nghèo sống bằng nghề đốn củi.” là bộ phận nào?", "Chàng tiều phu nghèo", "sống bằng nghề đốn củi", "nghề đốn củi", "sống"],
+      ["Từ “cảm phục” thể hiện thái độ gì của ông cụ đối với chàng tiều phu?", "Vừa xúc động vừa kính trọng, khen ngợi phẩm chất tốt đẹp", "Tò mò muốn thử thách thêm", "Giận dữ và trách mắng", "Thờ ơ không để ý"]
+    ],
+    "openQuestions": [
+      ["Theo em, trong đời sống hằng ngày lòng trung thực đem lại cho con người những giá trị tốt đẹp nào?", "Giúp ta được mọi người tin yêu, tôn trọng, tâm hồn thanh thản và rèn luyện nhân cách ngay thẳng."],
+      ["Tìm 2 từ láy có trong truyện “Ba lưỡi rìu” trên.", "Ví dụ: buồn rầu, vui sướng (hoặc thật thà, lắc đầu – láy: thật thà, râu tóc không phải láy; từ láy chuẩn trong bài: thật thà, buồn rầu là ghép, tũm không phải láy; sáng lóa là ghép — HS có thể nêu “thật thà”)."]
+    ]
+  },
+  {
+    "grade": 4,
+    "semester": 1,
+    "period": "midterm",
+    "theme": "Trải nghiệm và khám phá",
+    "title": "Bí mật của loài kiến thợ",
+    "source": "Theo chủ điểm Trải nghiệm và khám phá – Kết nối tri thức Lớp 4",
+    "text": "Tuy thân hình chỉ bé bằng hạt vừng nhưng loài kiến lại là những “kĩ sư xây dựng” và “vận động viên cử tạ” đáng kinh ngạc của thế giới tự nhiên. Một chú kiến thợ có thể nâng và tha về tổ miếng thức ăn nặng gấp hai mươi lần trọng lượng cơ thể mình. Khi tìm thấy nguồn thức ăn mới, kiến không ăn một mình mà tiết ra một chất mùi đặc biệt dọc đường về tổ để báo hiệu cho cả đàn đi theo đúng lối. Dưới lòng đất, tổ kiến được đào thành hàng chục căn phòng thông nhau rất khoa học: có phòng cất trữ hạt, có phòng chăm sóc ấu trùng và cả hệ thống lỗ thông gió giữ tổ luôn thoáng mát.",
+    "questions": [
+      ["Sức khỏe phi thường của kiến thợ được thể hiện qua con số nào?", "Có thể tha miếng thức ăn nặng gấp hai mươi lần trọng lượng cơ thể mình", "Có thể bay cao hai mươi mét trên bầu trời", "Có thể nhịn ăn suốt hai mươi năm", "Có thể chạy nhanh bằng ô tô đua"],
+      ["Khi tìm thấy nguồn thức ăn mới, chú kiến báo tin cho đồng loại bằng cách nào?", "Tiết ra một chất mùi đặc biệt dọc đường về tổ để cả đàn lần theo dấu", "Phát ra tiếng kêu vang khắp khu rừng", "Vẫy đôi cánh sáng rực dưới ánh nắng", "Vẽ mũi tên trên mặt đất bằng cành cây"],
+      ["Cấu trúc tổ kiến dưới lòng đất có điểm gì khiến con người kinh ngạc?", "Gồm hàng chục căn phòng riêng biệt (kho thức ăn, phòng chăm ấu trùng) và có hệ thống lỗ thông gió", "Chỉ là một hố tròn đơn giản không có mái che", "Được xây hoàn toàn bằng lá cây khô trên ngọn cây", "Chìm hoàn toàn dưới đáy nước"],
+      ["Vì sao tác giả gọi loài kiến là những “kĩ sư xây dựng”?", "Vì chúng biết đào tổ nhiều phòng chức năng và bố trí lỗ thông gió rất khoa học", "Vì chúng biết dùng máy xúc và xi măng", "Vì chúng xây được cầu bắc qua sông lớn", "Vì chúng sống trong các tòa nhà của con người"],
+      ["Cặp dấu ngoặc kép trong cụm “kĩ sư xây dựng” được dùng với tác dụng gì?", "Đánh dấu cách gọi có ý nghĩa đặc biệt, đề cao tài năng của loài kiến", "Trích dẫn lời nói trực tiếp của một nhân vật", "Ghi tên riêng của một cuốn sách", "Nêu tên một địa danh lịch sử"],
+      ["Loài kiến dạy cho con người bài học quý giá nào?", "Tinh thần đoàn kết, kỉ luật, chăm chỉ và biết sẻ chia vì tập thể", "Nên sống tách biệt một mình không cần bạn bè", "Chỉ làm việc vào mùa đông lạnh giá", "Không cần dự trữ lương thực"]
+    ],
+    "openQuestions": [
+      ["Tập tính báo tin tìm thấy thức ăn cho cả đàn của loài kiến gợi cho em suy nghĩ gì về tinh thần tập thể?", "Cho thấy sức mạnh của sự sẻ chia, đoàn kết: cùng nhau hợp sức thì dù nhỏ bé vẫn làm được những việc rất lớn."],
+      ["Xác định trạng ngữ, chủ ngữ và vị ngữ trong câu: “Dưới lòng đất, tổ kiến được đào thành hàng chục căn phòng thông nhau.”", "Trạng ngữ: “Dưới lòng đất”; Chủ ngữ: “tổ kiến”; Vị ngữ: “được đào thành hàng chục căn phòng thông nhau”."]
+    ]
+  },
+  {
+    "grade": 4,
+    "semester": 1,
+    "period": "final",
+    "theme": "Niềm vui sáng tạo",
+    "title": "Người thắp sáng bóng đêm – Tô-mát Ê-đi-xơn",
+    "source": "Theo truyện danh nhân khoa học (Chương trình Tiếng Việt Lớp 4)",
+    "text": "Tô-mát Ê-đi-xơn là nhà phát minh vĩ đại đã cống hiến cho nhân loại hơn một nghìn sáng chế quý giá, nổi bật nhất là bóng đèn điện sợi đốt. Thuở nhỏ, ông luôn tò mò đặt ra vô số câu hỏi “vì sao?” và tự lập một góc thí nghiệm nhỏ ngay dưới tầng hầm nhà mình. Khi nghiên cứu chế tạo dây tóc bóng đèn có thể phát sáng lâu mà không bị đứt cháy, Ê-đi-xơn cùng cộng sự đã thử nghiệm hàng nghìn loại vật liệu khác nhau từ sợi bông, kim loại cho tới sợi tre. Sau bao lần thất bại không hề nản chí, ông từng mỉm cười nói: “Tôi không thất bại, tôi chỉ tìm ra hàng nghìn cách chưa hiệu quả mà thôi”. Cuối cùng ánh sáng điện rực rỡ đã bừng lên, xua tan màn đêm cho toàn thế giới.",
+    "questions": [
+      ["Phát minh nổi tiếng nhất của Tô-mát Ê-đi-xơn được nhắc tới trong bài là gì?", "Bóng đèn điện sợi đốt", "Chiếc máy bay phản lực", "Tàu ngầm chạy dưới đáy biển", "Kính hiển vi điện tử"],
+      ["Đức tính nổi bật nào của Ê-đi-xơn đã bộc lộ từ thuở nhỏ?", "Óc tò mò ham hiểu biết, thích đặt câu hỏi và tự tay làm thí nghiệm", "Chỉ thích học thuộc lòng mà không bao giờ hỏi", "Ngại khó, gặp trở ngại là bỏ cuộc ngay", "Không thích đọc sách khoa học"],
+      ["Để tìm ra chất liệu dây tóc bóng đèn tốt nhất, Ê-đi-xơn đã làm gì?", "Kiên trì thử nghiệm hàng nghìn loại vật liệu khác nhau mà không nản chí", "Chỉ thử đúng một loại dây đồng duy nhất", "Mua lại bản thiết kế có sẵn của nước khác", "Ngừng nghiên cứu sau lần thất bại đầu tiên"],
+      ["Câu nói “Tôi không thất bại, tôi chỉ tìm ra hàng nghìn cách chưa hiệu quả mà thôi” thể hiện tinh thần gì?", "Lạc quan, kiên cường, coi mỗi sai lầm là một bài học tiến gần tới thành công", "Tự ti vì không làm được bóng đèn", "Muốn đổ lỗi cho các cộng sự", "Không muốn tiếp tục thí nghiệm nữa"],
+      ["Trong câu “Thuở nhỏ, ông luôn tò mò đặt ra vô số câu hỏi.”, trạng ngữ “Thuở nhỏ” chỉ gì?", "Chỉ thời gian", "Chỉ nơi chốn", "Chỉ nguyên nhân", "Chỉ phương tiện"],
+      ["Từ “cống hiến” có nghĩa là gì?", "Đóng góp công sức, tài năng quý báu của mình cho lợi ích chung của xã hội", "Nhận phần thưởng lớn từ người khác", "Cất giữ tài sản riêng cho gia đình", "Đi du lịch khám phá nhiều nơi"]
+    ],
+    "openQuestions": [
+      ["Em học được điều gì từ thái độ đối mặt với thất bại của nhà phát minh Ê-đi-xơn?", "Khi gặp bài khó hay làm sai, không được nản lòng mà cần bình tĩnh rút kinh nghiệm và thử lại cách khác đến khi thành công."],
+      ["Đặt một câu có sử dụng tính từ “kiên trì” hoặc “sáng tạo”.", "Ví dụ: Nhờ kiên trì rèn luyện mỗi ngày, bạn Nam đã giải được nhiều bài toán nâng cao."]
+    ]
+  },
+  {
+    "grade": 4,
+    "semester": 1,
+    "period": "final",
+    "theme": "Chắp cánh ước mơ",
+    "title": "Bác sĩ Đặng Văn Ngữ và tấm lòng vì nhân dân",
+    "source": "Theo truyện danh nhân Việt Nam (Chương trình Tiếng Việt Lớp 4)",
+    "text": "Giáo sư, bác sĩ Đặng Văn Ngữ là nhà khoa học y học lừng danh của Việt Nam. Năm 1949, dù đang có cuộc sống đầy đủ và sự nghiệp nghiên cứu thuận lợi ở nước ngoài, nghe theo tiếng gọi của Tổ quốc, ông lập tức trở về chiến khu Việt Bắc tham gia kháng chiến. Giữa rừng núi thiếu thốn đủ bề, không có phòng thí nghiệm hiện đại, ông vẫn ngày đêm mày mò nuôi cấy thành công nấm sản xuất nước lọc Pê-ni-xi-lin chữa trị vết thương nhiễm trùng cho hàng vạn thương binh. Không quản tuổi cao sức yếu, ông còn xung phong vào tận chiến trường miền Nam nghiên cứu thuốc phòng chống bệnh sốt rét cứu sống bộ đội và đồng bào.",
+    "questions": [
+      ["Năm 1949, bác sĩ Đặng Văn Ngữ đã đưa ra quyết định cao đẹp nào?", "Rời bỏ cuộc sống đầy đủ ở nước ngoài trở về chiến khu Việt Bắc phục vụ Tổ quốc", "Ở lại nước ngoài mở bệnh viện tư nhân", "Chuyển sang làm nghề buôn bán thuốc", "Nghỉ hưu sớm về sống ở thành phố"],
+      ["Giữa điều kiện thiếu thốn ở chiến khu Việt Bắc, ông đã nghiên cứu thành công loại thuốc quý nào?", "Nước lọc Pê-ni-xi-lin chữa vết thương nhiễm trùng cho thương binh", "Thuốc tăng trưởng cho cây lúa", "Kính viễn vọng quan sát bầu trời", "Máy in báo tự động"],
+      ["Khi tuổi đã cao, bác sĩ Đặng Văn Ngữ còn xung phong vào chiến trường miền Nam để làm gì?", "Nghiên cứu thuốc phòng chống bệnh sốt rét cứu sống bộ đội và đồng bào", "Xây dựng các tuyến đường sắt mới", "Đi sáng tác thơ văn về núi rừng", "Mở trường dạy ngoại ngữ"],
+      ["Tấm gương bác sĩ Đặng Văn Ngữ tỏa sáng những phẩm chất cao quý nào?", "Lòng yêu nước sâu sắc, tinh thần sáng tạo vượt khó và hết lòng vì sức khỏe nhân dân", "Tài kinh doanh giỏi giang", "Khả năng ca hát và hội họa", "Sức mạnh võ nghệ trên võ đài"],
+      ["Trong câu “Giữa rừng núi thiếu thốn đủ bề, ông vẫn ngày đêm mày mò nghiên cứu.”, trạng ngữ “Giữa rừng núi thiếu thốn đủ bề” bổ sung ý nghĩa gì?", "Chỉ nơi chốn (hoàn cảnh)", "Chỉ thời gian", "Chỉ mục đích", "Chỉ phương tiện"],
+      ["Từ “lừng danh” đồng nghĩa với từ nào dưới đây?", "Nổi tiếng", "Lặng lẽ", "Khiêm tốn", "Giản dị"]
+    ],
+    "openQuestions": [
+      ["Vì sao nghề bác sĩ, y tá luôn được xã hội tôn kính gọi là “lương y như từ mẫu”?", "Vì các bác sĩ luôn tận tâm chữa bệnh cứu người, chăm sóc bệnh nhân ân cần như người mẹ hiền."],
+      ["Viết 2 câu nói về một nghề nghiệp có ích cho xã hội mà em yêu thích hoặc mơ ước sau này sẽ làm.", "HS nêu tên nghề nghiệp và ý nghĩa tốt đẹp của nghề đó đối với mọi người."]
+    ]
+  },
+  {
+    "grade": 4,
+    "semester": 1,
+    "period": "both",
+    "theme": "Trải nghiệm và khám phá",
+    "title": "Đinh Bộ Lĩnh và trận giả cờ lau",
+    "source": "Theo truyện lịch sử Việt Nam (Chương trình Tiếng Việt Tiểu học)",
+    "text": "Thuở nhỏ, Đinh Bộ Lĩnh sống ở vùng núi Hoa Lư (Ninh Bình) và thường cùng lũ trẻ trong làng đi chăn trâu. Vốn thông minh, gan dạ và có tài tổ chức, cậu hay bày trò đánh trận giả. Bọn trẻ bẻ những bông cỏ lau trắng muốt làm cờ, khoanh tay làm kiệu công kênh Đinh Bộ Lĩnh làm chủ tướng. Dưới sự chỉ huy tài tình của cậu bé, các “đội quân chăn trâu” phối hợp tiến lui nhịp nhàng, trận nào cũng thắng lớn. Lớn lên, khi đất nước rơi vào cảnh loạn mười hai sứ quân chia cắt, Đinh Bộ Lĩnh đã chiêu mộ anh tài, dẹp tan loạn lạc, thống nhất giang sơn và lên ngôi hoàng đế năm 968, đặt tên nước là Đại Cồ Việt.",
+    "questions": [
+      ["Quê hương gắn với tuổi thơ chăn trâu của Đinh Bộ Lĩnh ở đâu?", "Vùng núi Hoa Lư (tỉnh Ninh Bình)", "Vùng biển Hạ Long (Quảng Ninh)", "Vùng đồng bằng Cần Thơ", "Đỉnh núi Bà Đen (Tây Ninh)"],
+      ["Khi chơi trò đánh trận giả, Đinh Bộ Lĩnh và các bạn dùng gì làm cờ?", "Những bông cỏ lau trắng muốt", "Những tấm vải lụa đỏ", "Những cành phượng nở hoa", "Những tờ giấy màu gấp lại"],
+      ["Trò chơi cờ lau tập trận sớm bộc lộ tố chất gì ở cậu bé Đinh Bộ Lĩnh?", "Thông minh, gan dạ và có tài chỉ huy, tổ chức", "Chỉ thích chơi đùa quên việc chăn trâu", "Giỏi làm thơ đối đáp", "Khéo tay đan lát rổ rá"],
+      ["Công lao lịch sử to lớn của vua Đinh Tiên Hoàng (Đinh Bộ Lĩnh) đối với dân tộc là gì?", "Dẹp loạn mười hai sứ quân, thống nhất đất nước và đặt quốc hiệu Đại Cồ Việt", "Xây dựng Chùa Một Cột ở Thăng Long", "Đánh tan quân xâm lược nhà Thanh", "Sáng chế ra chữ quốc ngữ"],
+      ["Đinh Bộ Lĩnh lên ngôi hoàng đế vào năm nào?", "Năm 968", "Năm 1010", "Năm 1945", "Năm 40"],
+      ["Danh từ riêng chỉ tên nước ta thời vua Đinh Bộ Lĩnh trong bài là:", "Đại Cồ Việt", "Văn Lang", "Âu Lạc", "Hoa Lư"]
+    ],
+    "openQuestions": [
+      ["Vì sao sự kiện thống nhất đất nước sau loạn 12 sứ quân lại có ý nghĩa quan trọng đối với nhân dân ta thời đó?", "Giúp chấm dứt cảnh chia cắt, chiến tranh liên miên giữa các vùng, đem lại hòa bình và xây dựng đất nước vững mạnh."],
+      ["Tìm trong bài 2 danh từ riêng chỉ địa danh và 1 danh từ riêng chỉ tên người.", "Địa danh: Hoa Lư, Ninh Bình (hoặc Đại Cồ Việt); Tên người: Đinh Bộ Lĩnh."]
+    ]
+  },
+  {
+    "grade": 4,
+    "semester": 2,
+    "period": "midterm",
+    "theme": "Sống để yêu thương",
+    "title": "Chiếc áo len mùa đông",
+    "source": "Theo chủ điểm Sống để yêu thương – Kết nối tri thức Lớp 4",
+    "text": "Gió mùa đông bắc tràn về mang theo cái rét ngọt. Lan thích lắm một chiếc áo len màu vàng mù tạt có dây kéo ấm áp bày ở cửa hàng đầu phố, nhưng biết giá áo khá cao nên em chẳng dám đòi mẹ. Tối hôm ấy, nghe mẹ bàn với bố sẽ dùng khoản tiền tiết kiệm mua cho Lan chiếc áo mới còn áo của anh Tuấn thì cứ mặc lại chiếc áo cũ đã hơi chật tay, Lan nằm trằn trọc mãi. Sáng hôm sau, Lan thủ thỉ với mẹ: “Mẹ ơi, mẹ cứ mua áo khoác ấm cho anh Tuấn đi ạ, con mặc chiếc áo bông năm ngoái vẫn còn mới và ấm lắm!”. Nghe con gái nói, mẹ ôm hai anh em vào lòng mà sống mũi cay cay vì hạnh phúc.",
+    "questions": [
+      ["Vì sao Lan rất thích chiếc áo len màu vàng ở cửa hàng nhưng không đòi mẹ mua?", "Vì em biết giá chiếc áo khá cao, thương bố mẹ vất vả", "Vì chiếc áo không có kích cỡ vừa với em", "Vì em không thích màu vàng", "Vì cửa hàng đã đóng cửa nghỉ bán"],
+      ["Điều gì khiến Lan nằm trằn trọc suy nghĩ suốt buổi tối?", "Em nghe mẹ định mua áo mới cho mình còn anh Tuấn phải mặc lại chiếc áo cũ đã chật", "Em lo ngày mai có bài kiểm tra Toán khó", "Em quên chưa gấp chăn màn gọn gàng", "Em sợ trời mưa không đi chơi được"],
+      ["Sáng hôm sau, Lan đã nói gì với mẹ?", "Đề nghị mẹ mua áo mới cho anh Tuấn trước vì áo bông cũ của em vẫn còn ấm", "Đòi mẹ mua ngay cho mình hai chiếc áo len mới", "Bảo anh Tuấn tự lấy tiền tiết kiệm đi mua áo", "Xin mẹ mua cho em một đôi giày mới thay áo"],
+      ["Vì sao mẹ lại thấy “sống mũi cay cay vì hạnh phúc” khi nghe lời Lan nói?", "Vì mẹ vô cùng xúc động trước tấm lòng hiếu thảo, biết nhường nhịn và yêu thương anh của con gái", "Vì trời mùa đông gió lạnh thổi vào nhà", "Vì mẹ đang thái hành trong bếp", "Vì chiếc áo len ngoài cửa hàng đã được giảm giá"],
+      ["Câu chuyện ca ngợi tình cảm đẹp đẽ nào trong gia đình?", "Tình anh em biết nhường nhịn, sẻ chia và sự quan tâm yêu thương lẫn nhau", "Niềm vui mua sắm quần áo mới dịp cuối năm", "Kinh nghiệm chọn áo len giữ ấm mùa đông", "Thói quen thức khuya trò chuyện"],
+      ["Từ “trằn trọc” miêu tả trạng thái nào của Lan?", "Nằm mãi không ngủ được vì băn khoăn, suy nghĩ", "Ngủ say giấc ngay khi vừa đặt lưng", "Chạy nhảy nô đùa trong phòng", "Đọc sách say sưa dưới đèn"]
+    ],
+    "openQuestions": [
+      ["Em cảm nhận được đức tính đáng quý nào ở bạn Lan qua câu chuyện trên?", "Lan là cô bé giàu lòng yêu thương, biết suy nghĩ cho bố mẹ và biết nhường nhịn, quan tâm đến anh trai."],
+      ["Kể bằng 2 câu một việc em đã làm thể hiện sự nhường nhịn hoặc sẻ chia với người thân trong gia đình.", "HS kể ngắn gọn một hành động cụ thể, chân thành, đúng ngữ pháp."]
+    ]
+  },
+  {
+    "grade": 4,
+    "semester": 2,
+    "period": "midterm",
+    "theme": "Uống nước nhớ nguồn",
+    "title": "Yết Kiêu – Người anh hùng dưới lòng sông nước",
+    "source": "Theo truyện lịch sử Việt Nam (Chương trình Tiếng Việt Lớp 4)",
+    "text": "Vào thời nhà Trần chống quân xâm lược Nguyên – Mông, ở làng Hạ Bì (Hải Dương) có chàng trai tên là Phạm Hữu Thế, thường gọi là Yết Kiêu, nổi tiếng bơi lội và lặn giỏi như rái cá. Ông có thể lặn sâu dưới đáy sông, biển hàng giờ liền và đi dưới nước nhanh chẳng kém trên bờ. Khi giặc Nguyên đem hàng trăm chiến thuyền lớn tràn sang xâm lược nước ta, Yết Kiêu xin với Hưng Đạo Vương Trần Quốc Tuấn cho mình một mình một chiếc dùi sắt, đêm đêm lặn xuống đáy sông đục thủng đáy thuyền chiến của giặc. Hàng chục tàu chiến khổng lồ của quân xâm lược lần lượt chìm nghỉm khiến giặc khiếp vía kinh hồn, góp phần quan trọng vào chiến thắng vẻ vang của quân dân nhà Trần.",
+    "questions": [
+      ["Yết Kiêu nổi tiếng với tài năng đặc biệt nào?", "Bơi lội và lặn dưới nước cực giỏi như rái cá", "Bắn cung bách phát bách trúng từ xa", "Cưỡi ngựa phi nhanh như chớp", "Rèn đúc vũ khí bằng đồng"],
+      ["Yết Kiêu đã dùng cách đánh giặc độc đáo nào để phá hủy thuyền chiến quân Nguyên?", "Cầm dùi sắt lặn sâu dưới đáy sông vào ban đêm đục thủng đáy thuyền giặc", "Đốt lửa từ trên bờ bắn sang", "Kéo lưới sắt chắn ngang cửa biển", "Dùng đại bác bắn từ trên đỉnh núi"],
+      ["Vị chủ tướng tài ba của nhà Trần mà Yết Kiêu xin nhận nhiệm vụ đánh giặc là ai?", "Hưng Đạo Vương Trần Quốc Tuấn", "Lý Thường Kiệt", "Ngô Quyền", "Lê Lợi"],
+      ["Hành động dũng cảm của Yết Kiêu đã khiến quân xâm lược rơi vào tình cảnh nào?", "Hàng chục thuyền chiến bị đắm chìm, quân giặc khiếp vía kinh hồn", "Quân giặc nhanh chóng bắt được Yết Kiêu", "Thuyền giặc chạy nhanh hơn vào bờ", "Quân giặc không hề bị ảnh hưởng gì"],
+      ["Hình ảnh “lặn giỏi như rái cá” sử dụng biện pháp nghệ thuật nào?", "So sánh", "Nhân hóa", "Điệp ngữ", "Nói giảm"],
+      ["Thành ngữ “khiếp vía kinh hồn” có nghĩa là gì?", "Vô cùng sợ hãi, hoảng loạn", "Vui mừng phấn khởi tột độ", "Bình tĩnh tự tin đối mặt", "Ngạc nhiên thích thú"]
+    ],
+    "openQuestions": [
+      ["Từ câu chuyện về anh hùng Yết Kiêu, em học được điều gì về cách phát huy sở trường của bản thân?", "Mỗi người đều có năng khiếu, sở trường riêng; nếu kiên trì rèn luyện và dùng vào việc tốt sẽ đóng góp được nhiều cho đất nước và cộng đồng."],
+      ["Tìm chủ ngữ và vị ngữ của câu: “Yết Kiêu lặn xuống đáy sông đục thủng thuyền chiến của giặc.”", "Chủ ngữ: “Yết Kiêu”; Vị ngữ: “lặn xuống đáy sông đục thủng thuyền chiến của giặc”."]
+    ]
+  },
+  {
+    "grade": 4,
+    "semester": 2,
+    "period": "final",
+    "theme": "Quê hương trong tôi",
+    "title": "Phố cổ Hội An đêm rằm",
+    "source": "Theo chủ điểm Quê hương trong tôi – Kết nối tri thức Lớp 4",
+    "text": "Mỗi tháng một lần vào đêm mười bốn âm lịch, phố cổ Hội An (Quảng Nam) lại tắt hết ánh đèn điện hiện đại để nhường chỗ cho vẻ đẹp lung linh cổ kính của hàng nghìn chiếc đèn lồng. Dưới mái ngói âm dương phủ rêu phong và những bức tường vàng trầm mặc, ánh đèn lồng lụa đủ màu đỏ, vàng, xanh, tím tỏa sáng dịu dàng soi bóng xuống dòng sông Hoài êm ả. Trên sông, những bông hoa đăng bằng giấy nhỏ xinh mang theo lời cầu chúc bình an lững lờ trôi như dải ngân hà trên mặt nước. Tiếng hát bài chòi mộc mạc vang lên bên bờ sông khiến bất kì du khách nào đặt chân tới Hội An cũng đem lòng quyến rũ, nhớ mãi không quên.",
+    "questions": [
+      ["Phố cổ Hội An nằm ở tỉnh nào của miền Trung nước ta?", "Tỉnh Quảng Nam", "Tỉnh Lạng Sơn", "Tỉnh Cà Mau", "Tỉnh Điện Biên"],
+      ["Nét độc đáo đặc biệt của phố cổ Hội An vào đêm 14 âm lịch hằng tháng là gì?", "Tắt đèn điện hiện đại, thắp sáng hàng nghìn chiếc đèn lồng cổ kính và thả hoa đăng trên sông Hoài", "Tổ chức đua xe đạp dọc bờ biển suốt đêm", "Đóng cửa tất cả các con phố không đón khách", "Bắn pháo hoa suốt ba tiếng đồng hồ"],
+      ["Dòng hoa đăng thả trôi trên mặt sông Hoài được so sánh với hình ảnh nào?", "Như dải ngân hà trên mặt nước", "Như đàn cá vàng bơi ngược dòng", "Như những chiếc lá thu rụng đầy sân", "Như đoàn thuyền đánh cá ra khơi"],
+      ["Kiến trúc đặc trưng của những ngôi nhà cổ ở Hội An có điểm gì nổi bật?", "Mái ngói âm dương phủ rêu phong và những bức tường vàng trầm mặc", "Nhà kính cao năm mươi tầng", "Nhà sàn bằng tre nứa dựng trên núi cao", "Tường sơn màu xanh da trời và mái tôn"],
+      ["Loại hình nghệ thuật dân gian đặc sắc nào được nhắc tới bên bờ sông Hoài?", "Hát bài chòi", "Hát quan họ Bắc Ninh", "Hát xẩm Hà Nội", "Đờn ca tài tử Nam Bộ"],
+      ["Từ “trầm mặc” dùng để miêu tả bức tường vàng phố cổ gợi cảm giác gì?", "Cổ kính, yên tĩnh, mang dấu ấn thời gian sâu lắng", "Ồn ào, náo nhiệt và hiện đại", "Mới xây xong còn thơm mùi vôi vữa", "Rực rỡ chói mắt dưới nắng trưa"]
+    ],
+    "openQuestions": [
+      ["Phố cổ Hội An đã được UNESCO công nhận là Di sản Văn hóa Thế giới. Theo em, vì sao chúng ta cần giữ gìn những di sản cổ kính như Hội An?", "Vì đó là dấu ấn lịch sử, nghệ thuật kiến trúc và bản sắc văn hóa quý giá của cha ông để lại cho thế hệ sau."],
+      ["Tìm trong bài 2 từ láy miêu tả vẻ đẹp của phố cổ Hội An đêm rằm.", "Ví dụ: lung linh, lững lờ, dịu dàng, mộc mạc."]
+    ]
+  },
+  {
+    "grade": 4,
+    "semester": 2,
+    "period": "final",
+    "theme": "Quê hương trong tôi",
+    "title": "Chợ nổi Cái Răng buổi sớm",
+    "source": "Theo chủ điểm Quê hương trong tôi – Kết nối tri thức Lớp 4",
+    "text": "Từ năm giờ sáng, khi màn sương mỏng còn bảng lảng trên mặt sông Cần Thơ, chợ nổi Cái Răng đã nhộn nhịp tiếng máy nổ và tiếng cười nói rộn rã. Hàng trăm chiếc ghe, xuồng chở đầy ắp trái cây miệt vườn như chôm chôm đỏ mọng, sầu riêng thơm lừng, xoài cát chín vàng, dưa hấu xanh mướt đậu san sát nhau thành một khu phố trên sông. Điểm thú vị nhất là trên mũi mỗi chiếc ghe đều dựng một cây sào tre gọi là “cây bẹo” treo lủng lẳng chính loại nông sản mà chủ ghe đang bán. Nhờ cây bẹo độc đáo ấy, người mua chỉ cần nhìn từ xa giữa tiếng sóng nước là biết ngay ghe nào bán thứ mình cần mà không phải rao to.",
+    "questions": [
+      ["Chợ nổi Cái Răng bắt đầu họp nhộn nhịp từ khoảng mấy giờ sáng?", "Từ năm giờ sáng khi sương còn bảng lảng", "Từ mười hai giờ trưa nắng gắt", "Từ sáu giờ tối khi mặt trời lặn", "Chỉ họp vào buổi chiều chủ nhật"],
+      ["Hàng hóa chủ yếu được bày bán trên các ghe, xuồng ở chợ nổi Cái Răng là gì?", "Trái cây miệt vườn và nông sản tươi ngon của miền Tây", "Đồ điện tử và máy móc công nghiệp", "Quần áo mùa đông và khăn len", "Sách vở và đồ dùng học tập"],
+      ["“Cây bẹo” trên mũi mỗi chiếc ghe dùng để làm gì?", "Treo chính loại trái cây, nông sản mà ghe đang bán để khách nhìn từ xa nhận biết ngay", "Dùng để đo độ sâu của dòng sông", "Dùng để phơi quần áo của người lái ghe", "Dùng để buộc dây neo vào cột cầu"],
+      ["Vì sao người bán hàng ở chợ nổi dùng cây bẹo thay vì rao to?", "Vì trên sông rộng có nhiều tiếng sóng và tiếng máy ghe nên treo mẫu lên cao giúp người mua dễ quan sát từ xa", "Vì quy định cấm mọi người nói chuyện trên sông", "Vì người bán không biết tên loại trái cây mình chở", "Để che nắng cho thuyền khỏi nóng"],
+      ["Chợ nổi Cái Răng là nét văn hóa đặc trưng của vùng miền nào nước ta?", "Đồng bằng sông Cửu Long (miền Tây Nam Bộ)", "Vùng núi Tây Bắc", "Vùng Duyên hải Bắc Bộ", "Vùng cao nguyên đá Hà Giang"],
+      ["Trong câu “Ghe xuồng chở đầy ắp chôm chôm, sầu riêng, xoài cát, dưa hấu.”, dấu phẩy có tác dụng gì?", "Ngăn cách các từ ngữ cùng giữ chức vụ liệt kê các loại trái cây", "Tách trạng ngữ với chủ ngữ", "Đánh dấu lời nói trực tiếp", "Kết thúc câu hỏi"]
+    ],
+    "openQuestions": [
+      ["Điều gì ở chợ nổi Cái Răng làm em thấy thú vị nhất? Hãy giải thích ngắn gọn.", "Ví dụ: Em thích nhất “cây bẹo” vì đó là cách quảng cáo rất sáng tạo, mộc mạc và tiện lợi của người dân vùng sông nước."],
+      ["Viết 1–2 câu kể tên một đặc sản hoặc nét văn hóa nổi tiếng của quê hương em.", "HS viết đúng câu văn giới thiệu một đặc sản hoặc nét đẹp địa phương."]
+    ]
+  },
+  {
+    "grade": 4,
+    "semester": 2,
+    "period": "both",
+    "theme": "Vì một thế giới bình yên",
+    "title": "Thư gửi đại dương xanh",
+    "source": "Theo chủ điểm Vì một thế giới bình yên – Kết nối tri thức Lớp 4",
+    "text": "Đại dương bao phủ hơn hai phần ba bề mặt Trái Đất, là ngôi nhà kì diệu của hàng triệu loài sinh vật từ những rạn san hô rực rỡ đến đàn cá voi khổng lồ. Thế nhưng mỗi năm có hàng triệu tấn rác thải nhựa như chai nước, ống hút, túi ni-lông trôi dạt ra biển. Những mảnh nhựa phải mất hàng trăm năm mới phân hủy khiến nhiều chú rùa biển nhầm tưởng là sứa mà nuốt phải, gây nguy hại đến tính mạng. Để đại dương mãi trong xanh, mỗi người chỉ cần bắt đầu từ những hành động nhỏ: mang theo bình nước cá nhân, nói không với túi ni-lông dùng một lần và nhặt sạch rác sau mỗi chuyến đi biển.",
+    "questions": [
+      ["Đại dương chiếm khoảng bao nhiêu diện tích bề mặt Trái Đất?", "Hơn hai phần ba bề mặt Trái Đất", "Chỉ khoảng một phần mười bề mặt Trái Đất", "Một phần tư diện tích các lục địa", "Chưa tới một nửa diện tích biển Đông"],
+      ["Mối đe dọa nghiêm trọng đối với sinh vật biển được nêu trong bài là gì?", "Hàng triệu tấn rác thải nhựa dùng một lần trôi dạt ra đại dương", "Nước biển bị mất vị mặn tự nhiên", "Rạn san hô mọc quá nhanh trên mặt biển", "Có quá nhiều tàu buồm gỗ đi lại"],
+      ["Vì sao túi ni-lông trôi trên biển đặc biệt nguy hiểm với loài rùa biển?", "Vì rùa biển dễ nhầm túi ni-lông là con sứa nên nuốt phải, nguy hại tính mạng", "Vì túi ni-lông làm nước biển đóng băng", "Vì túi ni-lông che khuất ánh nắng không cho rùa nhìn đường", "Vì túi ni-lông hút hết cá nhỏ trong biển"],
+      ["Rác thải nhựa thông thường mất khoảng bao lâu để phân hủy ngoài môi trường?", "Hàng trăm năm", "Chỉ khoảng hai đến ba ngày", "Đúng một tuần lễ", "Khoảng một tháng mưa"],
+      ["Bài đọc gợi ý những hành động thiết thực nào để bảo vệ đại dương xanh?", "Mang bình nước cá nhân, hạn chế túi ni-lông dùng một lần và thu gom rác khi đi biển", "Không bao giờ đi du lịch vùng biển nữa", "Chôn toàn bộ rác nhựa xuống cát bãi biển", "Chỉ uống nước đóng chai nhựa nhỏ"],
+      ["Chủ ngữ của câu “Đại dương bao phủ hơn hai phần ba bề mặt Trái Đất.” là:", "Đại dương", "bề mặt Trái Đất", "bao phủ hơn hai phần ba", "Trái Đất"]
+    ],
+    "openQuestions": [
+      ["Nếu gia đình em đi du lịch bãi biển, em sẽ nhắc mọi người làm gì trước khi ra về?", "Thu gom toàn bộ vỏ chai, hộp thức ăn, túi ni-lông bỏ vào đúng thùng rác để giữ bãi biển sạch đẹp."],
+      ["Viết một câu khiến kêu gọi các bạn hạn chế sử dụng đồ nhựa dùng một lần.", "Ví dụ: Các bạn hãy mang bình nước cá nhân đi học để giảm rác thải nhựa nhé!"]
+    ]
+  },
+  {
+    "grade": 5,
+    "semester": 1,
+    "period": "midterm",
+    "theme": "Trên con đường học tập",
+    "title": "Cao Bá Quát luyện chữ viết",
+    "source": "Theo truyện danh nhân Việt Nam (Chương trình Tiếng Việt Tiểu học)",
+    "text": "Thuở nhỏ, Cao Bá Quát học rất giỏi văn thơ nhưng chữ viết lại cực kì xấu, nét chữ nguệch ngoạc khó đọc đến nỗi nhiều bài văn hay của ông vẫn bị đánh hỏng. Một hôm, có bà cụ hàng xóm sang nhờ ông viết giúp lá đơn kêu oan. Ông vui vẻ viết rất cẩn thận nhưng khi nộp lên quan, vì chữ quá xấu quan không đọc nổi nên thét lính đuổi bà cụ ra ngoài. Bà cụ buồn bã kể lại làm Cao Bá Quát vô cùng ân hận. Từ đó, ông quyết tâm khổ công luyện chữ: sáng sớm tinh mơ đã cầm bút viết đầy mười trang giấy, tối đến vẫn kiên trì luyện nét dưới ánh đèn dầu, đồng thời mượn nhiều sách chữ đẹp về làm mẫu. Suốt mấy năm ròng không bỏ dở một ngày, chữ viết của Cao Bá Quát dần trở nên sắc nét, bay bổng, nổi tiếng khắp thiên hạ là bậc tài hoa văn hay chữ tốt.",
+    "questions": [
+      ["Hạn chế lớn nhất của Cao Bá Quát thuở nhỏ là gì?", "Chữ viết rất xấu, nguệch ngoạc khó đọc dù học văn rất giỏi", "Ông không thuộc mặt chữ Hán", "Ông không thích đọc sách văn thơ", "Ông thường xuyên nghỉ học đi chơi"],
+      ["Sự việc nào khiến Cao Bá Quát vô cùng ân hận và quyết tâm thay đổi?", "Lá đơn kêu oan ông viết giúp bà cụ hàng xóm bị quan trả lại vì chữ quá xấu không đọc nổi", "Ông làm rơi mất nghiên mực quý của thầy giáo", "Bạn bè trong lớp cười chê bài thơ của ông", "Ông bị trượt trong cuộc thi võ"],
+      ["Cao Bá Quát đã rèn luyện chữ viết kiên trì như thế nào?", "Sáng sớm viết mười trang giấy, tối tiếp tục luyện nét theo sách mẫu suốt mấy năm liền không bỏ ngày nào", "Chỉ tập viết trong vòng một tuần trước kì thi", "Nhờ người khác viết thay mỗi khi làm bài", "Mua loại giấy đắt tiền nhất để chữ tự đẹp lên"],
+      ["Kết quả xứng đáng sau nhiều năm khổ công rèn luyện của ông là gì?", "Chữ viết trở nên sắc nét, bay bổng, nổi tiếng khắp thiên hạ văn hay chữ tốt", "Ông chỉ viết đẹp hơn một chút rồi bỏ ngang", "Ông từ bỏ việc viết văn chuyển sang vẽ tranh", "Chữ của ông vẫn không ai đọc được"],
+      ["Câu chuyện về Cao Bá Quát khẳng định bài học sâu sắc nào?", "Có chí thì nên: kiên trì rèn luyện hằng ngày sẽ khắc phục được khuyết điểm và đạt thành công lớn", "Chữ viết đẹp hay xấu là do bẩm sinh không thể sửa được", "Chỉ cần học giỏi toán là đủ, không cần rèn chữ viết", "Không nên viết đơn giúp người khác"],
+      ["Trong câu “Tuy học rất giỏi văn thơ nhưng chữ viết của ông lại cực kì xấu.”, cặp quan hệ từ biểu thị quan hệ gì?", "Quan hệ tương phản", "Quan hệ nguyên nhân – kết quả", "Quan hệ tăng tiến", "Quan hệ điều kiện – kết quả"]
+    ],
+    "openQuestions": [
+      ["Trong câu chuyện trên, điều gì là động lực mạnh mẽ nhất thôi thúc Cao Bá Quát quyết tâm luyện chữ?", "Lòng thương cảm và sự ân hận chân thành khi thấy chữ xấu của mình làm lỡ việc kêu oan của bà cụ hàng xóm."],
+      ["Viết một câu tục ngữ Việt Nam có ý nghĩa phù hợp nhất với tấm gương luyện chữ của Cao Bá Quát.", "Ví dụ: “Có công mài sắt, có ngày nên kim.” hoặc “Nét chữ nết người.”"]
+    ]
+  },
+  {
+    "grade": 5,
+    "semester": 1,
+    "period": "midterm",
+    "theme": "Thiên nhiên kì thú",
+    "title": "Kì thú động Phong Nha",
+    "source": "Theo chủ điểm Thiên nhiên kì thú – Kết nối tri thức Lớp 5",
+    "text": "Thuộc Vườn quốc gia Phong Nha – Kẻ Bàng (tỉnh Quảng Bình), động Phong Nha được mệnh danh là “Kì quan đệ nhất động” của Việt Nam. Để vào tham quan lòng động, du khách phải ngồi thuyền máy tắt động cơ, nhẹ nhàng khua mái chèo trôi theo dòng sông ngầm Son xanh biếc chảy xuyên qua lòng núi đá vôi hàng triệu năm tuổi. Vừa qua cửa hang, một thế giới huyền ảo lập tức mở ra trước mắt: trần hang cao vút với hàng nghìn khối thạch nhũ đủ hình dáng kì dị rủ xuống lấp lánh như trăm ngọn đèn chùm pha lê. Tiếng nước nhỏ giọt tí tách hòa cùng tiếng mái chèo khẽ khàng vang vọng trong không gian tĩnh mịch, khiến ai đặt chân tới cũng ngỡ mình lạc vào chốn bồng lai tiên cảnh.",
+    "questions": [
+      ["Động Phong Nha nằm ở tỉnh nào của nước ta?", "Tỉnh Quảng Bình", "Tỉnh Quảng Ninh", "Tỉnh Ninh Bình", "Tỉnh Kiên Giang"],
+      ["Vì sao thuyền chở du khách khi tiến vào lòng động Phong Nha lại tắt động cơ và dùng mái chèo tay?", "Để giữ sự yên tĩnh, bảo vệ môi trường tự nhiên và cảnh quan nguyên sơ trong hang", "Vì thuyền hết nhiên liệu giữa đường", "Vì dòng sông ngầm quá cạn không chạy máy được", "Vì du khách muốn tự tập chèo thuyền thi đua"],
+      ["Vẻ đẹp của những khối thạch nhũ rủ xuống từ trần hang được so sánh với hình ảnh nào?", "Như trăm ngọn đèn chùm pha lê lấp lánh", "Như những cánh buồm căng gió ngoài biển", "Như những thửa ruộng bậc thang mùa lúa chín", "Như hàng tre xanh rợp bóng đường làng"],
+      ["Dòng sông nào chảy xuyên qua lòng núi đá vôi đưa du khách vào động Phong Nha?", "Sông Son", "Sông Hồng", "Sông Tiền", "Sông Hoài"],
+      ["Cụm từ “Kì quan đệ nhất động” ca ngợi điều gì ở động Phong Nha?", "Vẻ đẹp độc đáo, tráng lệ bậc nhất trong các hang động tự nhiên", "Độ sâu lớn nhất dưới đáy đại dương", "Diện tích đồng bằng rộng nhất miền Trung", "Số lượng cây cổ thụ nhiều nhất cả nước"],
+      ["Hai câu cuối đoạn văn gợi tả không gian trong lòng động thông qua những giác quan nào?", "Thị giác (thạch nhũ lấp lánh) và thính giác (tiếng nước tí tách, mái chèo khẽ khàng)", "Chỉ có khứu giác và vị giác", "Chỉ có xúc giác", "Không sử dụng giác quan nào"]
+    ],
+    "openQuestions": [
+      ["Theo em, việc tắt động cơ thuyền khi vào tham quan động Phong Nha cho thấy tinh thần gì trong phát triển du lịch?", "Tinh thần phát triển du lịch bền vững gắn với bảo vệ môi trường, hạn chế tiếng ồn và khói bụi để giữ gìn di sản tự nhiên lâu dài."],
+      ["Tìm 2 từ láy có trong đoạn văn miêu tả động Phong Nha trên.", "Ví dụ: nhẹ nhàng, lấp lánh, tí tách, khẽ khàng."]
+    ]
+  },
+  {
+    "grade": 5,
+    "semester": 1,
+    "period": "final",
+    "theme": "Nghệ thuật muôn màu",
+    "title": "Nghệ thuật múa rối nước dân gian",
+    "source": "Theo chủ điểm Nghệ thuật muôn màu – Kết nối tri thức Lớp 5",
+    "text": "Múa rối nước là loại hình nghệ thuật sân khấu dân gian độc đáo có một không hai của nền văn minh lúa nước Việt Nam, ra đời từ hơn một nghìn năm trước ở vùng đồng bằng Bắc Bộ. Khác với múa rối trên cạn, sân khấu của múa rối nước chính là mặt ao hồ phẳng lặng – gọi là “thủy đình”. Các con rối được đẽo gọt khéo léo từ gỗ sung nhẹ, sơn thếp rực rỡ thành hình chú Tễu hóm hỉnh, rồng phun lửa, đàn vịt tung tăng hay bác nông dân đi cày. Đằng sau bức mành tre, những nghệ nhân phải ngâm mình dưới làn nước mát, khéo léo điều khiển hệ thống sào tre và dây kéo ẩn dưới mặt nước để từng con rối chuyển động nhịp nhàng theo tiếng trống chèo, sáo trúc rộn ràng.",
+    "questions": [
+      ["Nghệ thuật múa rối nước gắn liền với nền văn minh và vùng miền nào của Việt Nam?", "Nền văn minh lúa nước ở vùng đồng bằng Bắc Bộ", "Vùng sa mạc khô hạn", "Vùng núi tuyết phía Bắc châu Âu", "Vùng đảo san hô giữa Thái Bình Dương"],
+      ["Sân khấu biểu diễn của nghệ thuật múa rối nước có điểm gì đặc biệt?", "Chính là mặt nước ao hồ phẳng lặng (thủy đình)", "Sân khấu treo lơ lửng trên khinh khí cầu", "Sân khấu lát băng trơn mùa đông", "Sân khấu trên nóc các tòa nhà cao tầng"],
+      ["Nhân vật dẫn chuyện quen thuộc, hóm hỉnh và gần gũi nhất của sân khấu rối nước là ai?", "Chú Tễu", "Ông Bụt", "Thạch Sanh", "Chú Cuội"],
+      ["Các con rối nước thường được chế tác từ loại gỗ nào để dễ nổi và dễ điều khiển dưới nước?", "Gỗ sung nhẹ, sơn thếp rực rỡ", "Gỗ lim nặng chìm dưới đáy", "Đá hoa cương nguyên khối", "Sắt thép đúc đặc"],
+      ["Những nghệ nhân điều khiển con rối nước làm việc trong tư thế nào?", "Đứng sau bức mành tre, ngâm mình dưới nước điều khiển sào tre và dây kéo ẩn dưới mặt nước", "Đứng trên bờ dùng bộ điều khiển từ xa điện tử", "Ngồi trên mái nhà thủy đình thả dây xuống", "Bước trực tiếp ra giữa mặt nước đứng cạnh con rối"],
+      ["Câu “Khác với múa rối trên cạn, sân khấu của múa rối nước chính là mặt ao hồ phẳng lặng.” sử dụng cách trình bày gì?", "So sánh đối chiếu để làm nổi bật nét độc đáo của múa rối nước", "Liệt kê tên các loại gỗ quý", "Đặt câu hỏi tu từ", "Trích dẫn lời nói trực tiếp"]
+    ],
+    "openQuestions": [
+      ["Đọc bài viết trên, em có cảm nhận gì về sự sáng tạo và vất vả của các nghệ nhân múa rối nước?", "Các nghệ nhân vừa rất sáng tạo, khéo léo vừa chịu nhiều vất vả khi phải ngâm mình lâu dưới nước để mang đến những tiết mục sống động cho khán giả."],
+      ["Viết một câu ghép có sử dụng cặp quan hệ từ nói về nghệ thuật múa rối nước Việt Nam.", "Ví dụ: Tuy phải ngâm mình dưới nước rất vất vả nhưng các nghệ nhân múa rối nước vẫn biểu diễn vô cùng say mê."]
+    ]
+  },
+  {
+    "grade": 5,
+    "semester": 1,
+    "period": "final",
+    "theme": "Thế giới tuổi thơ",
+    "title": "Thầy giáo Nguyễn Ngọc Ký – Viết nên ước mơ bằng đôi chân",
+    "source": "Theo truyện người thật việc thật Việt Nam (Chương trình Tiếng Việt Lớp 5)",
+    "text": "Lên bốn tuổi, một cơn bệnh nặng đã cướp đi khả năng cử động của cả hai cánh tay cậu bé Nguyễn Ngọc Ký. Không chấp nhận bỏ học đứng ngoài cổng trường nhìn các bạn viết bài, cậu bé bảy tuổi quyết tâm kẹp cây bút vào ngón chân để tập viết. Những ngày đầu tiên vô cùng gian nan: ngón chân phồng rộp, đau nhức, chuột rút liên tục, nét chữ nguệch ngoạc làm rách cả trang vở. Nhưng với ý chí sắt đá không chịu khuất phục số phận, Nguyễn Ngọc Ký kiên trì luyện tập từng nét chữ mỗi ngày. Chẳng những theo kịp các bạn, ông còn học xuất sắc môn Toán, tốt nghiệp Đại học Tổng hợp Hà Nội và trở thành Nhà giáo Ưu tú tận tụy truyền cảm hứng nghị lực sống cho hàng triệu thế hệ học sinh Việt Nam.",
+    "questions": [
+      ["Biến cố nào đã xảy ra với cậu bé Nguyễn Ngọc Ký khi mới lên bốn tuổi?", "Một cơn bệnh nặng làm liệt cả hai cánh tay", "Cậu bị mất thị lực không nhìn thấy ánh sáng", "Gia đình cậu phải chuyển sang nước ngoài sinh sống", "Trường học ở làng cậu bị lũ cuốn trôi"],
+      ["Không thể dùng tay cầm bút, Nguyễn Ngọc Ký đã làm cách nào để đi học?", "Quyết tâm kẹp bút vào ngón chân để tập viết", "Nhờ bạn cùng bàn viết hộ toàn bộ bài vở", "Chỉ nghe giảng chứ không bao giờ ghi chép", "Chờ đến năm hai mươi tuổi mới bắt đầu học chữ"],
+      ["Những khó khăn ban đầu khi tập viết bằng chân được miêu tả như thế nào?", "Ngón chân phồng rộp, đau nhức, chuột rút liên tục, nét chữ làm rách cả trang vở", "Viết đẹp ngay trong buổi học đầu tiên", "Chỉ hơi mỏi chân trong năm phút đầu", "Không gặp bất kì trở ngại nào"],
+      ["Nhờ nghị lực phi thường, thầy Nguyễn Ngọc Ký đã đạt được thành tựu đáng khâm phục nào?", "Tốt nghiệp đại học, trở thành Nhà giáo Ưu tú truyền cảm hứng nghị lực sống cho hàng triệu học sinh", "Trở thành vận động viên bơi lội chuyên nghiệp", "Trở thành thủy thủ đi vòng quanh thế giới", "Trở thành họa sĩ vẽ tranh sơn dầu ở nước ngoài"],
+      ["Cụm từ “ý chí sắt đá” có ý nghĩa gì?", "Lòng quyết tâm vô cùng bền bỉ, mạnh mẽ, không gì lay chuyển nổi", "Sự cứng nhắc không chịu lắng nghe ai", "Sức mạnh thể chất của vận động viên cử tạ", "Đồ vật được chế tạo từ sắt và đá"],
+      ["Cặp quan hệ từ “Chẳng những ... còn ...” trong câu cuối bài biểu thị quan hệ gì?", "Quan hệ tăng tiến", "Quan hệ tương phản", "Quan hệ điều kiện – kết quả", "Quan hệ nguyên nhân – kết quả"]
+    ],
+    "openQuestions": [
+      ["Tấm gương vượt lên nghịch cảnh của thầy giáo Nguyễn Ngọc Ký gửi tới mỗi học sinh chúng ta thông điệp gì?", "Không bao giờ được đầu hàng trước khó khăn; chỉ cần có niềm tin và nghị lực kiên trì thì ta có thể biến điều tưởng như không thể thành hiện thực."],
+      ["Đặt một câu có sử dụng từ “nghị lực” hoặc “khâm phục”.", "Ví dụ: Em vô cùng khâm phục nghị lực phi thường của thầy giáo Nguyễn Ngọc Ký."]
+    ]
+  },
+  {
+    "grade": 5,
+    "semester": 2,
+    "period": "midterm",
+    "theme": "Hương sắc trăm miền",
+    "title": "Đảo ngọc Phú Quốc",
+    "source": "Theo chủ điểm Hương sắc trăm miền – Kết nối tri thức Lớp 5",
+    "text": "Nằm giữa vùng biển Tây Nam của Tổ quốc thuộc tỉnh Kiên Giang, Phú Quốc là hòn đảo lớn nhất Việt Nam và được ưu ái gọi bằng cái tên thân thương “Đảo Ngọc”. Bờ biển Phú Quốc nổi tiếng với những bãi cát trắng mịn như kem trải dài bên làn nước biển trong vắt màu ngọc bích, rợp bóng những hàng dừa nghiêng mình đón gió khơi. Phía sâu trong đảo là những cánh rừng nguyên sinh xanh thẳm bạt ngàn cùng dòng suối Tranh róc rách qua ghềnh đá. Không chỉ hấp dẫn du khách bởi thiên nhiên tươi đẹp, Phú Quốc còn nổi danh khắp trong và ngoài nước với nghề truyền thống ủ nước mắm cá cơm thơm ngon, vườn tiêu xanh ngát và nghề nuôi cấy ngọc trai tinh xảo.",
+    "questions": [
+      ["Phú Quốc nằm ở vùng biển nào và có vị trí đặc biệt gì trong các hòn đảo của nước ta?", "Nằm ở vùng biển Tây Nam (tỉnh Kiên Giang) và là hòn đảo lớn nhất Việt Nam", "Nằm ở vùng biển Đông Bắc (tỉnh Quảng Ninh)", "Là hòn đảo nhỏ nhất thuộc miền Trung", "Nằm giữa lòng sông Mê Kông"],
+      ["Bãi cát và nước biển Phú Quốc được miêu tả như thế nào?", "Bãi cát trắng mịn như kem bên làn nước trong vắt màu ngọc bích", "Bãi đá đen gồ ghề và nước đục nặng phù sa", "Bờ biển đóng băng quanh năm", "Chỉ có đầm lầy và cây đước"],
+      ["Những đặc sản và nghề truyền thống nổi tiếng nào của Phú Quốc được nhắc đến trong bài?", "Nghề ủ nước mắm cá cơm, trồng hồ tiêu và nuôi cấy ngọc trai", "Nghề đúc đồng và làm gốm sứ", "Nghề trồng chè tuyết và dệt thổ cẩm", "Nghề làm nón lá bài thơ và mè xửng"],
+      ["Hình ảnh “những hàng dừa nghiêng mình đón gió khơi” sử dụng biện pháp nghệ thuật nào?", "Nhân hóa", "So sánh", "Điệp từ", "Nói quá"],
+      ["Cặp quan hệ từ “Không chỉ ... còn ...” trong câu cuối bài dùng để làm gì?", "Nhấn mạnh thêm giá trị văn hóa, đặc sản bên cạnh vẻ đẹp thiên nhiên của Phú Quốc (quan hệ tăng tiến)", "Nêu sự đối lập giữa biển và rừng", "Nêu nguyên nhân biển bị ô nhiễm", "Đặt ra một giả thiết chưa xảy ra"],
+      ["Từ “ngọc” trong “Đảo Ngọc” và từ “ngọc” trong “ngọc trai” có điểm chung về nghĩa nào?", "Đều gợi vẻ đẹp quý giá, trong sáng và tinh túy", "Hoàn toàn không liên quan gì tới nhau", "Đều chỉ tên một loài cây rừng", "Đều là động từ chỉ hành động"]
+    ],
+    "openQuestions": [
+      ["Vì sao biển đảo như Phú Quốc, Trường Sa, Hoàng Sa lại có ý nghĩa vô cùng thiêng liêng đối với nước ta?", "Vì biển đảo là một phần lãnh thổ thiêng liêng không thể tách rời của Tổ quốc, giàu tài nguyên và có vị trí quan trọng về kinh tế, quốc phòng."],
+      ["Xác định các vế câu và cặp quan hệ từ trong câu: “Không chỉ hấp dẫn du khách bởi thiên nhiên tươi đẹp, Phú Quốc còn nổi danh với nghề ủ nước mắm truyền thống.”", "Cặp quan hệ từ: “Không chỉ ... còn ...”; hai vế nối ý tăng tiến cùng nói về sức hấp dẫn của đảo Phú Quốc."]
+    ]
+  },
+  {
+    "grade": 5,
+    "semester": 2,
+    "period": "midterm",
+    "theme": "Tiếp bước cha anh",
+    "title": "Người nữ anh hùng Đất Đỏ – Võ Thị Sáu",
+    "source": "Theo truyện lịch sử Việt Nam (Chương trình Tiếng Việt Lớp 5)",
+    "text": "Chị Võ Thị Sáu sinh ra tại vùng đất Đất Đỏ (tỉnh Bà Rịa – Vũng Tàu) giàu truyền thống yêu nước. Ngay từ năm mười bốn tuổi, chị đã hăng hái tham gia Đội Công an xung phong làm nhiệm vụ giao liên, trinh sát và lập nhiều chiến công dũng cảm khiến kẻ thù khiếp sợ. Không may bị giặc bắt giam rồi đày ra nhà tù Côn Đảo khắc nghiệt, dù bị tra tấn dã man, người thiếu nữ tuổi mười chín ấy vẫn giữ trọn khí tiết kiên trung, không hề khuất phục. Trước lúc hi sinh vào sáng sớm năm 1952, chị Võ Thị Sáu không cần bịt mắt, hiên ngang ngẩng cao đầu hát vang bài ca cách mạng giữa hàng dương lộng gió. Hình ảnh chị Sáu bên loài hoa lê-ki-ma nở vàng mãi là biểu tượng bất diệt về lòng dũng cảm của tuổi trẻ Việt Nam.",
+    "questions": [
+      ["Chị Võ Thị Sáu quê ở đâu và tham gia cách mạng từ năm bao nhiêu tuổi?", "Quê ở Đất Đỏ (Bà Rịa – Vũng Tàu), tham gia hoạt động từ năm mười bốn tuổi", "Quê ở Cao Bằng, tham gia từ năm hai mươi lăm tuổi", "Quê ở Hà Nội, tham gia từ năm mười tám tuổi", "Quê ở Huế, tham gia sau năm 1975"],
+      ["Khi bị địch bắt giam và đày ra nhà tù Côn Đảo, chị Võ Thị Sáu đã giữ thái độ như thế nào?", "Giữ trọn khí tiết kiên trung, bất khuất trước mọi đòn tra tấn dã man", "Hoảng sợ xin kẻ thù tha thứ", "Khai báo bí mật của đồng đội", "Chấp nhận làm việc cho giặc"],
+      ["Hành động hiên ngang nào của chị Võ Thị Sáu trước lúc hi sinh khiến kẻ thù phải run sợ, khâm phục?", "Không cần bịt mắt, ngẩng cao đầu hát vang bài ca cách mạng", "Cúi đầu im lặng khóc nức nở", "Viết đơn xin hoãn thi hành án", "Chạy trốn ra phía bờ biển"],
+      ["Loài hoa nào gắn liền với hình ảnh và bài hát ca ngợi nữ anh hùng Võ Thị Sáu?", "Hoa lê-ki-ma (quả trứng gà)", "Hoa đào rừng Tây Bắc", "Hoa hướng dương", "Hoa ban trắng"],
+      ["Trong câu “Dù bị tra tấn dã man, người thiếu nữ tuổi mười chín ấy vẫn giữ trọn khí tiết kiên trung.”, cặp quan hệ từ “Dù ... vẫn ...” biểu thị quan hệ gì?", "Quan hệ tương phản", "Quan hệ tăng tiến", "Quan hệ nguyên nhân – kết quả", "Quan hệ điều kiện – kết quả"],
+      ["Từ “hiên ngang” đồng nghĩa với từ nào sau đây?", "Bất khuất, oai phong", "Rụt rè, e ngại", "Mệt mỏi, yếu ớt", "Vội vàng, hấp tấp"]
+    ],
+    "openQuestions": [
+      ["Sự hi sinh anh dũng ở tuổi đôi mươi của chị Võ Thị Sáu nhắc nhở thế hệ học sinh hôm nay điều gì?", "Phải biết trân trọng nền hòa bình độc lập hôm nay được đánh đổi bằng xương máu cha anh, từ đó ra sức học tập, rèn luyện góp phần xây dựng Tổ quốc."],
+      ["Tìm phép liên kết câu được dùng giữa hai câu cuối của đoạn văn.", "Phép lặp từ ngữ (“chị Sáu” lặp lại “chị Võ Thị Sáu”)."]
+    ]
+  },
+  {
+    "grade": 5,
+    "semester": 2,
+    "period": "final",
+    "theme": "Vẻ đẹp cuộc sống",
+    "title": "Những nhịp cầu nối đôi bờ",
+    "source": "Theo chủ điểm Vẻ đẹp cuộc sống – Kết nối tri thức Lớp 5",
+    "text": "Xưa kia, vùng đồng bằng sông Cửu Long chằng chịt kênh rạch nên mỗi lần đi học hay chở nông sản qua sông lớn, người dân và học sinh phải chờ những chuyến phà chậm chạp, vất vả nhất là những ngày mưa bão sóng to. Thế nhưng hôm nay, hàng loạt cây cầu dây văng hiện đại vươn mình kiêu hãnh nối liền đôi bờ sông Tiền, sông Hậu như cầu Mỹ Thuận, cầu Cần Thơ, cầu Vàm Cống. Nhờ những nhịp cầu vững chãi ấy, quãng đường tới trường của bao bạn nhỏ trở nên an toàn, gần gũi hơn; những chuyến xe chở trái cây miền Tây cũng bon bon tiến nhanh về khắp mọi miền đất nước. Mỗi cây cầu không chỉ là công trình kiến trúc hiện đại mà còn là biểu tượng cho sức sáng tạo và khát vọng vươn lên đổi mới của đất nước Việt Nam.",
+    "questions": [
+      ["Trước đây, việc đi lại qua các con sông lớn ở đồng bằng sông Cửu Long gặp khó khăn gì?", "Phải chờ đợi những chuyến phà chậm chạp, vất vả và nguy hiểm khi mưa bão", "Không hề có một con sông hay kênh rạch nào", "Đường bộ đã có sẵn cầu dây văng từ hàng trăm năm trước", "Người dân chỉ đi lại bằng tàu hỏa"],
+      ["Những cây cầu dây văng nổi tiếng nào bắc qua sông Tiền, sông Hậu được nhắc tên trong bài?", "Cầu Mỹ Thuận, cầu Cần Thơ, cầu Vàm Cống", "Cầu Long Biên, cầu Nhật Tân, cầu Chương Dương", "Cầu Tràng Tiền, cầu Rồng, cầu Sông Hàn", "Cầu Bãi Cháy, cầu Bính, cầu Hoàng Văn Thụ"],
+      ["Những cây cầu mới mang lại lợi ích thiết thực gì cho học sinh và người dân miền Tây?", "Giúp học sinh đi học an toàn, nhanh chóng hơn và nông sản lưu thông thuận lợi đi khắp cả nước", "Chỉ dùng để người đi bộ ngắm cảnh hoàng hôn", "Làm giảm diện tích trồng trái cây miệt vườn", "Khiến việc đi lại chậm hơn so với đi phà"],
+      ["Tác giả xem những cây cầu hiện đại ấy là biểu tượng cho điều gì?", "Sức sáng tạo và khát vọng vươn lên đổi mới của đất nước Việt Nam", "Sự xuất hiện của mùa nước nổi hằng năm", "Nghề đóng ghe xuồng truyền thống", "Vẻ đẹp hoang sơ của rừng ngập mặn"],
+      ["Trong câu “Những chuyến xe chở trái cây miền Tây cũng bon bon tiến nhanh về khắp mọi miền đất nước.”, từ “bon bon” gợi tả điều gì?", "Dáng xe lăn bánh đều đặn, nhanh nhẹn và suôn sẻ trên mặt đường rộng", "Cảnh xe bị tắc nghẽn không di chuyển được", "Tiếng còi xe kêu ầm ĩ trên bến phà", "Màu sắc rực rỡ của trái cây"],
+      ["Hai câu “Nhờ những nhịp cầu vững chãi ấy...” và câu trước đó liên kết bằng biện pháp nào?", "Phép thế (“những nhịp cầu vững chãi ấy” thay cho “hàng loạt cây cầu dây văng hiện đại...”)", "Phép nối bằng từ “tuy nhiên”", "Không có phép liên kết", "Phép đối lập"]
+    ],
+    "openQuestions": [
+      ["Kể tên một công trình mới (cầu, đường, trường học, công viên...) ở địa phương em đã làm cuộc sống người dân thuận tiện hơn.", "HS nêu đúng tên công trình và lợi ích thiết thực mang lại cho cộng đồng."],
+      ["Đặt một câu ghép có cặp quan hệ từ “Nhờ ... nên ...” nói về sự đổi mới của quê hương em.", "Ví dụ: Nhờ có cây cầu mới rộng rãi nên các bạn học sinh đến trường rất an toàn và đúng giờ."]
+    ]
+  },
+  {
+    "grade": 5,
+    "semester": 2,
+    "period": "final",
+    "theme": "Thế giới của chúng ta",
+    "title": "Trí tuệ nhân tạo – Người trợ lí thông minh của tương lai",
+    "source": "Theo chủ điểm Thế giới của chúng ta – Kết nối tri thức Lớp 5",
+    "text": "Trong thế kỉ hai mươi mốt, trí tuệ nhân tạo (AI) đang dần trở thành một người trợ lí đắc lực trong nhiều lĩnh vực của đời sống con người. Trong y học, AI hỗ trợ bác sĩ phân tích nhanh hàng nghìn tấm phim chụp để phát hiện sớm mầm bệnh. Trong nông nghiệp, các cảm biến thông minh kết hợp AI giúp bà con tính toán chính xác lượng nước tưới và thời điểm bón phân cho từng thửa ruộng. Trong học tập, công nghệ giúp học sinh tra cứu kiến thức đa ngôn ngữ và luyện phát âm ngoại ngữ thuận tiện hơn. Tuy nhiên, máy móc dù hiện đại đến đâu cũng chỉ là công cụ hỗ trợ: trái tim nhân ái, óc sáng tạo độc lập và khả năng tự suy nghĩ mới là sức mạnh không gì thay thế được của con người.",
+    "questions": [
+      ["Trong lĩnh vực y học, trí tuệ nhân tạo (AI) hỗ trợ các bác sĩ công việc gì?", "Phân tích nhanh hàng nghìn tấm phim chụp giúp phát hiện sớm mầm bệnh", "Thay thế hoàn toàn tất cả các bác sĩ và y tá", "Tự trồng các vườn cây thuốc quý trên núi", "Xây dựng các tòa nhà bệnh viện mới"],
+      ["Trong nông nghiệp, công nghệ AI giúp ích gì cho người nông dân?", "Tính toán chính xác lượng nước tưới và thời điểm bón phân hợp lí cho cây trồng", "Làm thay đổi thời tiết bốn mùa theo ý muốn", "Biến nước biển thành đất trồng lúa", "Thay thế hoàn toàn ánh sáng mặt trời"],
+      ["Học sinh có thể tận dụng công nghệ thông minh vào việc học như thế nào cho hiệu quả?", "Tra cứu kiến thức bổ ích và luyện phát âm ngoại ngữ thuận tiện hơn", "Nhờ máy móc làm hộ hết toàn bộ bài tập về nhà mà không cần suy nghĩ", "Chỉ dùng để chơi trò chơi điện tử suốt ngày", "Không cần đến trường nghe thầy cô giảng bài nữa"],
+      ["Theo tác giả, đâu là sức mạnh quý giá nhất của con người mà máy móc không thể thay thế?", "Trái tim nhân ái, óc sáng tạo độc lập và khả năng tự suy nghĩ", "Tốc độ cộng trừ hàng triệu phép tính trong một giây", "Khả năng ghi nhớ không bao giờ quên một dòng chữ nào", "Làm việc liên tục không cần ngủ nghỉ"],
+      ["Từ “Tuy nhiên” mở đầu câu cuối bài có tác dụng gì?", "Nối câu cuối với các câu trước theo quan hệ tương phản để nhấn mạnh vai trò làm chủ của con người", "Bổ sung thêm một ví dụ giống hệt các câu trên", "Chỉ nguyên nhân ra đời của trí tuệ nhân tạo", "Kết thúc một câu hỏi nghi vấn"],
+      ["Bài đọc trên thuộc kiểu văn bản nào?", "Văn bản thông tin khoa học – đời sống", "Truyền thuyết lịch sử", "Truyện cổ tích thần kì", "Thơ tự do"]
+    ],
+    "openQuestions": [
+      ["Khi sử dụng máy tính, điện thoại hay AI để hỗ trợ học tập, em cần giữ nguyên tắc gì để không bị phụ thuộc vào máy móc?", "Tự suy nghĩ và tự làm bài trước, chỉ dùng công nghệ để tra cứu, kiểm tra hoặc mở rộng hiểu biết, không sao chép thụ động."],
+      ["Viết 1–2 câu nêu mơ ước của em về một phát minh khoa học hữu ích trong tương lai.", "Ví dụ: Em mơ ước sau này sẽ chế tạo được rô-bốt dọn sạch rác thải nhựa dưới đáy đại dương."]
+    ]
   }
 ]

@@ -1,6 +1,7 @@
 /**
  * Các chủ đề Tiếng Việt: sinh đề ngẫu nhiên từ kho dữ liệu có sẵn.
  */
+import { VIETNAMESE_ADVANCED_BANK } from '../data/vietnamese-advanced';
 import {
   ANTONYM_PAIRS,
   PROVERBS,
@@ -81,6 +82,12 @@ function makeWordClass({ grade }: Level, rng: Rng): Question {
   return choiceQuestion(rng, `Từ nào dưới đây là ${label}?`, rng.pick(WORD_CLASSES[target]), distractors);
 }
 
+/** Sinh câu hỏi Tiếng Việt nâng cao (kiểu câu, biện pháp tu từ, câu ghép, liên kết câu...). */
+function makeVietnameseAdvanced({ grade }: Level, rng: Rng): Question {
+  const [prompt, correct, ...wrong] = rng.pick(VIETNAMESE_ADVANCED_BANK[grade]);
+  return choiceQuestion(rng, prompt, correct, wrong);
+}
+
 /** Các kĩ năng Tiếng Việt, dùng để ghép đề kiểm tra định kì. */
 export const VIETNAMESE_SKILLS = {
   spelling: makeSpelling,
@@ -89,6 +96,7 @@ export const VIETNAMESE_SKILLS = {
   synonym: makeSynonym,
   wordClass: makeWordClass,
   proverb: makeProverb,
+  advanced: makeVietnameseAdvanced,
 } as const satisfies Record<string, (level: Level, rng: Rng) => Question>;
 
 export type VietnameseSkill = keyof typeof VIETNAMESE_SKILLS;
@@ -147,5 +155,14 @@ export const VIETNAMESE_TOPICS: readonly Topic[] = [
     grades: [3, 4, 5],
     source: BUILT_IN_SOURCE,
     make: makeProverb,
+  }),
+  generatorTopic({
+    id: 'tieng-viet-nang-cao',
+    subject: 'tieng-viet',
+    name: 'Tiếng Việt nâng cao (Luyện câu & Biện pháp tu từ)',
+    instruction: 'Đọc kĩ câu hỏi và khoanh vào chữ cái đặt trước đáp án đúng.',
+    grades: [1, 2, 3, 4, 5],
+    source: BUILT_IN_SOURCE,
+    make: makeVietnameseAdvanced,
   }),
 ];

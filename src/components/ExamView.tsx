@@ -1,7 +1,7 @@
 'use client';
 
 import { useRouter } from 'next/navigation';
-import { useState, useTransition } from 'react';
+import { useRef, useState, useTransition } from 'react';
 import { GeometryDiagram } from '@/components/GeometryDiagram';
 import { formatNumber } from '@/lib/format';
 import type { Exam, ExamLanguage, ExamQuestion, ExamSection } from '@/lib/types';
@@ -64,14 +64,24 @@ export function ExamView({ exam, basePath }: ExamViewProps) {
   const router = useRouter();
   const [isPending, startTransition] = useTransition();
   const [showAnswers, setShowAnswers] = useState(false);
+  const recentPassagesRef = useRef<{ path: string; titles: string[] }>({ path: basePath, titles: [] });
 
   const isEn = exam.language === 'en';
   const questionLabel = isEn ? 'Question' : 'Câu';
   const numbered = numberSections(exam.sections);
+  const currentPassageTitle = exam.sections.find((s) => s.passage)?.passage?.title;
 
   const handleNewExam = (): void => {
     setShowAnswers(false);
-    startTransition(() => router.push(`${basePath}?seed=${newSeed()}`));
+    let skipParam = '';
+    if (currentPassageTitle) {
+      const state = recentPassagesRef.current;
+      const baseTitles = state.path === basePath ? state.titles : [];
+      const updated = [...baseTitles.filter((t) => t !== currentPassageTitle), currentPassageTitle].slice(-5);
+      recentPassagesRef.current = { path: basePath, titles: updated };
+      skipParam = `&skip=${encodeURIComponent(updated.join('|'))}`;
+    }
+    startTransition(() => router.push(`${basePath}?seed=${newSeed()}${skipParam}`));
   };
 
   return (

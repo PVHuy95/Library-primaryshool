@@ -34,16 +34,36 @@ export const READING_PASSAGES = rawPassages as unknown as readonly ReadingPassag
  * Chọn bài đọc phù hợp với khối lớp và kì kiểm tra:
  * - Giữa kì: chỉ lấy các bài thuộc nửa đầu học kì (`midterm` hoặc `both`).
  * - Cuối kì: ôn toàn bộ học kì, ưu tiên các bài nửa cuối học kì (`final`, `both`).
+ * - Loại trừ các bài vừa xem (`excludedTitles`) để bấm "Tạo đề khác" không bị lặp bài.
  */
-export function pickReadingPassage(grade: Grade, period: ExamPeriod, rng: Rng): ReadingPassage {
+export function pickReadingPassage(
+  grade: Grade,
+  period: ExamPeriod,
+  rng: Rng,
+  excludedTitles?: ReadonlySet<string>,
+): ReadingPassage {
   const inSemester = READING_PASSAGES.filter((p) => p.grade === grade && p.semester === period.semester);
+  const withoutExcluded = (list: readonly ReadingPassage[]): ReadingPassage[] =>
+    excludedTitles && excludedTitles.size > 0
+      ? list.filter((p) => !excludedTitles.has(p.title))
+      : [...list];
+
   if (!period.isFinal) {
     const midtermPool = inSemester.filter((p) => p.period !== 'final');
-    return rng.pick(midtermPool.length > 0 ? midtermPool : inSemester);
+    const freshMidterm = withoutExcluded(midtermPool);
+    if (freshMidterm.length > 0) return rng.pick(freshMidterm);
+    const freshSemester = withoutExcluded(inSemester);
+    return rng.pick(freshSemester.length > 0 ? freshSemester : midtermPool.length > 0 ? midtermPool : inSemester);
   }
+
   const finalPreferred = inSemester.filter((p) => p.period !== 'midterm');
-  const pool = finalPreferred.length > 0 && rng.bool(0.75) ? finalPreferred : inSemester;
-  return rng.pick(pool);
+  const freshPreferred = withoutExcluded(finalPreferred);
+  const freshAll = withoutExcluded(inSemester);
+  if (freshPreferred.length > 0 && (rng.bool(0.75) || freshAll.length === freshPreferred.length)) {
+    return rng.pick(freshPreferred);
+  }
+  if (freshAll.length > 0) return rng.pick(freshAll);
+  return rng.pick(finalPreferred.length > 0 && rng.bool(0.75) ? finalPreferred : inSemester);
 }
 
 /** Đề Viết / Tập làm văn bám theo yêu cầu từng học kì của bộ Kết nối tri thức. */
@@ -64,16 +84,24 @@ export const WRITING_PROMPTS: Record<Grade, Record<Semester, readonly string[]>>
   },
   2: {
     1: [
-      'Viết 3–4 câu kể lại một việc làm tốt của em ở trường hoặc ở nhà.',
-      'Viết 3–4 câu giới thiệu một đồ dùng học tập thân thiết của em.',
-      'Viết 3–4 câu kể về ông bà hoặc cha mẹ của em.',
-      'Viết 3–4 câu nói về tình cảm của em với thầy giáo hoặc cô giáo.',
+      'Viết đoạn văn (4–5 câu) kể lại một việc làm tốt của em ở trường hoặc ở nhà.',
+      'Viết đoạn văn (4–5 câu) giới thiệu một đồ dùng học tập thân thiết của em.',
+      'Viết đoạn văn (4–5 câu) kể về ông bà hoặc cha mẹ của em.',
+      'Viết đoạn văn (4–5 câu) nói về tình cảm của em với thầy giáo hoặc cô giáo.',
+      'Viết đoạn văn (4–5 câu) kể về một buổi học hoặc giờ ra chơi vui vẻ ở trường em.',
+      'Viết đoạn văn (4–5 câu) kể về người bạn thân ngồi cùng bàn với em.',
+      'Viết đoạn văn (4–5 câu) giới thiệu góc học tập gọn gàng của em ở nhà.',
+      'Viết đoạn văn (4–5 câu) kể về những việc em làm để giúp đỡ gia đình vào ngày cuối tuần.',
     ],
     2: [
-      'Viết 4–5 câu tả một món đồ chơi mà em yêu thích nhất.',
-      'Viết 4–5 câu kể về một con vật nuôi đáng yêu mà em biết.',
-      'Viết 4–5 câu giới thiệu về mùa em thích nhất trong bốn mùa Xuân, Hạ, Thu, Đông.',
-      'Viết 4–5 câu kể về một chuyến đi chơi đáng nhớ của em cùng gia đình.',
+      'Viết đoạn văn (4–5 câu) tả một món đồ chơi mà em yêu thích nhất.',
+      'Viết đoạn văn (4–5 câu) kể về một con vật nuôi đáng yêu mà em biết.',
+      'Viết đoạn văn (4–5 câu) giới thiệu về mùa em thích nhất trong bốn mùa Xuân, Hạ, Thu, Đông.',
+      'Viết đoạn văn (4–5 câu) kể về một chuyến đi chơi đáng nhớ của em cùng gia đình.',
+      'Viết đoạn văn (4–5 câu) tả một loài cây hoặc loài hoa ở sân trường hoặc vườn nhà em.',
+      'Viết đoạn văn (4–5 câu) kể về những việc em và các bạn đã làm để giữ gìn trường lớp xanh – sạch – đẹp.',
+      'Viết đoạn văn (4–5 câu) kể về không khí chuẩn bị đón Tết ở gia đình em.',
+      'Viết đoạn văn (4–5 câu) giới thiệu một cảnh đẹp ở quê hương hoặc nơi em đang sống.',
     ],
   },
   3: {
@@ -123,7 +151,7 @@ export const WRITING_PROMPTS: Record<Grade, Record<Semester, readonly string[]>>
 /** Gợi ý chấm phần Tập làm văn theo lớp. */
 export const WRITING_RUBRICS: Record<Grade, string> = {
   1: 'Viết đúng yêu cầu, đủ số câu, câu đúng chính tả, chữ viết rõ ràng.',
-  2: 'Đúng nội dung đề; đủ 3–5 câu, câu văn rõ ý, biết dùng dấu câu phù hợp; chữ viết sạch, ít lỗi chính tả.',
+  2: 'Đúng nội dung đề; đủ 4–5 câu, câu văn rõ ý, biết dùng dấu chấm, dấu phẩy phù hợp; chữ viết sạch, ít lỗi chính tả.',
   3: 'Đoạn văn đúng chủ đề, đủ 5–7 câu, có câu mở đoạn và câu kết đoạn; dùng từ gợi tả, có cảm xúc; ít lỗi chính tả.',
   4: 'Bài viết đủ bố cục 3 phần (mở bài, thân bài, kết bài); nội dung đúng trọng tâm, chi tiết sinh động; biết dùng hình ảnh so sánh, nhân hóa; trình bày sạch đẹp.',
   5: 'Bài viết đủ bố cục 3 phần cân đối, nội dung giàu hình ảnh và cảm xúc chân thực; liên kết câu chặt chẽ, dùng từ tinh tế; chữ viết sạch đẹp, đúng chính tả.',

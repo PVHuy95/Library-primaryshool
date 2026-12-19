@@ -11,6 +11,7 @@ import { capitalize, readDecimal, readVietnameseNumber, toRoman } from '../numbe
 import { BLANK, generatorTopic } from '../question-utils';
 import type { Rng } from '../random';
 import type { Level, Question, Topic } from '../types';
+import { makeMathAdvanced, makePick3Of5Sum } from './math-advanced';
 import { makeGeometry } from './math-geometry';
 
 const MINUS = '–';
@@ -998,6 +999,8 @@ export const MATH_SKILLS = {
   geometry: makeGeometry,
   fraction: makeFraction,
   time: makeTime,
+  advanced: makeMathAdvanced,
+  pick3Of5Sum: makePick3Of5Sum,
 } as const satisfies Record<string, (level: Level, rng: Rng) => Question>;
 
 export type MathSkill = keyof typeof MATH_SKILLS;
@@ -1114,5 +1117,21 @@ export const MATH_TOPICS: readonly Topic[] = [
     instruction: 'Tính hoặc điền vào chỗ chấm (viết kết quả ở dạng tối giản).',
     grades: [4, 5],
     make: makeFraction,
+  }),
+  generatorTopic({
+    id: 'chon-3-so-tong-x',
+    subject: 'toan',
+    name: 'Chọn 3 số trong 5 số có tổng bằng X',
+    instruction: 'Chọn 3 số thích hợp trong 5 số đã cho sao cho tổng của chúng đúng bằng số yêu cầu.',
+    grades: [2],
+    make: makePick3Of5Sum,
+  }),
+  generatorTopic({
+    id: 'toan-nang-cao',
+    subject: 'toan',
+    name: 'Toán nâng cao – Tư duy',
+    instruction: 'Suy luận và giải các bài toán nâng cao sau.',
+    grades: [1, 2, 3, 4, 5],
+    make: makeMathAdvanced,
   }),
 ];
