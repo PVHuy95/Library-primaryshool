@@ -33,6 +33,7 @@ import {
   spellableWords,
 } from './topics/english';
 import { MATH_SKILLS, type MathSkill } from './topics/math';
+import { makeMathAdvancedPair } from './topics/math-advanced';
 import { VIETNAMESE_SKILLS, type VietnameseSkill } from './topics/vietnamese';
 import type {
   Exam,
@@ -391,11 +392,10 @@ function buildMathExam(grade: Grade, period: ExamPeriod, seed: number): Exam {
   const practiceQuestions = Array.from({ length: blueprint.practiceCount }, () =>
     pickSkill(blueprint.practiceSkill, practicePoints, practiceLines),
   );
-  const wordProblem = pickSkill('wordProblem', 1.5, 5);
-  // Lớp 2 luôn đưa dạng "Chọn 3 số trong 5 số có tổng bằng X" vào câu nâng cao;
-  // các khối khác dùng bộ Toán nâng cao theo đúng lớp & học kì.
-  const bonusSkill: MathSkill = grade === 2 ? 'pick3Of5Sum' : 'advanced';
-  const bonusQuestion = pickSkill(bonusSkill, 0.5, 2);
+  const wordProblem = pickSkill('wordProblem', 1, 5);
+  const thinkingQuestions = makeMathAdvancedPair(level, rng).map((q) =>
+    withPoints(q, 0.5, q.figure || q.prompt.includes('…………') ? undefined : 2),
+  );
 
   const sections: ExamSection[] = [
     {
@@ -428,7 +428,7 @@ function buildMathExam(grade: Grade, period: ExamPeriod, seed: number): Exam {
     {
       title: 'Bài toán nâng cao – Tư duy:',
       style: 'numbered',
-      questions: [bonusQuestion],
+      questions: thinkingQuestions,
     },
   ];
 

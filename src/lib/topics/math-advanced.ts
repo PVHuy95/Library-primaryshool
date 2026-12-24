@@ -4,8 +4,9 @@
  * (được kiểm tra đảm bảo chỉ có DUY NHẤT một bộ ba số thỏa mãn).
  */
 import { formatNumber as fmt } from '../format';
+import { BLANK } from '../question-utils';
 import type { Rng } from '../random';
-import type { Level, Question } from '../types';
+import type { DiagramCircle, DiagramPolygon, DiagramText, GeometryFigure, Level, Question } from '../types';
 
 const NAMES = ['An', 'Bình', 'Chi', 'Dũng', 'Hà', 'Khôi', 'Lan', 'Mai', 'Minh', 'Nam', 'Ngọc', 'Tùng'];
 
@@ -122,75 +123,316 @@ function makeGrade1Advanced(level: Level, rng: Rng): Question {
 }
 
 // ---------------------------------------------------------------------------
-// LỚP 2 NÂNG CAO
+// LỚP 2 NÂNG CAO: Xác suất (chắc chắn / có thể / không thể) & Điền số theo tranh
 // ---------------------------------------------------------------------------
 
-function makeGrade2Advanced(level: Level, rng: Rng): Question {
-  const variant = rng.int(0, 4);
+interface CertaintyScenario {
+  context: string;
+  /** Mỗi phần tử là [câu có chỗ trống BLANK, đáp án: 'chắc chắn' | 'có thể' | 'không thể']. */
+  statements: ReadonlyArray<readonly [string, 'chắc chắn' | 'có thể' | 'không thể']>;
+}
 
-  if (variant === 0) {
-    return makePick3Of5Sum(level, rng);
+const GRADE2_CERTAINTY_SCENARIOS: readonly CertaintyScenario[] = [
+  {
+    context:
+      'Tổng kết cuối tháng, cô giáo tuyên dương các bạn bằng một số quà tặng gồm: bút mực, bút chì, hộp bút. Cô yêu cầu mỗi bạn bốc thăm ngẫu nhiên một món quà.',
+    statements: [
+      [`Tất cả quà tặng ${BLANK} là đồ dùng học tập.`, 'chắc chắn'],
+      [`Một số bạn ${BLANK} bốc thăm được cây bút mực.`, 'có thể'],
+      [`Một bạn ${BLANK} bốc thăm được một quả bóng đá.`, 'không thể'],
+    ],
+  },
+  {
+    context:
+      'Trên bàn có một giỏ trái cây gồm: quả táo, quả cam và quả chuối. Bạn Lan nhắm mắt lấy ngẫu nhiên một quả trong giỏ.',
+    statements: [
+      [`Quả Lan lấy ra ${BLANK} là một loại trái cây.`, 'chắc chắn'],
+      [`Lan ${BLANK} lấy được quả cam.`, 'có thể'],
+      [`Lan ${BLANK} lấy được một quyển vở trong giỏ.`, 'không thể'],
+    ],
+  },
+  {
+    context:
+      'Trong hộp kín chỉ có các viên bi màu xanh và các viên bi màu đỏ. Bạn Minh thò tay lấy ngẫu nhiên một viên bi.',
+    statements: [
+      [`Viên bi Minh lấy ra ${BLANK} có màu xanh hoặc màu đỏ.`, 'chắc chắn'],
+      [`Minh ${BLANK} lấy được viên bi màu đỏ.`, 'có thể'],
+      [`Minh ${BLANK} lấy được viên bi màu vàng.`, 'không thể'],
+    ],
+  },
+  {
+    context:
+      'Trong túi có 3 tấm thẻ ghi các số 2, 4, 6. Bạn Hà rút ngẫu nhiên một tấm thẻ mà không nhìn vào túi.',
+    statements: [
+      [`Số ghi trên tấm thẻ Hà rút ra ${BLANK} là số bé hơn 10.`, 'chắc chắn'],
+      [`Hà ${BLANK} rút được tấm thẻ ghi số 4.`, 'có thể'],
+      [`Hà ${BLANK} rút được tấm thẻ ghi số 9.`, 'không thể'],
+    ],
+  },
+  {
+    context:
+      'Trên giá sách góc lớp có các quyển truyện cổ tích, truyện tranh và báo Nhi Đồng. Bạn Nam chọn ngẫu nhiên một quyển để đọc.',
+    statements: [
+      [`Nam ${BLANK} chọn được một quyển truyện cổ tích.`, 'có thể'],
+      [`Quyển sách Nam chọn ${BLANK} là sách báo dành cho thiếu nhi.`, 'chắc chắn'],
+      [`Nam ${BLANK} lấy ra được một chiếc thước kẻ từ giá sách đó.`, 'không thể'],
+    ],
+  },
+  {
+    context:
+      'Hộp quà sinh nhật của Hoa có các chiếc kẹo vị cam và kẹo vị dâu. Hoa mời mỗi bạn lấy ngẫu nhiên một chiếc kẹo.',
+    statements: [
+      [`Mỗi bạn ${BLANK} lấy được một chiếc kẹo.`, 'chắc chắn'],
+      [`Bạn Bình ${BLANK} lấy được chiếc kẹo vị dâu.`, 'có thể'],
+      [`Bạn An ${BLANK} lấy được một chiếc bánh chưng trong hộp kẹo đó.`, 'không thể'],
+    ],
+  },
+];
+
+/** Dạng toán Lớp 2: Chọn khả năng xảy ra (chắc chắn, có thể, không thể). */
+function makeGrade2Certainty(rng: Rng): Question {
+  const scenario = rng.pick(GRADE2_CERTAINTY_SCENARIOS);
+  const [first, second] = rng.sample(scenario.statements, 2);
+  return {
+    prompt: `${scenario.context}\nChọn khả năng xảy ra (chắc chắn, có thể, không thể) điền vào chỗ chấm:\n- ${first[0]}\n- ${second[0]}`,
+    answer: `Ý 1: ${first[1]}; Ý 2: ${second[1]}`,
+  };
+}
+
+type IconKind = 'triangle' | 'square' | 'diamond' | 'circle';
+
+const ICON_SYMBOL: Record<IconKind, string> = {
+  triangle: '△',
+  square: '□',
+  diamond: '◇',
+  circle: '◯',
+};
+
+const ICON_FILL: Record<IconKind, string> = {
+  triangle: '#dbe4ee',
+  square: '#cbd5e1',
+  diamond: '#fde68a',
+  circle: '#bfdbfe',
+};
+
+/** Thêm một hình biểu tượng (tam giác, vuông, thoi hoặc tròn) vào hình vẽ SVG tại tâm (cx, cy). */
+function pushIcon(
+  kind: IconKind,
+  cx: number,
+  cy: number,
+  polygons: DiagramPolygon[],
+  circles: DiagramCircle[],
+): void {
+  const r = 12;
+  if (kind === 'circle') {
+    circles.push({ cx, cy, r: r - 1, fill: ICON_FILL.circle });
+    return;
+  }
+  if (kind === 'square') {
+    polygons.push({
+      points: [
+        [cx - r, cy - r],
+        [cx + r, cy - r],
+        [cx + r, cy + r],
+        [cx - r, cy + r],
+      ],
+      fill: ICON_FILL.square,
+    });
+    return;
+  }
+  if (kind === 'diamond') {
+    polygons.push({
+      points: [
+        [cx, cy - r - 1],
+        [cx + r + 1, cy],
+        [cx, cy + r + 1],
+        [cx - r - 1, cy],
+      ],
+      fill: ICON_FILL.diamond,
+    });
+    return;
+  }
+  polygons.push({
+    points: [
+      [cx, cy - r - 1],
+      [cx - r - 1, cy + r],
+      [cx + r + 1, cy + r],
+    ],
+    fill: ICON_FILL.triangle,
+  });
+}
+
+/**
+ * Dạng toán Lớp 2: Điền số thích hợp theo tranh (hệ phép tính bằng hình vẽ SVG).
+ * Ví dụ: △ + △ = 16; △ + □ = 17; □ + □ = ◇ → hỏi △ và ◇.
+ */
+function makeGrade2PictureEquation(level: Level, rng: Rng): Question {
+  const [icon1, icon2, icon3] = rng.sample<IconKind>(['triangle', 'square', 'diamond', 'circle'], 3);
+  const maxBase = level.semester === 2 ? 25 : 15;
+  const a = rng.int(4, maxBase);
+  let b = rng.int(4, maxBase);
+  if (b === a) b += 1;
+
+  const pattern = rng.int(0, 2);
+  const polygons: DiagramPolygon[] = [];
+  const circles: DiagramCircle[] = [];
+  const texts: DiagramText[] = [];
+
+  const rowY = [24, 62, 100];
+  const drawRow = (
+    rowIndex: number,
+    left: IconKind,
+    op: '+' | '–',
+    mid: IconKind,
+    right: IconKind | number,
+  ): void => {
+    const y = rowY[rowIndex];
+    pushIcon(left, 28, y, polygons, circles);
+    texts.push({ x: 60, y: y + 5, text: op });
+    pushIcon(mid, 92, y, polygons, circles);
+    texts.push({ x: 124, y: y + 5, text: '=' });
+    if (typeof right === 'number') {
+      texts.push({ x: 158, y: y + 5, text: `${right}` });
+    } else {
+      pushIcon(right, 158, y, polygons, circles);
+    }
+  };
+
+  let ask1: IconKind;
+  let val1: number;
+  let ask2: IconKind;
+  let val2: number;
+  let altDesc: string;
+
+  if (pattern === 0) {
+    // Mẫu giống đề thi: S1 + S1 = 2a; S1 + S2 = a + b; S2 + S2 = S3
+    drawRow(0, icon1, '+', icon1, a * 2);
+    drawRow(1, icon1, '+', icon2, a + b);
+    drawRow(2, icon2, '+', icon2, icon3);
+    ask1 = icon1;
+    val1 = a;
+    ask2 = icon3;
+    val2 = b * 2;
+    altDesc = `${ICON_SYMBOL[icon1]}+${ICON_SYMBOL[icon1]}=${a * 2}, ${ICON_SYMBOL[icon1]}+${ICON_SYMBOL[icon2]}=${a + b}, ${ICON_SYMBOL[icon2]}+${ICON_SYMBOL[icon2]}=${ICON_SYMBOL[icon3]}`;
+  } else if (pattern === 1) {
+    // Mẫu kết hợp phép trừ: S1 + S1 = 2a; S2 – S1 = d; S2 + S1 = S3
+    const diff = rng.int(2, 9);
+    const valB = a + diff;
+    drawRow(0, icon1, '+', icon1, a * 2);
+    drawRow(1, icon2, '–', icon1, diff);
+    drawRow(2, icon2, '+', icon1, icon3);
+    ask1 = icon2;
+    val1 = valB;
+    ask2 = icon3;
+    val2 = valB + a;
+    altDesc = `${ICON_SYMBOL[icon1]}+${ICON_SYMBOL[icon1]}=${a * 2}, ${ICON_SYMBOL[icon2]}-${ICON_SYMBOL[icon1]}=${diff}, ${ICON_SYMBOL[icon2]}+${ICON_SYMBOL[icon1]}=${ICON_SYMBOL[icon3]}`;
+  } else {
+    // Mẫu 3 hình liên tiếp: S1 + S1 = 2a; S1 + S2 = a + b; S2 + S3 = b + c
+    let c = rng.int(4, maxBase);
+    if (c === b) c += 2;
+    drawRow(0, icon1, '+', icon1, a * 2);
+    drawRow(1, icon1, '+', icon2, a + b);
+    drawRow(2, icon2, '+', icon3, b + c);
+    ask1 = icon2;
+    val1 = b;
+    ask2 = icon3;
+    val2 = c;
+    altDesc = `${ICON_SYMBOL[icon1]}+${ICON_SYMBOL[icon1]}=${a * 2}, ${ICON_SYMBOL[icon1]}+${ICON_SYMBOL[icon2]}=${a + b}, ${ICON_SYMBOL[icon2]}+${ICON_SYMBOL[icon3]}=${b + c}`;
   }
 
-  if (variant === 1) {
-    // Tìm số lớn nhất / bé nhất có hai chữ số biết tổng hai chữ số bằng S
-    const sum = rng.int(5, 16);
-    const askLargest = rng.bool();
-    if (askLargest) {
-      const tens = Math.min(9, sum);
+  // Hai ô điền đáp số bên phải hình vẽ
+  pushIcon(ask1, 224, 38, polygons, circles);
+  texts.push({ x: 244, y: 43, text: ': …………', anchor: 'start' });
+  pushIcon(ask2, 224, 84, polygons, circles);
+  texts.push({ x: 244, y: 89, text: ': …………', anchor: 'start' });
+
+  const figure: GeometryFigure = {
+    width: 332,
+    height: 124,
+    alt: `Điền số theo tranh: ${altDesc}`,
+    polygons,
+    circles,
+    texts,
+  };
+
+  return {
+    prompt: 'Em hãy điền số thích hợp theo tranh dưới đây:',
+    figure,
+    answer: `${ICON_SYMBOL[ask1]} = ${val1}; ${ICON_SYMBOL[ask2]} = ${val2}`,
+  };
+}
+
+// ---------------------------------------------------------------------------
+// LỚP 2 NÂNG CAO (tổng hợp 7 dạng toán tư duy)
+// ---------------------------------------------------------------------------
+
+function grade2AdvancedGenerators(level: Level): ReadonlyArray<(rng: Rng) => Question> {
+  return [
+    (rng) => makePick3Of5Sum(level, rng),
+    (rng) => makeGrade2Certainty(rng),
+    (rng) => makeGrade2PictureEquation(level, rng),
+    (rng) => {
+      // Tìm số lớn nhất / bé nhất có hai chữ số biết tổng hai chữ số bằng S
+      const sum = rng.int(5, 16);
+      if (rng.bool()) {
+        const tens = Math.min(9, sum);
+        const units = sum - tens;
+        return {
+          prompt: `Tìm số lớn nhất có hai chữ số mà tổng hai chữ số của nó bằng ${sum}.`,
+          answer: `${tens * 10 + units}`,
+        };
+      }
+      const tens = Math.max(1, sum - 9);
       const units = sum - tens;
       return {
-        prompt: `Tìm số lớn nhất có hai chữ số mà tổng hai chữ số của nó bằng ${sum}.`,
+        prompt: `Tìm số bé nhất có hai chữ số mà tổng hai chữ số của nó bằng ${sum}.`,
         answer: `${tens * 10 + units}`,
       };
-    }
-    const tens = Math.max(1, sum - 9);
-    const units = sum - tens;
-    return {
-      prompt: `Tìm số bé nhất có hai chữ số mà tổng hai chữ số của nó bằng ${sum}.`,
-      answer: `${tens * 10 + units}`,
-    };
-  }
-
-  if (variant === 2) {
-    // Bài toán tính ngược từ cuối
-    const secret = rng.int(10, level.semester === 2 ? 80 : 40);
-    const add = rng.int(5, 25);
-    const sub = rng.int(4, 20);
-    const finalVal = secret + add - sub;
-    return {
-      prompt: `Tìm một số, biết rằng nếu lấy số đó cộng với ${add} rồi trừ đi ${sub} thì được kết quả là ${finalVal}.`,
-      answer: `${secret}`,
-    };
-  }
-
-  if (variant === 3) {
-    // Tính nhanh bằng cách ghép cặp tròn chục
-    const a1 = rng.int(1, 3) * 10 + rng.int(1, 9);
-    const a2 = rng.int(1, 3) * 10 + (10 - (a1 % 10));
-    const b1 = rng.int(1, 3) * 10 + rng.int(1, 9);
-    const b2 = rng.int(1, 3) * 10 + (10 - (b1 % 10));
-    const terms = rng.shuffle([a1, a2, b1, b2]);
-    return {
-      prompt: `Tính nhanh: ${terms.join(' + ')} = …………`,
-      answer: `${a1 + a2 + b1 + b2}`,
-    };
-  }
-
-  // Bài toán hiệu số tuổi không đổi theo thời gian
-  const [n1, n2] = rng.sample(NAMES, 2);
-  const ageSmall = rng.int(6, 10);
-  const diff = rng.int(2, 7);
-  const yearsLater = rng.int(3, 8);
-  return rng.bool()
-    ? {
-        prompt: `Hiện nay ${n1} ${ageSmall + diff} tuổi, ${n2} ${ageSmall} tuổi. Hỏi ${yearsLater} năm nữa ${n1} hơn ${n2} bao nhiêu tuổi?`,
-        answer: `${diff} tuổi (hiệu số tuổi không thay đổi theo thời gian)`,
-      }
-    : {
-        prompt: `Hiện nay tổng số tuổi của hai anh em ${n1} và ${n2} là ${ageSmall * 2 + diff} tuổi. Hỏi ${yearsLater} năm nữa tổng số tuổi của hai anh em là bao nhiêu?`,
-        answer: `${ageSmall * 2 + diff + yearsLater * 2} tuổi`,
+    },
+    (rng) => {
+      // Bài toán tính ngược từ cuối
+      const secret = rng.int(10, level.semester === 2 ? 80 : 40);
+      const add = rng.int(5, 25);
+      const sub = rng.int(4, 20);
+      const finalVal = secret + add - sub;
+      return {
+        prompt: `Tìm một số, biết rằng nếu lấy số đó cộng với ${add} rồi trừ đi ${sub} thì được kết quả là ${finalVal}.`,
+        answer: `${secret}`,
       };
+    },
+    (rng) => {
+      // Tính nhanh bằng cách ghép cặp tròn chục
+      const a1 = rng.int(1, 3) * 10 + rng.int(1, 9);
+      const a2 = rng.int(1, 3) * 10 + (10 - (a1 % 10));
+      const b1 = rng.int(1, 3) * 10 + rng.int(1, 9);
+      const b2 = rng.int(1, 3) * 10 + (10 - (b1 % 10));
+      const terms = rng.shuffle([a1, a2, b1, b2]);
+      return {
+        prompt: `Tính nhanh: ${terms.join(' + ')} = ${BLANK}`,
+        answer: `${a1 + a2 + b1 + b2}`,
+      };
+    },
+    (rng) => {
+      // Bài toán hiệu số tuổi không đổi theo thời gian
+      const [n1, n2] = rng.sample(NAMES, 2);
+      const ageSmall = rng.int(6, 10);
+      const diff = rng.int(2, 7);
+      const yearsLater = rng.int(3, 8);
+      return rng.bool()
+        ? {
+            prompt: `Hiện nay ${n1} ${ageSmall + diff} tuổi, ${n2} ${ageSmall} tuổi. Hỏi ${yearsLater} năm nữa ${n1} hơn ${n2} bao nhiêu tuổi?`,
+            answer: `${diff} tuổi (hiệu số tuổi không thay đổi theo thời gian)`,
+          }
+        : {
+            prompt: `Hiện nay tổng số tuổi của hai anh em ${n1} và ${n2} là ${ageSmall * 2 + diff} tuổi. Hỏi ${yearsLater} năm nữa tổng số tuổi của hai anh em là bao nhiêu?`,
+            answer: `${ageSmall * 2 + diff + yearsLater * 2} tuổi`,
+          };
+    },
+  ];
+}
+
+function makeGrade2Advanced(level: Level, rng: Rng): Question {
+  return rng.pick(grade2AdvancedGenerators(level))(rng);
 }
 
 // ---------------------------------------------------------------------------
@@ -394,4 +636,25 @@ export function makeMathAdvanced(level: Level, rng: Rng): Question {
     case 5:
       return makeGrade5Advanced(level, rng);
   }
+}
+
+/**
+ * Sinh 2 câu Toán tư duy – nâng cao KHÁC DẠNG nhau cho đề kiểm tra định kì.
+ * Với Lớp 2, chọn ngẫu nhiên 2 trong 7 dạng (gồm chọn 3/5 số, chắc chắn/có thể/không thể,
+ * điền số theo tranh, tìm số theo tổng chữ số, tính ngược, tính nhanh, tuổi anh em).
+ */
+export function makeMathAdvancedPair(level: Level, rng: Rng): [Question, Question] {
+  if (level.grade === 2) {
+    const [firstGen, secondGen] = rng.sample(grade2AdvancedGenerators(level), 2);
+    return [firstGen(rng), secondGen(rng)];
+  }
+  const first = makeMathAdvanced(level, rng);
+  for (let attempt = 0; attempt < 30; attempt++) {
+    const second = makeMathAdvanced(level, rng);
+    // Đảm bảo hai câu không trùng nội dung và không lặp cùng một khung câu mở đầu.
+    if (second.prompt !== first.prompt && second.prompt.slice(0, 18) !== first.prompt.slice(0, 18)) {
+      return [first, second];
+    }
+  }
+  return [first, makeMathAdvanced(level, rng)];
 }
