@@ -1119,14 +1119,6 @@ export const MATH_TOPICS: readonly Topic[] = [
     make: makeFraction,
   }),
   generatorTopic({
-    id: 'chon-3-so-tong-x',
-    subject: 'toan',
-    name: 'Chọn 3 số trong 5 số có tổng bằng X',
-    instruction: 'Chọn 3 số thích hợp trong 5 số đã cho sao cho tổng của chúng đúng bằng số yêu cầu.',
-    grades: [2],
-    make: makePick3Of5Sum,
-  }),
-  generatorTopic({
     id: 'toan-nang-cao',
     subject: 'toan',
     name: 'Toán nâng cao – Tư duy',
